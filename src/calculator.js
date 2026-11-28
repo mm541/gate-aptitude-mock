@@ -1,6 +1,8 @@
 /**
- * GATE-style Virtual Scientific Calculator (floating & draggable).
+ * Authentic GATE TCS iON–style Scientific Calculator UI (floating, draggable, keyboard-friendly).
  */
+
+import { GateCalculatorEngine } from "./calc-engine.js";
 
 export function initCalculator() {
   const modal = document.getElementById("calc-modal");
@@ -8,173 +10,238 @@ export function initCalculator() {
   const closeBtn = document.getElementById("calc-close");
   const body = document.getElementById("calc-body");
 
-  let expr = "";
-  let memory = 0;
-  let degMode = true;
-  let lastWasResult = false;
-
-  const buttons = [
-    ["MC", "mem"], ["MR", "mem"], ["M+", "mem"], ["M-", "mem"], ["C", "clr"],
-    ["(", "fn"], [")", "fn"], ["⌫", "clr"], ["±", "fn"], ["÷", "op"],
-    ["sin", "fn"], ["7", "num"], ["8", "num"], ["9", "num"], ["×", "op"],
-    ["cos", "fn"], ["4", "num"], ["5", "num"], ["6", "num"], ["−", "op"],
-    ["tan", "fn"], ["1", "num"], ["2", "num"], ["3", "num"], ["+", "op"],
-    ["ln", "fn"], ["log", "fn"], ["0", "num"], [".", "num"], ["=", "eq"],
-    ["√", "fn"], ["x²", "fn"], ["xʸ", "op"], ["1/x", "fn"], ["n!", "fn"],
-    ["π", "fn"], ["e", "fn"], ["eˣ", "fn"], ["10ˣ", "fn"], ["%", "op"],
-  ];
+  const engine = new GateCalculatorEngine();
+  let showHelp = false;
 
   body.innerHTML = `
-    <div id="calc-expr" class="calc-expr"></div>
-    <input id="calc-disp" class="calc-display" type="text" value="0" readonly />
-    <div class="calc-mode-row">
-      <label><input id="calc-deg" type="checkbox" checked /> Degrees (vs Rad)</label>
-      <span id="calc-mem-ind"></span>
+    <div class="calc-lcd">
+      <div class="calc-lcd-top">
+        <span id="calc-mem-badge" class="calc-mem-badge hidden">M</span>
+        <div id="calc-tape" class="calc-tape" title="Expression"></div>
+      </div>
+      <div class="calc-lcd-main-row">
+        <input id="calc-disp" class="calc-display" type="text" value="0" readonly aria-label="Calculator display" />
+        <button id="calc-copy" class="calc-copy-btn" type="button" title="Copy value">Copy</button>
+      </div>
     </div>
-    <div class="calc-grid">
-      ${buttons
-        .map(([label, cls]) => `<button type="button" class="ckey ${cls}" data-k="${label}">${label}</button>`)
-        .join("")}
+
+    <div class="calc-controls-bar">
+      <div class="calc-angle-group" role="radiogroup" aria-label="Angle unit">
+        <label class="calc-radio"><input type="radio" name="calc-angle" value="DEG" checked /> Deg</label>
+        <label class="calc-radio"><input type="radio" name="calc-angle" value="RAD" /> Rad</label>
+      </div>
+      <div class="calc-bar-right">
+        <span id="calc-mem-val" class="calc-mem-val"></span>
+        <button id="calc-help-btn" class="calc-help-btn" type="button" title="GATE Calculator Usage">? Guide</button>
+      </div>
+    </div>
+
+    <div id="calc-help-tip" class="calc-help-tip hidden">
+      Matches the official GATE TCS iON calculator: enter a number <strong>first</strong>, then press a unary key
+      (e.g., <code>30</code> → <code>sin</code> = <code>0.5</code>, or <code>2 + 30 sin =</code> → <code>2.5</code>).
+      Keyboard input works when open.
+    </div>
+
+    <div class="calc-pad">
+      <!-- Left: Scientific Panel -->
+      <div class="calc-sci-grid">
+        <button type="button" class="ckey sci" data-act="unary" data-val="sinh">sinh</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="cosh">cosh</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="tanh">tanh</button>
+        <button type="button" class="ckey sci" data-act="op" data-val="mod">mod</button>
+        <button type="button" class="ckey sci" data-act="exp">Exp</button>
+
+        <button type="button" class="ckey sci" data-act="unary" data-val="asinh">sinh⁻¹</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="acosh">cosh⁻¹</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="atanh">tanh⁻¹</button>
+        <button type="button" class="ckey sci" data-act="op" data-val="logy">log<sub>y</sub>x</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="log2">log₂</button>
+
+        <button type="button" class="ckey sci" data-act="unary" data-val="sin">sin</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="cos">cos</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="tan">tan</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="ln">ln</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="log">log</button>
+
+        <button type="button" class="ckey sci" data-act="unary" data-val="asin">sin⁻¹</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="acos">cos⁻¹</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="atan">tan⁻¹</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="exp">eˣ</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="pow10">10ˣ</button>
+
+        <button type="button" class="ckey sci" data-act="unary" data-val="sq">x²</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="cube">x³</button>
+        <button type="button" class="ckey sci" data-act="op" data-val="^">xʸ</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="pow2">2ˣ</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="fact">n!</button>
+
+        <button type="button" class="ckey sci" data-act="unary" data-val="sqrt">√x</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="cbrt">³√x</button>
+        <button type="button" class="ckey sci" data-act="op" data-val="yroot">ʸ√x</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="inv">1/x</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="abs">|x|</button>
+
+        <button type="button" class="ckey const" data-act="const" data-val="pi">π</button>
+        <button type="button" class="ckey const" data-act="const" data-val="e">e</button>
+        <button type="button" class="ckey paren" data-act="lparen">(</button>
+        <button type="button" class="ckey paren" data-act="rparen">)</button>
+        <button type="button" class="ckey sci" data-act="unary" data-val="pct">%</button>
+      </div>
+
+      <!-- Right: Memory + Standard Keypad -->
+      <div class="calc-std-grid">
+        <button type="button" class="ckey mem" data-act="mem" data-val="MC">MC</button>
+        <button type="button" class="ckey mem" data-act="mem" data-val="MR">MR</button>
+        <button type="button" class="ckey mem" data-act="mem" data-val="MS">MS</button>
+        <button type="button" class="ckey mem" data-act="mem" data-val="M+">M+</button>
+        <button type="button" class="ckey mem" data-act="mem" data-val="M-">M−</button>
+
+        <button type="button" class="ckey clr span2" data-act="bs">⌫</button>
+        <button type="button" class="ckey clr" data-act="ce">CE</button>
+        <button type="button" class="ckey clr" data-act="c">C</button>
+        <button type="button" class="ckey op" data-act="sign">±</button>
+
+        <button type="button" class="ckey num" data-act="digit" data-val="7">7</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="8">8</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="9">9</button>
+        <button type="button" class="ckey op span2" data-act="op" data-val="/">÷</button>
+
+        <button type="button" class="ckey num" data-act="digit" data-val="4">4</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="5">5</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="6">6</button>
+        <button type="button" class="ckey op span2" data-act="op" data-val="*">×</button>
+
+        <button type="button" class="ckey num" data-act="digit" data-val="1">1</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="2">2</button>
+        <button type="button" class="ckey num" data-act="digit" data-val="3">3</button>
+        <button type="button" class="ckey op span2" data-act="op" data-val="-">−</button>
+
+        <button type="button" class="ckey num span2" data-act="digit" data-val="0">0</button>
+        <button type="button" class="ckey num" data-act="digit" data-val=".">.</button>
+        <button type="button" class="ckey op" data-act="op" data-val="+">+</button>
+        <button type="button" class="ckey eq" data-act="eq">=</button>
+      </div>
     </div>
   `;
 
-  const exprEl = body.querySelector("#calc-expr");
+  const tapeEl = body.querySelector("#calc-tape");
   const dispEl = body.querySelector("#calc-disp");
-  const degCheckbox = body.querySelector("#calc-deg");
-  const memInd = body.querySelector("#calc-mem-ind");
+  const memBadge = body.querySelector("#calc-mem-badge");
+  const memVal = body.querySelector("#calc-mem-val");
+  const copyBtn = body.querySelector("#calc-copy");
+  const helpBtn = body.querySelector("#calc-help-btn");
+  const helpTip = body.querySelector("#calc-help-tip");
 
-  degCheckbox.addEventListener("change", () => {
-    degMode = degCheckbox.checked;
-  });
-
-  function updateDisplay(valStr) {
-    exprEl.textContent = expr;
-    dispEl.value = valStr ?? (expr || "0");
-    memInd.textContent = memory !== 0 ? `M=${Number(memory.toPrecision(6))}` : "";
+  function syncUi() {
+    const st = engine.getState();
+    tapeEl.textContent = st.tape;
+    dispEl.value = st.display;
+    dispEl.classList.toggle("error", st.hasError);
+    memBadge.classList.toggle("hidden", !st.hasMemory);
+    memVal.textContent = st.hasMemory ? `M = ${Number(st.memory.toPrecision(6))}` : "";
   }
 
-  function toJsExpr(s) {
-    return s
-      .replace(/÷/g, "/")
-      .replace(/×/g, "*")
-      .replace(/−/g, "-")
-      .replace(/π/g, `(${Math.PI})`)
-      .replace(/\be\b/g, `(${Math.E})`)
-      .replace(/\^/g, "**");
-  }
-
-  function evalCurrent() {
-    if (!expr) return 0;
-    const js = toJsExpr(expr);
-    if (!/^[0-9+\-*/().\sE*]+$/.test(js.replace(/\*\*/g, ""))) {
-      throw new Error("Invalid expression");
-    }
-    // eslint-disable-next-line no-new-func
-    const val = Function(`"use strict"; return (${js});`)();
-    if (!Number.isFinite(val)) throw new Error("Math error");
-    return val;
-  }
-
-  function getCurrentVal() {
-    try {
-      return evalCurrent();
-    } catch {
-      const n = Number(dispEl.value);
-      return Number.isNaN(n) ? 0 : n;
-    }
-  }
-
-  function factorial(n) {
-    if (!Number.isInteger(n) || n < 0 || n > 170) throw new Error("Domain error");
-    let res = 1;
-    for (let i = 2; i <= n; i++) res *= i;
-    return res;
-  }
-
-  function applyUnary(fn) {
-    const x = getCurrentVal();
-    const rad = degMode ? (x * Math.PI) / 180 : x;
-    let res;
-    if (fn === "sin") res = Math.sin(rad);
-    else if (fn === "cos") res = Math.cos(rad);
-    else if (fn === "tan") res = Math.tan(rad);
-    else if (fn === "ln") res = Math.log(x);
-    else if (fn === "log") res = Math.log10(x);
-    else if (fn === "√") res = Math.sqrt(x);
-    else if (fn === "x²") res = x * x;
-    else if (fn === "1/x") res = 1 / x;
-    else if (fn === "n!") res = factorial(x);
-    else if (fn === "eˣ") res = Math.exp(x);
-    else if (fn === "10ˣ") res = Math.pow(10, x);
-    else if (fn === "±") res = -x;
-    if (!Number.isFinite(res)) throw new Error("Math error");
-    const rounded = Math.abs(res) < 1e-12 ? 0 : Number(res.toPrecision(12));
-    expr = String(rounded);
-    lastWasResult = true;
-    updateDisplay(expr);
-  }
-
-  body.querySelector(".calc-grid").addEventListener("click", (e) => {
-    const btn = e.target.closest("button[data-k]");
-    if (!btn) return;
-    const k = btn.dataset.k;
-    try {
-      if (k === "C") {
-        expr = "";
-        lastWasResult = false;
-        updateDisplay("0");
-      } else if (k === "⌫") {
-        expr = expr.slice(0, -1);
-        lastWasResult = false;
-        updateDisplay();
-      } else if (k === "=") {
-        const res = Number(evalCurrent().toPrecision(12));
-        expr = String(res);
-        lastWasResult = true;
-        updateDisplay(expr);
-      } else if (["sin", "cos", "tan", "ln", "log", "√", "x²", "1/x", "n!", "eˣ", "10ˣ", "±"].includes(k)) {
-        applyUnary(k);
-      } else if (k === "MC") {
-        memory = 0;
-        updateDisplay(dispEl.value);
-      } else if (k === "MR") {
-        expr = (lastWasResult ? "" : expr) + String(memory);
-        lastWasResult = false;
-        updateDisplay();
-      } else if (k === "M+") {
-        memory += getCurrentVal();
-        updateDisplay(dispEl.value);
-      } else if (k === "M-") {
-        memory -= getCurrentVal();
-        updateDisplay(dispEl.value);
-      } else if (k === "xʸ") {
-        expr += "^";
-        lastWasResult = false;
-        updateDisplay();
-      } else if (k === "%") {
-        expr = String(getCurrentVal() / 100);
-        lastWasResult = true;
-        updateDisplay(expr);
-      } else {
-        if (lastWasResult && /^[0-9.(πe]$/.test(k)) {
-          expr = "";
-        }
-        lastWasResult = false;
-        expr += k;
-        updateDisplay();
+  body.querySelectorAll('input[name="calc-angle"]').forEach((rad) => {
+    rad.addEventListener("change", () => {
+      if (rad.checked) {
+        engine.setAngleMode(rad.value);
+        syncUi();
       }
+    });
+  });
+
+  helpBtn.addEventListener("click", () => {
+    showHelp = !showHelp;
+    helpTip.classList.toggle("hidden", !showHelp);
+  });
+
+  copyBtn.addEventListener("click", async () => {
+    const val = engine.getState().display;
+    try {
+      await navigator.clipboard.writeText(val);
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => {
+        copyBtn.textContent = "Copy";
+      }, 1100);
     } catch {
-      expr = "";
-      lastWasResult = false;
-      updateDisplay("Error");
+      dispEl.select();
     }
   });
 
-  // Draggable header
+  body.querySelector(".calc-pad").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-act]");
+    if (!btn) return;
+    const act = btn.dataset.act;
+    const val = btn.dataset.val;
+    if (act === "digit") engine.inputDigit(val);
+    else if (act === "op") engine.inputOperator(val);
+    else if (act === "unary") engine.applyUnary(val);
+    else if (act === "const") engine.inputConstant(val);
+    else if (act === "mem") engine.memoryOp(val);
+    else if (act === "lparen") engine.inputOpenParen();
+    else if (act === "rparen") engine.inputCloseParen();
+    else if (act === "exp") engine.inputExp();
+    else if (act === "bs") engine.backspace();
+    else if (act === "ce") engine.clearEntry();
+    else if (act === "c") engine.clearAll();
+    else if (act === "sign") engine.toggleSign();
+    else if (act === "eq") engine.evaluate();
+    syncUi();
+  });
+
+  // Keyboard support when calculator is open (and user is not typing into NAT input)
+  window.addEventListener("keydown", (e) => {
+    if (modal.classList.contains("hidden")) return;
+    const active = document.activeElement;
+    if (active && active.id === "nat-input") return;
+    if (active && (active.tagName === "INPUT" || active.tagName === "SELECT" || active.tagName === "TEXTAREA") && !modal.contains(active)) {
+      return;
+    }
+
+    if (/^[0-9.]$/.test(e.key)) {
+      e.preventDefault();
+      engine.inputDigit(e.key);
+      syncUi();
+    } else if (["+", "-", "*", "/"].includes(e.key)) {
+      e.preventDefault();
+      engine.inputOperator(e.key);
+      syncUi();
+    } else if (e.key === "^") {
+      e.preventDefault();
+      engine.inputOperator("^");
+      syncUi();
+    } else if (e.key === "(") {
+      e.preventDefault();
+      engine.inputOpenParen();
+      syncUi();
+    } else if (e.key === ")") {
+      e.preventDefault();
+      engine.inputCloseParen();
+      syncUi();
+    } else if (e.key === "Enter" || e.key === "=") {
+      e.preventDefault();
+      engine.evaluate();
+      syncUi();
+    } else if (e.key === "Backspace") {
+      e.preventDefault();
+      engine.backspace();
+      syncUi();
+    } else if (e.key === "Delete") {
+      e.preventDefault();
+      engine.clearAll();
+      syncUi();
+    } else if (e.key === "Escape") {
+      e.preventDefault();
+      modal.classList.add("hidden");
+    }
+  });
+
+  // Smooth pointer-based dragging with viewport clamping (mouse + touch)
   let dragging = false;
   let offX = 0;
   let offY = 0;
-  header.addEventListener("mousedown", (e) => {
+  header.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("button")) return;
     dragging = true;
     const rect = modal.getBoundingClientRect();
     offX = e.clientX - rect.left;
@@ -182,20 +249,27 @@ export function initCalculator() {
     modal.style.right = "auto";
     modal.style.left = `${rect.left}px`;
     modal.style.top = `${rect.top}px`;
+    header.setPointerCapture?.(e.pointerId);
   });
-  window.addEventListener("mousemove", (e) => {
+  window.addEventListener("pointermove", (e) => {
     if (!dragging) return;
-    modal.style.left = `${Math.max(0, e.clientX - offX)}px`;
-    modal.style.top = `${Math.max(0, e.clientY - offY)}px`;
+    const maxX = Math.max(0, window.innerWidth - modal.offsetWidth);
+    const maxY = Math.max(0, window.innerHeight - 48);
+    const nx = Math.min(maxX, Math.max(0, e.clientX - offX));
+    const ny = Math.min(maxY, Math.max(0, e.clientY - offY));
+    modal.style.left = `${nx}px`;
+    modal.style.top = `${ny}px`;
   });
-  window.addEventListener("mouseup", () => {
+  window.addEventListener("pointerup", () => {
     dragging = false;
   });
 
   closeBtn.addEventListener("click", () => modal.classList.add("hidden"));
+  syncUi();
 
   return {
     toggle: () => modal.classList.toggle("hidden"),
     hide: () => modal.classList.add("hidden"),
+    isOpen: () => !modal.classList.contains("hidden"),
   };
 }

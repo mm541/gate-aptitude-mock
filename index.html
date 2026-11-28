@@ -4,27 +4,42 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GATE General Aptitude — Non-CSE Daily Mock Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="src/styles.css" />
 </head>
 <body>
   <div id="app">
-    <div class="loading-shell">Loading GATE General Aptitude papers…</div>
+    <div class="loading-shell">
+      <div class="spinner"></div>
+      <div>Loading 71 GATE General Aptitude papers…</div>
+    </div>
   </div>
 
-  <!-- Draggable GATE Virtual Calculator -->
+  <!-- Draggable GATE TCS iON Scientific Calculator -->
   <div id="calc-modal" class="calc-modal hidden" role="dialog" aria-label="GATE Virtual Scientific Calculator">
     <div id="calc-header" class="calc-header">
-      <span>GATE Scientific Calculator</span>
-      <button id="calc-close" class="calc-close" type="button" title="Close">✕</button>
+      <div class="calc-header-title">
+        <span class="calc-dot"></span>
+        <span>GATE Scientific Calculator</span>
+      </div>
+      <button id="calc-close" class="calc-close" type="button" title="Close (Esc)">✕</button>
     </div>
     <div id="calc-body" class="calc-body"></div>
   </div>
 
-  <!-- Image Zoom Modal -->
+  <!-- Image Zoom Lightbox -->
   <div id="zoom-modal" class="zoom-modal hidden" role="dialog" aria-label="Zoomed Question Image">
+    <button id="zoom-close" class="zoom-close" type="button" aria-label="Close zoom">✕</button>
     <img id="zoom-img" alt="Zoomed question" />
+  </div>
+
+  <!-- Generic App Dialog Modal (Submit / Custom Timer / Confirm) -->
+  <div id="dialog-overlay" class="dialog-overlay hidden" role="dialog" aria-modal="true">
+    <div id="dialog-card" class="dialog-card"></div>
   </div>
 
   <script type="module" src="src/app.js"></script>

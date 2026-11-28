@@ -2,21 +2,27 @@ import { initCalculator } from "./calculator.js";
 import { escapeHtml, formatTime, gradeQuestion, isMtaAnswer, renderRichText, scorePaper } from "./grader.js";
 
 const STORAGE_KEY = "gate_ga_non_cse_v1";
+const THEME_KEY = "gate_ga_theme_v1";
 
 const state = {
   catalog: [],
   paperCache: new Map(),
   progress: loadProgress(),
+  theme: loadTheme(),
   view: "dashboard", // "dashboard" | "exam" | "review"
   filterStatus: "all", // "all" | "unsolved" | "solved"
   filterYear: "all",
+  filterBranch: "all",
+  searchQuery: "",
   timerMinutes: 15,
   activePaper: null,
   isMistakeDrill: false,
   currentIdx: 0,
   responses: {},
+  qTimes: {},
   visited: new Set(),
   marked: new Set(),
+  paused: false,
   timeLeftSec: 0,
   elapsedSec: 0,
   timerHandle: null,
@@ -26,12 +32,74 @@ let calcCtrl = null;
 const appEl = document.getElementById("app");
 const zoomModal = document.getElementById("zoom-modal");
 const zoomImg = document.getElementById("zoom-img");
+const zoomClose = document.getElementById("zoom-close");
+const dialogOverlay = document.getElementById("dialog-overlay");
+const dialogCard = document.getElementById("dialog-card");
 
-zoomModal.addEventListener("click", () => zoomModal.classList.add("hidden"));
+function closeZoom() {
+  zoomModal.classList.add("hidden");
+}
 
 function openZoom(src) {
   zoomImg.src = src;
   zoomModal.classList.remove("hidden");
+}
+
+zoomModal.addEventListener("click", closeZoom);
+zoomClose?.addEventListener("click", closeZoom);
+
+function closeDialog() {
+  dialogOverlay.classList.add("hidden");
+  dialogCard.innerHTML = "";
+}
+
+dialogOverlay.addEventListener("click", (e) => {
+  if (e.target === dialogOverlay) closeDialog();
+});
+
+function showDialog({ title, bodyHtml, actions }) {
+  dialogCard.innerHTML = `
+    <h3 class="dialog-title">${title}</h3>
+    <div class="dialog-body">${bodyHtml}</div>
+    <div class="dialog-actions">
+      ${actions
+        .map(
+          (a, i) =>
+            `<button type="button" class="btn ${a.cls || ""}" data-dlg-act="${i}">${a.label}</button>`
+        )
+        .join("")}
+    </div>
+  `;
+  dialogCard.querySelectorAll("[data-dlg-act]").forEach((btn) => {
+    const act = actions[Number(btn.dataset.dlgAct)];
+    btn.addEventListener("click", () => act.onClick());
+  });
+  dialogOverlay.classList.remove("hidden");
+}
+
+function loadTheme() {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === "dark" || saved === "light") return saved;
+  } catch {
+    // ignore
+  }
+  return window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function applyTheme(theme) {
+  state.theme = theme;
+  document.documentElement.setAttribute("data-theme", theme);
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch {
+    // ignore
+  }
+}
+
+function toggleTheme() {
+  applyTheme(state.theme === "dark" ? "light" : "dark");
+  render();
 }
 
 function loadProgress() {
@@ -46,7 +114,7 @@ function loadProgress() {
       };
     }
   } catch {
-    // ignore corrupted storage
+    // ignore
   }
   return { attempts: {}, bookmarks: {}, solvedDates: [] };
 }
@@ -79,6 +147,10 @@ function computeStreak(dates) {
   return streak;
 }
 
+function normalizeBranchGroup(branch) {
+  return String(branch || "").replace(/[- ]?\d+$/, "");
+}
+
 async function fetchPaper(entry) {
   if (state.paperCache.has(entry.id)) {
     return state.paperCache.get(entry.id);
@@ -90,8 +162,13 @@ async function fetchPaper(entry) {
   return data;
 }
 
-function getNextRecommendedPaper() {
-  return state.catalog.find((p) => !state.progress.attempts[p.id]) || state.catalog[0] || null;
+function getNextRecommendedPaper(excludeId = null) {
+  return (
+    state.catalog.find((p) => p.id !== excludeId && !state.progress.attempts[p.id]) ||
+    state.catalog.find((p) => p.id !== excludeId) ||
+    state.catalog[0] ||
+    null
+  );
 }
 
 function getBookmarkedAndMistakeRefs() {
@@ -123,21 +200,28 @@ function startTimer() {
   stopTimer();
   const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
   state.timerHandle = setInterval(() => {
+    if (state.paused) return;
     state.elapsedSec += 1;
+    const curQ = state.activePaper?.questions?.[state.currentIdx];
+    if (curQ) {
+      state.qTimes[curQ.qno] = (state.qTimes[curQ.qno] || 0) + 1;
+      const qTimeEl = document.getElementById("q-time-live");
+      if (qTimeEl) qTimeEl.textContent = formatTime(state.qTimes[curQ.qno]);
+    }
+    const timerEl = document.getElementById("exam-timer");
+    const timerWrap = document.getElementById("exam-timer-wrap");
     if (isTimed) {
       state.timeLeftSec -= 1;
-      const timerEl = document.getElementById("exam-timer");
-      if (timerEl) {
-        timerEl.textContent = formatTime(state.timeLeftSec);
-        timerEl.classList.toggle("warning", state.timeLeftSec <= 180 && state.timeLeftSec > 60);
-        timerEl.classList.toggle("danger", state.timeLeftSec <= 60);
+      if (timerEl) timerEl.textContent = formatTime(state.timeLeftSec);
+      if (timerWrap) {
+        timerWrap.classList.toggle("warning", state.timeLeftSec <= 180 && state.timeLeftSec > 60);
+        timerWrap.classList.toggle("danger", state.timeLeftSec <= 60);
       }
       if (state.timeLeftSec <= 0) {
-        submitExam(true);
+        finalizeSubmit();
       }
-    } else {
-      const timerEl = document.getElementById("exam-timer");
-      if (timerEl) timerEl.textContent = `Elapsed ${formatTime(state.elapsedSec)}`;
+    } else if (timerEl) {
+      timerEl.textContent = formatTime(state.elapsedSec);
     }
   }, 1000);
 }
@@ -147,10 +231,12 @@ async function startPaper(entry, mode = "exam") {
   state.activePaper = paper;
   state.isMistakeDrill = false;
   state.currentIdx = 0;
+  state.paused = false;
 
   if (mode === "review" && state.progress.attempts[paper.id]) {
     const att = state.progress.attempts[paper.id];
     state.responses = { ...(att.responses || {}) };
+    state.qTimes = { ...(att.qTimes || {}) };
     state.elapsedSec = att.timeSpentSec || 0;
     state.view = "review";
     stopTimer();
@@ -159,6 +245,7 @@ async function startPaper(entry, mode = "exam") {
   }
 
   state.responses = {};
+  state.qTimes = {};
   state.visited = new Set([1]);
   state.marked = new Set();
   state.elapsedSec = 0;
@@ -206,7 +293,9 @@ async function startMistakeDrill() {
   };
   state.isMistakeDrill = true;
   state.currentIdx = 0;
+  state.paused = false;
   state.responses = {};
+  state.qTimes = {};
   state.visited = new Set([1]);
   state.marked = new Set();
   state.elapsedSec = 0;
@@ -216,21 +305,16 @@ async function startMistakeDrill() {
   startTimer();
 }
 
-function submitExam(autoSubmitted = false) {
-  if (!autoSubmitted) {
-    const answeredCount = Object.values(state.responses).filter((v) => String(v ?? "").trim() !== "").length;
-    const total = state.activePaper.questions.length;
-    if (answeredCount < total) {
-      const ok = window.confirm(`You have answered ${answeredCount} of ${total} questions. Submit now?`);
-      if (!ok) return;
-    }
-  }
+function finalizeSubmit() {
+  closeDialog();
   stopTimer();
+  state.paused = false;
   const result = scorePaper(state.activePaper, state.responses);
   if (!state.isMistakeDrill) {
     state.progress.attempts[state.activePaper.id] = {
       ...result,
       timeSpentSec: state.elapsedSec,
+      qTimes: { ...state.qTimes },
       date: todayIso(),
       responses: { ...state.responses },
     };
@@ -242,6 +326,90 @@ function submitExam(autoSubmitted = false) {
   state.view = "review";
   state.currentIdx = 0;
   render();
+}
+
+function promptSubmitExam() {
+  const total = state.activePaper.questions.length;
+  const answered = state.activePaper.questions.filter(
+    (q) => String(state.responses[q.qno] ?? "").trim() !== ""
+  ).length;
+  const marked = state.marked.size;
+  const unattempted = total - answered;
+
+  showDialog({
+    title: "Submit Mock Test?",
+    bodyHtml: `
+      <p style="margin:0 0 0.5rem;">Review your attempt counts before locking in your answers:</p>
+      <div class="dialog-summary-grid">
+        <div class="dialog-stat"><strong style="color:var(--success)">${answered}</strong><span>Answered</span></div>
+        <div class="dialog-stat"><strong style="color:var(--review)">${marked}</strong><span>Marked</span></div>
+        <div class="dialog-stat"><strong style="color:var(--muted)">${unattempted}</strong><span>Unattempted</span></div>
+      </div>
+    `,
+    actions: [
+      { label: "Keep Solving", onClick: closeDialog },
+      { label: "Submit Test", cls: "btn-success", onClick: finalizeSubmit },
+    ],
+  });
+}
+
+function promptLeaveExam() {
+  showDialog({
+    title: "Leave Current Test?",
+    bodyHtml: `<p style="margin:0;">Your unsubmitted responses for <strong>${escapeHtml(state.activePaper.id)}</strong> will be discarded.</p>`,
+    actions: [
+      { label: "Stay in Test", onClick: closeDialog },
+      {
+        label: "Leave Test",
+        cls: "btn-danger",
+        onClick: () => {
+          closeDialog();
+          stopTimer();
+          state.paused = false;
+          calcCtrl.hide();
+          state.view = "dashboard";
+          render();
+        },
+      },
+    ],
+  });
+}
+
+function promptCustomTimer() {
+  showDialog({
+    title: "Set Custom Timer",
+    bodyHtml: `
+      <p style="margin:0 0 0.7rem;">Enter duration in minutes (1–180) for each 10-question mock set:</p>
+      <input id="dlg-timer-input" class="nat-input" type="number" min="1" max="180" value="${state.timerMinutes || 15}" />
+      <div class="filter-group" style="margin-top:0.4rem;">
+        ${[12, 18, 22, 35, 45]
+          .map((m) => `<button type="button" class="pill" data-quick-min="${m}">${m} min</button>`)
+          .join("")}
+      </div>
+    `,
+    actions: [
+      { label: "Cancel", onClick: () => { closeDialog(); render(); } },
+      {
+        label: "Apply Timer",
+        cls: "btn-primary",
+        onClick: () => {
+          const val = Number(document.getElementById("dlg-timer-input")?.value);
+          if (Number.isFinite(val) && val >= 1 && val <= 180) {
+            state.timerMinutes = Math.round(val);
+          }
+          closeDialog();
+          render();
+        },
+      },
+    ],
+  });
+  dialogCard.querySelectorAll("[data-quick-min]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const inp = document.getElementById("dlg-timer-input");
+      if (inp) inp.value = btn.dataset.quickMin;
+    })
+  );
+  document.getElementById("dlg-timer-input")?.focus();
 }
 
 function getPaletteStatusClass(q) {
@@ -298,16 +466,31 @@ function importProgress(file) {
         render();
       }
     } catch {
-      alert("Invalid progress JSON file.");
+      showDialog({
+        title: "Import Failed",
+        bodyHtml: "<p style='margin:0;'>Selected file is not a valid progress JSON backup.</p>",
+        actions: [{ label: "OK", cls: "btn-primary", onClick: closeDialog }],
+      });
     }
   };
   reader.readAsText(file);
+}
+
+function themeIconSvg() {
+  return state.theme === "dark"
+    ? `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`
+    : `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+}
+
+function calcIconSvg() {
+  return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/><line x1="8" y1="19" x2="8.01" y2="19"/><line x1="12" y1="19" x2="16" y2="19"/></svg>`;
 }
 
 function renderDashboard() {
   const attempts = Object.values(state.progress.attempts);
   const solvedCount = attempts.length;
   const totalPapers = state.catalog.length;
+  const pctDone = totalPapers ? Math.round((solvedCount / totalPapers) * 100) : 0;
   const avgScore = solvedCount
     ? (attempts.reduce((acc, a) => acc + a.totalScore, 0) / solvedCount).toFixed(2)
     : "—";
@@ -318,23 +501,36 @@ function renderDashboard() {
   const drillCount = getBookmarkedAndMistakeRefs().length;
   const nextPaper = getNextRecommendedPaper();
   const years = [...new Set(state.catalog.map((p) => p.year))].sort((a, b) => b - a);
+  const branches = [...new Set(state.catalog.map((p) => normalizeBranchGroup(p.branch)))].sort();
 
+  const qLower = state.searchQuery.trim().toLowerCase();
   const filtered = state.catalog.filter((p) => {
     const isSolved = Boolean(state.progress.attempts[p.id]);
     if (state.filterStatus === "solved" && !isSolved) return false;
     if (state.filterStatus === "unsolved" && isSolved) return false;
     if (state.filterYear !== "all" && String(p.year) !== state.filterYear) return false;
+    if (state.filterBranch !== "all" && normalizeBranchGroup(p.branch) !== state.filterBranch) return false;
+    if (qLower) {
+      const hay = `${p.id} ${p.branch} ${p.branch_name} ${p.year}`.toLowerCase();
+      if (!hay.includes(qLower)) return false;
+    }
     return true;
   });
+
+  const unsolvedPool = state.catalog.filter((p) => !state.progress.attempts[p.id]);
 
   appEl.innerHTML = `
     <header class="topbar">
       <div class="topbar-left">
-        <span class="brand">GATE General Aptitude • Non-CSE Archive</span>
-        <span class="paper-pill">${totalPapers} Unique Sets • ${totalPapers * 10} Questions</span>
+        <span class="brand-wrap">
+          <span class="brand-mark">GA</span>
+          <span>GATE Aptitude</span>
+        </span>
+        <span class="paper-pill">${totalPapers} Non-CSE Sets • ${totalPapers * 10} Qs</span>
       </div>
       <div class="topbar-right">
-        <button id="btn-calc-dash" class="btn btn-ghost-dark btn-sm" type="button">🧮 Calculator</button>
+        <button id="btn-calc-dash" class="btn btn-ghost-dark btn-sm" type="button">${calcIconSvg()} Calculator</button>
+        <button id="btn-theme" class="btn btn-ghost-dark btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg()}</button>
         <button id="btn-export" class="btn btn-ghost-dark btn-sm" type="button">Export</button>
         <label class="btn btn-ghost-dark btn-sm" style="margin:0;">
           Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
@@ -347,25 +543,39 @@ function renderDashboard() {
         nextPaper
           ? `
         <section class="hero-card">
-          <div>
-            <div class="hero-eyebrow">Recommended Daily Set (10 Questions • 15 Marks)</div>
+          <div class="hero-left">
+            <div class="hero-eyebrow">Today's Recommended Set • 10 Qs • 15 Marks</div>
             <h1 class="hero-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
-            <p class="hero-sub">Unspoiled non-CSE General Aptitude paper (${nextPaper.year}). Solve daily to stay sharp for GATE.</p>
+            <p class="hero-sub">Zero CSE overlap. Official GATE marking (+1/−0.33 and +2/−0.67) with authentic TCS iON calculator.</p>
+            <div class="hero-progress-wrap">
+              <div class="hero-progress-meta">
+                <span>Archive Progress</span>
+                <span class="mono">${solvedCount} / ${totalPapers} (${pctDone}%)</span>
+              </div>
+              <div class="progress-track"><div class="progress-fill" style="width:${pctDone}%"></div></div>
+            </div>
           </div>
           <div class="hero-actions">
-            <select id="sel-timer" class="select-dark" aria-label="Mock timer duration">
-              ${[10, 15, 20, 25, 30]
-                .map((m) => `<option value="${m}" ${state.timerMinutes === m ? "selected" : ""}>${m} min timer</option>`)
-                .join("")}
-              ${
-                ![0, 10, 15, 20, 25, 30].includes(state.timerMinutes)
-                  ? `<option value="${state.timerMinutes}" selected>${state.timerMinutes} min (custom)</option>`
-                  : ""
-              }
-              <option value="0" ${state.timerMinutes === 0 ? "selected" : ""}>Untimed</option>
-              <option value="custom">Custom minutes…</option>
-            </select>
-            <button id="btn-start-next" class="btn btn-success" type="button">Start Today's Paper →</button>
+            <div class="hero-action-row">
+              <select id="sel-timer" class="select-dark" aria-label="Mock timer duration">
+                ${[10, 15, 20, 25, 30]
+                  .map((m) => `<option value="${m}" ${state.timerMinutes === m ? "selected" : ""}>${m} min timer</option>`)
+                  .join("")}
+                ${
+                  ![0, 10, 15, 20, 25, 30].includes(state.timerMinutes)
+                    ? `<option value="${state.timerMinutes}" selected>${state.timerMinutes} min (custom)</option>`
+                    : ""
+                }
+                <option value="0" ${state.timerMinutes === 0 ? "selected" : ""}>Untimed</option>
+                <option value="custom">Custom minutes…</option>
+              </select>
+              <button id="btn-start-next" class="btn btn-success btn-lg" type="button">Start Today's Paper →</button>
+            </div>
+            ${
+              unsolvedPool.length > 1
+                ? `<button id="btn-random" class="btn btn-ghost-dark btn-sm" type="button">Pick Random Unsolved Set</button>`
+                : ""
+            }
           </div>
         </section>
       `
@@ -374,86 +584,106 @@ function renderDashboard() {
 
       <section class="stats-grid">
         <div class="stat-card">
-          <div class="stat-label">Papers Solved</div>
-          <div class="stat-value">${solvedCount} / ${totalPapers}</div>
-          <div class="stat-sub">${totalPapers - solvedCount} remaining</div>
+          <div class="stat-head"><span class="stat-label">Papers Solved</span></div>
+          <div class="stat-value mono">${solvedCount} <span style="font-size:0.95rem;color:var(--muted)">/ ${totalPapers}</span></div>
+          <div class="stat-sub">${totalPapers - solvedCount} unspoiled papers left</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Average Score</div>
-          <div class="stat-value">${avgScore} <span style="font-size:0.9rem;color:var(--muted)">/ 15</span></div>
-          <div class="stat-sub">Official GATE marking (+1/-0.33, +2/-0.67)</div>
+          <div class="stat-head"><span class="stat-label">Average Score</span></div>
+          <div class="stat-value mono">${avgScore} <span style="font-size:0.95rem;color:var(--muted)">/ 15</span></div>
+          <div class="stat-sub">Official GATE negative marking</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Accuracy</div>
-          <div class="stat-value">${accuracy}</div>
+          <div class="stat-head"><span class="stat-label">Overall Accuracy</span></div>
+          <div class="stat-value mono">${accuracy}</div>
           <div class="stat-sub">${totalCorrect} correct of ${totalAttempted} attempted</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Daily Streak & Review</div>
-          <div class="stat-value">${streak} day${streak === 1 ? "" : "s"}</div>
+          <div class="stat-head"><span class="stat-label">Streak & Mistake Drill</span></div>
+          <div class="stat-value mono">${streak} day${streak === 1 ? "" : "s"}</div>
           <div class="stat-sub">
             ${
               drillCount > 0
-                ? `<button id="btn-drill" class="btn btn-sm btn-primary" type="button">Drill ${drillCount} Mistakes/Stars</button>`
-                : "No mistakes or bookmarks yet"
+                ? `<button id="btn-drill" class="btn btn-sm btn-primary" type="button">Drill ${drillCount} Mistakes / Stars</button>`
+                : "Bookmark or finish a test to unlock drills"
             }
           </div>
         </div>
       </section>
 
       <div class="toolbar">
-        <div class="filter-pills">
+        <div class="filter-group">
           <button class="pill ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
           <button class="pill ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${totalPapers - solvedCount})</button>
           <button class="pill ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">Solved (${solvedCount})</button>
         </div>
-        <div class="filter-pills">
-          <label style="font-size:0.86rem;color:var(--muted);font-weight:600;">Year:</label>
-          <select id="sel-year" class="btn btn-sm">
-            <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years (2013–2026)</option>
-            ${years.map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`).join("")}
+        <div class="filter-group">
+          <input id="inp-search" class="search-input" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch…" />
+          <select id="sel-branch" class="filter-select" aria-label="Filter by branch">
+            <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+            ${branches
+              .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
+              .join("")}
+          </select>
+          <select id="sel-year" class="filter-select" aria-label="Filter by year">
+            <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+            ${years
+              .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
+              .join("")}
           </select>
         </div>
       </div>
 
       <section class="papers-grid">
-        ${filtered
-          .map((p) => {
-            const att = state.progress.attempts[p.id];
-            const sourceTag = p.source === "official_pdf" ? "Official PDF" : "Archive";
-            return `
-            <article class="paper-card ${att ? "solved" : ""}">
-              <div>
-                <div class="paper-top">
-                  <div>
-                    <div class="paper-id">${escapeHtml(p.id)}</div>
-                    <div class="paper-meta">${escapeHtml(p.branch_name)} • ${sourceTag}</div>
-                  </div>
-                  ${
-                    att
-                      ? `<span class="badge badge-success">${att.totalScore} / ${att.maxMarks}</span>`
-                      : `<span class="badge badge-neutral">10 Qs</span>`
-                  }
-                </div>
-              </div>
-              <div class="paper-actions">
-                <button class="btn btn-sm ${att ? "" : "btn-primary"}" data-start="${escapeHtml(p.id)}" type="button">
-                  ${att ? "Retake" : "Start Mock"}
-                </button>
-                ${
-                  att
-                    ? `<button class="btn btn-sm btn-primary" data-review="${escapeHtml(p.id)}" type="button">Review (${att.correct}/${p.question_count})</button>`
-                    : ""
-                }
-              </div>
-            </article>`;
-          })
-          .join("")}
+        ${
+          filtered.length === 0
+            ? `<div class="empty-state">No papers match your current filters. Try clearing your search or selecting "All".</div>`
+            : filtered
+                .map((p) => {
+                  const att = state.progress.attempts[p.id];
+                  const sourceTag = p.source === "official_pdf" ? "Official PDF" : "Practice Archive";
+                  const scorePct = att ? Math.max(0, Math.min(100, (att.totalScore / att.maxMarks) * 100)) : 0;
+                  return `
+                  <article class="paper-card ${att ? "solved" : ""}">
+                    <div>
+                      <div class="paper-top">
+                        <div>
+                          <div class="paper-id">${escapeHtml(p.id)}</div>
+                          <div class="paper-meta">${escapeHtml(p.branch_name)}</div>
+                          <div class="paper-meta">${p.year} • ${sourceTag}${att ? ` • ${formatTime(att.timeSpentSec || 0)}` : ""}</div>
+                        </div>
+                        ${
+                          att
+                            ? `<span class="badge badge-success mono">${att.totalScore} / ${att.maxMarks}</span>`
+                            : `<span class="badge badge-neutral">10 Qs</span>`
+                        }
+                      </div>
+                      ${
+                        att
+                          ? `<div class="paper-score-bar"><div class="paper-score-fill" style="width:${scorePct}%"></div></div>`
+                          : ""
+                      }
+                    </div>
+                    <div class="paper-actions">
+                      <button class="btn btn-sm ${att ? "" : "btn-primary"}" data-start="${escapeHtml(p.id)}" type="button">
+                        ${att ? "Retake" : "Start Mock"}
+                      </button>
+                      ${
+                        att
+                          ? `<button class="btn btn-sm btn-primary" data-review="${escapeHtml(p.id)}" type="button">Review (${att.correct}/${p.question_count})</button>`
+                          : ""
+                      }
+                    </div>
+                  </article>`;
+                })
+                .join("")
+        }
       </section>
     </main>
   `;
 
   appEl.querySelector("#btn-calc-dash")?.addEventListener("click", () => calcCtrl.toggle());
+  appEl.querySelector("#btn-theme")?.addEventListener("click", toggleTheme);
   appEl.querySelector("#btn-export")?.addEventListener("click", exportProgress);
   appEl.querySelector("#inp-import")?.addEventListener("change", (e) => {
     const file = e.target.files?.[0];
@@ -461,18 +691,18 @@ function renderDashboard() {
   });
   appEl.querySelector("#sel-timer")?.addEventListener("change", (e) => {
     if (e.target.value === "custom") {
-      const raw = window.prompt("Enter timer duration in minutes (e.g. 12):", String(state.timerMinutes || 15));
-      const mins = Number(raw);
-      if (Number.isFinite(mins) && mins > 0 && mins <= 180) {
-        state.timerMinutes = Math.round(mins);
-      }
-      render();
+      promptCustomTimer();
       return;
     }
     state.timerMinutes = Number(e.target.value);
   });
   appEl.querySelector("#btn-start-next")?.addEventListener("click", () => {
     if (nextPaper) startPaper(nextPaper, "exam");
+  });
+  appEl.querySelector("#btn-random")?.addEventListener("click", () => {
+    if (!unsolvedPool.length) return;
+    const pick = unsolvedPool[Math.floor(Math.random() * unsolvedPool.length)];
+    startPaper(pick, "exam");
   });
   appEl.querySelector("#btn-drill")?.addEventListener("click", startMistakeDrill);
   appEl.querySelectorAll("[data-status]").forEach((btn) =>
@@ -484,6 +714,20 @@ function renderDashboard() {
   appEl.querySelector("#sel-year")?.addEventListener("change", (e) => {
     state.filterYear = e.target.value;
     render();
+  });
+  appEl.querySelector("#sel-branch")?.addEventListener("change", (e) => {
+    state.filterBranch = e.target.value;
+    render();
+  });
+  appEl.querySelector("#inp-search")?.addEventListener("input", (e) => {
+    const pos = e.target.selectionStart;
+    state.searchQuery = e.target.value;
+    render();
+    const inp = document.getElementById("inp-search");
+    if (inp) {
+      inp.focus();
+      inp.setSelectionRange(pos, pos);
+    }
   });
   appEl.querySelectorAll("[data-start]").forEach((btn) =>
     btn.addEventListener("click", () => {
@@ -512,18 +756,18 @@ function renderQuestionInput(q, isReview, grade) {
   if (qtype === "NAT") {
     return `
       <div class="nat-box">
-        <label style="display:block;font-size:0.82rem;color:var(--muted);font-weight:600;margin-bottom:0.35rem;">
-          Numerical Answer (NAT)
+        <label for="nat-input" style="display:block;font-size:0.8rem;color:var(--muted);font-weight:700;margin-bottom:0.4rem;">
+          NUMERICAL ANSWER (NAT)
         </label>
         <input id="nat-input" class="nat-input" type="text" value="${escapeHtml(userAns)}"
-          placeholder="Enter number…" ${isReview ? "readonly" : ""} />
+          placeholder="Type or use keypad…" ${isReview ? "readonly" : ""} />
         ${
           isReview
             ? ""
             : `<div class="nat-keypad">
-                ${["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-", "⌫", "Clear"].map(
-                  (k) => `<button type="button" class="nat-key" data-nat="${k}">${k}</button>`
-                ).join("")}
+                ${["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-", "⌫", "Clear"]
+                  .map((k) => `<button type="button" class="nat-key" data-nat="${k}">${k}</button>`)
+                  .join("")}
               </div>`
         }
       </div>
@@ -532,9 +776,10 @@ function renderQuestionInput(q, isReview, grade) {
 
   const letters = ["A", "B", "C", "D"];
   if (!hasRichOptions) {
-    // Official PDF cropped PNG already shows options; show compact A/B/C/D buttons
     return `
-      <div style="font-size:0.84rem;color:var(--muted);font-weight:600;margin-top:0.4rem;">Select Option:</div>
+      <div style="font-size:0.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.04em;margin-top:0.45rem;">
+        Select Option
+      </div>
       <div class="options-grid-compact">
         ${letters
           .map((L) => {
@@ -585,37 +830,67 @@ function renderExamOrReview() {
   const questions = paper.questions;
   const q = questions[state.currentIdx];
   const isReview = state.view === "review";
-  const negMark = q.type === "NAT" ? "0" : q.marks === 2 ? "-0.67" : "-0.33";
+  const negMark = q.type === "NAT" ? "0" : q.marks === 2 ? "−0.67" : "−0.33";
   const grade = isReview ? gradeQuestion(q, state.responses[q.qno]) : null;
   const origPaperId = q.origPaperId || paper.id;
   const origQno = q.origQno || q.qno;
   const isBookmarked = Boolean(state.progress.bookmarks[`${origPaperId}:${origQno}`]);
   const summary = isReview ? scorePaper(paper, state.responses) : null;
+  const nextUnsolved = isReview ? getNextRecommendedPaper(paper.id) : null;
 
   const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
   const timerText = isReview
-    ? `Time: ${formatTime(state.elapsedSec)}`
+    ? formatTime(state.elapsedSec)
     : isTimed
       ? formatTime(state.timeLeftSec)
-      : `Elapsed ${formatTime(state.elapsedSec)}`;
+      : formatTime(state.elapsedSec);
 
   const searchQuery = encodeURIComponent(
     `site:gateoverflow.in GATE ${q.origYear || paper.year} ${q.origBranch || paper.branch} General Aptitude Q${origQno}`
   );
 
+  // Palette legend counts
+  let cntAns = 0, cntNotAns = 0, cntMarked = 0, cntNotVis = 0;
+  let cntRevCorr = 0, cntRevWrong = 0, cntRevSkip = 0;
+  for (const item of questions) {
+    const cls = getPaletteStatusClass(item);
+    if (isReview) {
+      if (cls === "rev-correct") cntRevCorr++;
+      else if (cls === "rev-wrong") cntRevWrong++;
+      else cntRevSkip++;
+    } else {
+      if (cls === "answered") cntAns++;
+      else if (cls === "not-answered") cntNotAns++;
+      else if (cls === "marked" || cls === "answered-marked") cntMarked++;
+      else cntNotVis++;
+    }
+  }
+
+  const scorePct = summary ? Math.max(0, Math.min(100, Math.round((summary.totalScore / summary.maxMarks) * 100))) : 0;
+  const avgPerQ = questions.length ? Math.round(state.elapsedSec / questions.length) : 0;
+
   appEl.innerHTML = `
     <header class="topbar">
       <div class="topbar-left">
         <button id="btn-back" class="btn btn-ghost-dark btn-sm" type="button">← Papers</button>
-        <span class="paper-pill">${escapeHtml(paper.id)} (${questions.length} Qs)</span>
+        <span class="paper-pill">${escapeHtml(paper.id)} • ${questions.length} Qs</span>
       </div>
       <div class="topbar-right">
-        <span id="exam-timer" class="timer-badge ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : ""}">${timerText}</span>
-        <button id="btn-calc" class="btn btn-ghost-dark btn-sm" type="button">🧮 Calculator</button>
+        <div id="exam-timer-wrap" class="timer-wrap ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : !isReview && isTimed && state.timeLeftSec <= 180 ? "warning" : ""}">
+          <span style="font-size:0.72rem;color:#94a3b8;font-weight:700;">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
+          <span id="exam-timer" class="timer-badge">${timerText}</span>
+        </div>
+        ${
+          !isReview
+            ? `<button id="btn-pause" class="btn btn-ghost-dark btn-sm" type="button">${state.paused ? "Resume" : "Pause"}</button>`
+            : ""
+        }
+        <button id="btn-calc" class="btn btn-ghost-dark btn-sm" type="button">${calcIconSvg()} Calculator</button>
+        <button id="btn-theme" class="btn btn-ghost-dark btn-sm btn-icon" type="button" title="Toggle theme">${themeIconSvg()}</button>
         ${
           isReview
             ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
-            : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit Test</button>`
+            : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
         }
       </div>
     </header>
@@ -624,15 +899,43 @@ function renderExamOrReview() {
       isReview && summary
         ? `
       <div class="score-banner">
-        <div class="score-metrics">
-          <div class="score-metric"><strong>${summary.totalScore} / ${summary.maxMarks}</strong><span>Total Score</span></div>
-          <div class="score-metric"><strong style="color:var(--success)">${summary.correct}</strong><span>Correct</span></div>
-          <div class="score-metric"><strong style="color:var(--danger)">${summary.wrong}</strong><span>Incorrect</span></div>
-          <div class="score-metric"><strong>${summary.unattempted}</strong><span>Unattempted</span></div>
-          <div class="score-metric"><strong>${formatTime(state.elapsedSec)}</strong><span>Time Taken</span></div>
+        <div class="score-top">
+          <div class="score-ring-wrap">
+            <div class="score-ring" style="--pct:${scorePct}">
+              <div class="score-ring-inner">${scorePct}%</div>
+            </div>
+            <div>
+              <div style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);font-weight:700;">Review Summary</div>
+              <div style="font-size:1.15rem;font-weight:800;">${escapeHtml(paper.id)} — ${escapeHtml(paper.branch_name || paper.branch)}</div>
+            </div>
+          </div>
+          <div class="score-metrics">
+            <div class="score-metric"><strong>${summary.totalScore} / ${summary.maxMarks}</strong><span>Score</span></div>
+            <div class="score-metric"><strong style="color:var(--success)">${summary.correct}</strong><span>Correct</span></div>
+            <div class="score-metric"><strong style="color:var(--danger)">${summary.wrong}</strong><span>Wrong</span></div>
+            <div class="score-metric"><strong>${summary.unattempted}</strong><span>Skipped</span></div>
+            <div class="score-metric"><strong>${formatTime(avgPerQ)}</strong><span>Avg / Q</span></div>
+          </div>
+          ${
+            nextUnsolved
+              ? `<button id="btn-next-paper" class="btn btn-success btn-sm" type="button">Next: ${escapeHtml(nextUnsolved.id)} →</button>`
+              : ""
+          }
         </div>
-        <div style="font-size:0.86rem;color:var(--muted);">
-          Reviewing <strong>${escapeHtml(paper.id)}</strong> — click any question in the palette to inspect solutions.
+        <div class="breakdown-strip">
+          ${questions
+            .map((item, idx) => {
+              const g = gradeQuestion(item, state.responses[item.qno]);
+              const icon = g.status === "correct" ? "✓" : g.status === "wrong" ? "✕" : "–";
+              const t = state.qTimes[item.qno] || 0;
+              return `
+              <button type="button" class="bd-chip ${g.status} ${idx === state.currentIdx ? "active" : ""}" data-jump="${idx}">
+                <strong class="mono">Q${idx + 1}</strong>
+                <span>${icon}</span>
+                <span class="mono" style="color:var(--muted)">${formatTime(t)}</span>
+              </button>`;
+            })
+            .join("")}
         </div>
       </div>
     `
@@ -641,25 +944,46 @@ function renderExamOrReview() {
 
     <div class="exam-layout">
       <section class="q-panel">
+        <div class="q-progress-strip">
+          <div style="width:${((state.currentIdx + 1) / questions.length) * 100}%"></div>
+        </div>
+
         <div class="q-header">
           <div class="q-header-left">
             <strong>Question ${state.currentIdx + 1} of ${questions.length}</strong>
             <span class="badge badge-primary">${escapeHtml(q.type || "MCQ")}</span>
-            <span class="badge badge-neutral">+${q.marks} / ${negMark}</span>
+            <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
             ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
             ${q.origPaperId ? `<span class="badge badge-neutral">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
           </div>
-          <button id="btn-bookmark" class="bm-btn ${isBookmarked ? "active" : ""}" type="button">
-            ${isBookmarked ? "★ Bookmarked" : "☆ Bookmark"}
-          </button>
+          <div class="q-header-right">
+            <span class="q-time-chip" title="Time spent on this question">
+              Q time: <span id="q-time-live">${formatTime(state.qTimes[q.qno] || 0)}</span>
+            </span>
+            <button id="btn-bookmark" class="bm-btn ${isBookmarked ? "active" : ""}" type="button">
+              ${isBookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            </button>
+          </div>
         </div>
 
         <div class="q-body">
           ${
+            !isReview && state.paused
+              ? `
+            <div class="pause-overlay">
+              <div style="font-size:1.3rem;font-weight:800;">Test Paused</div>
+              <p style="margin:0;color:#cbd5e1;max-width:340px;">The timer is paused and the question is hidden. Click below when you're ready to resume.</p>
+              <button id="btn-resume-curtain" class="btn btn-success btn-lg" type="button">Resume Test</button>
+            </div>
+          `
+              : ""
+          }
+
+          ${
             q.image && (!q.options || q.options.length === 0)
               ? `<div class="q-image-wrap">
                   <img class="q-image" src="./data/${escapeHtml(q.image)}" alt="Question ${q.qno}" data-zoom="./data/${escapeHtml(q.image)}" />
-                  <div style="font-size:0.75rem;color:var(--muted);margin-top:0.25rem;">Click image to zoom</div>
+                  <div class="zoom-hint">Click image to enlarge</div>
                 </div>`
               : `
                 <div class="q-text">${renderRichText(q.text)}</div>
@@ -668,6 +992,7 @@ function renderExamOrReview() {
                     (src) => `
                   <div class="q-image-wrap">
                     <img class="q-image" src="./data/${escapeHtml(src)}" alt="Question diagram" data-zoom="./data/${escapeHtml(src)}" />
+                    <div class="zoom-hint">Click image to enlarge</div>
                   </div>`
                   )
                   .join("")}
@@ -680,7 +1005,7 @@ function renderExamOrReview() {
             isReview && grade
               ? `
             <div class="review-box ${grade.status === "correct" ? "correct" : grade.status === "wrong" ? "wrong" : ""}">
-              <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
                 <div>
                   <strong>${
                     grade.mta
@@ -691,11 +1016,11 @@ function renderExamOrReview() {
                           ? "Incorrect ✕"
                           : "Unattempted"
                   }</strong>
-                  • Official Key: <strong>${escapeHtml(q.answer)}</strong>
-                  ${state.responses[q.qno] ? ` • Your Answer: <strong>${escapeHtml(state.responses[q.qno])}</strong>` : ""}
-                  • Marks: <strong>${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
+                  • Official Key: <strong class="mono">${escapeHtml(q.answer)}</strong>
+                  ${state.responses[q.qno] ? ` • Your Answer: <strong class="mono">${escapeHtml(state.responses[q.qno])}</strong>` : ""}
+                  • Marks: <strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
                 </div>
-                <a href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer" style="font-size:0.84rem;font-weight:600;">
+                <a class="review-link" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
                   Discuss on GATE Overflow ↗
                 </a>
               </div>
@@ -716,7 +1041,7 @@ function renderExamOrReview() {
               isReview
                 ? ""
                 : `<button id="btn-mark-next" class="btn btn-review" type="button">Mark for Review & Next</button>
-                   <button id="btn-clear" class="btn" type="button">Clear Response</button>`
+                   <button id="btn-clear" class="btn" type="button">Clear</button>`
             }
           </div>
           <div class="q-footer-group">
@@ -726,10 +1051,25 @@ function renderExamOrReview() {
             </button>
           </div>
         </div>
+
+        <div class="shortcut-bar">
+          ${
+            !isReview
+              ? `<span><span class="kbd">A</span>–<span class="kbd">D</span> Select</span>
+                 <span><span class="kbd">M</span> Mark</span>`
+              : ""
+          }
+          <span><span class="kbd">←</span> <span class="kbd">→</span> Navigate</span>
+          <span><span class="kbd">C</span> Calculator</span>
+          <span><span class="kbd">B</span> Bookmark</span>
+        </div>
       </section>
 
       <aside class="palette-card">
-        <h2 class="palette-title">Question Palette</h2>
+        <div class="palette-header">
+          <h2 class="palette-title">Question Palette</h2>
+          <span class="badge badge-neutral mono">${state.currentIdx + 1}/${questions.length}</span>
+        </div>
         <div class="palette-grid">
           ${questions
             .map(
@@ -744,26 +1084,33 @@ function renderExamOrReview() {
           ${
             isReview
               ? `
-            <div class="legend-item"><span class="legend-dot" style="background:#dcfce7;border-color:#16a34a;"></span> Correct</div>
-            <div class="legend-item"><span class="legend-dot" style="background:#fee2e2;border-color:#dc2626;"></span> Wrong</div>
-            <div class="legend-item"><span class="legend-dot" style="background:#f1f5f9;"></span> Skipped</div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Correct</span><span class="legend-count">${cntRevCorr}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Wrong</span><span class="legend-count">${cntRevWrong}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
           `
               : `
-            <div class="legend-item"><span class="legend-dot" style="background:#dcfce7;border-color:#22c55e;"></span> Answered</div>
-            <div class="legend-item"><span class="legend-dot" style="background:#fee2e2;border-color:#f87171;"></span> Not Answered</div>
-            <div class="legend-item"><span class="legend-dot" style="background:#ede9fe;border-color:#8b5cf6;"></span> Marked</div>
-            <div class="legend-item"><span class="legend-dot" style="background:#f1f5f9;"></span> Not Visited</div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Answered</span><span class="legend-count">${cntAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Unanswered</span><span class="legend-count">${cntNotAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--review-soft);border-color:var(--review-border);border-radius:50%;"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
           `
           }
         </div>
+        ${
+          !isReview
+            ? `<div class="palette-submit-wrap">
+                <button id="btn-submit-side" class="btn btn-success" style="width:100%;" type="button">Submit Test</button>
+              </div>`
+            : ""
+        }
       </aside>
     </div>
   `;
 
   appEl.querySelector("#btn-back")?.addEventListener("click", () => {
     if (!isReview) {
-      const ok = window.confirm("Leave current mock test? Unsubmitted answers will be lost.");
-      if (!ok) return;
+      promptLeaveExam();
+      return;
     }
     stopTimer();
     calcCtrl.hide();
@@ -771,11 +1118,24 @@ function renderExamOrReview() {
     render();
   });
 
+  appEl.querySelector("#btn-theme")?.addEventListener("click", toggleTheme);
   appEl.querySelector("#btn-calc")?.addEventListener("click", () => calcCtrl.toggle());
-  appEl.querySelector("#btn-submit")?.addEventListener("click", () => submitExam(false));
+  appEl.querySelector("#btn-submit")?.addEventListener("click", promptSubmitExam);
+  appEl.querySelector("#btn-submit-side")?.addEventListener("click", promptSubmitExam);
+  appEl.querySelector("#btn-pause")?.addEventListener("click", () => {
+    state.paused = !state.paused;
+    render();
+  });
+  appEl.querySelector("#btn-resume-curtain")?.addEventListener("click", () => {
+    state.paused = false;
+    render();
+  });
   appEl.querySelector("#btn-retake")?.addEventListener("click", () => {
     if (state.isMistakeDrill) startMistakeDrill();
     else startPaper(paper, "exam");
+  });
+  appEl.querySelector("#btn-next-paper")?.addEventListener("click", () => {
+    if (nextUnsolved) startPaper(nextUnsolved, "exam");
   });
   appEl.querySelector("#btn-bookmark")?.addEventListener("click", () => toggleBookmark(origPaperId, origQno));
 
@@ -855,6 +1215,61 @@ function renderExamOrReview() {
   );
 }
 
+function setupGlobalShortcuts() {
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!zoomModal.classList.contains("hidden")) {
+        closeZoom();
+        return;
+      }
+      if (!dialogOverlay.classList.contains("hidden")) {
+        closeDialog();
+        return;
+      }
+    }
+    if (state.view === "dashboard") return;
+    if (!dialogOverlay.classList.contains("hidden") || !zoomModal.classList.contains("hidden")) return;
+    if (calcCtrl?.isOpen()) return;
+    const tag = document.activeElement?.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+
+    const questions = state.activePaper?.questions || [];
+    const q = questions[state.currentIdx];
+    if (!q) return;
+    const isReview = state.view === "review";
+    const k = e.key.toLowerCase();
+
+    if (e.key === "ArrowRight") {
+      if (state.currentIdx < questions.length - 1) {
+        state.currentIdx += 1;
+        state.visited.add(questions[state.currentIdx].qno);
+        render();
+      }
+    } else if (e.key === "ArrowLeft") {
+      if (state.currentIdx > 0) {
+        state.currentIdx -= 1;
+        state.visited.add(questions[state.currentIdx].qno);
+        render();
+      }
+    } else if (k === "c") {
+      calcCtrl.toggle();
+    } else if (k === "b") {
+      toggleBookmark(q.origPaperId || state.activePaper.id, q.origQno || q.qno);
+    } else if (!isReview && !state.paused && ["a", "b", "c", "d"].includes(k) && (q.type || "MCQ") === "MCQ") {
+      state.responses[q.qno] = k.toUpperCase();
+      render();
+    } else if (!isReview && !state.paused && k === "m") {
+      state.marked.add(q.qno);
+      if (state.currentIdx < questions.length - 1) {
+        state.currentIdx += 1;
+        state.visited.add(questions[state.currentIdx].qno);
+      }
+      render();
+    }
+  });
+}
+
 function render() {
   if (state.view === "dashboard") {
     renderDashboard();
@@ -864,7 +1279,9 @@ function render() {
 }
 
 async function boot() {
+  applyTheme(state.theme);
   calcCtrl = initCalculator();
+  setupGlobalShortcuts();
   try {
     const res = await fetch("./data/catalog.json");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
