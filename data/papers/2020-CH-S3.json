@@ -1,0 +1,103 @@
+{
+  "id": "2020-CH-S3",
+  "year": 2020,
+  "session": 3,
+  "branch": "CH",
+  "branch_name": "Chemical Engineering",
+  "same_session_branches": [
+    "AR",
+    "BM",
+    "BT",
+    "CH",
+    "MA",
+    "MN",
+    "ST",
+    "XE",
+    "XL"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2020/ch_2020.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2020/ch_2020.pdf",
+  "fingerprint": "426fd2d99a65b308",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-CH-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CH-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "",
+      "image": "images/2020-CH-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "",
+      "image": "images/2020-CH-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CH-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "",
+      "image": "images/2020-CH-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-CH-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CH-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CH-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CH-S3/q10.png"
+    }
+  ]
+}

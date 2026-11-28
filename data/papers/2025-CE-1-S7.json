@@ -1,0 +1,100 @@
+{
+  "id": "2025-CE-1-S7",
+  "year": 2025,
+  "session": 7,
+  "branch": "CE-1",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "BT",
+    "CE-1",
+    "CH",
+    "GG-1",
+    "GG-2",
+    "PH"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE12025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE1_Keys.pdf",
+  "fingerprint": "496ed228f48a4fb8",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 Is there any good show _______ television tonight?\nSelect the most appropriate option to complete the above sentence.\n(A) in\n(B) at\n(C) within\n(D) on",
+      "image": "images/2025-CE-1-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.2 As the police officer was found guilty of embezzlement, he was _______ dismissed\nfrom the service in accordance with the Service Rules.\nSelect the most appropriate option to complete the above sentence.\n(A) sumptuously\n(B) brazenly\n(C) unintentionally\n(D) summarily",
+      "image": "images/2025-CE-1-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 The sum of the following infinite series is:\n1 1 1 1 1\n+ + + + +\u22ef\n1! 2! 3! 4! 5!\n(A) \ud835\udf0b\n1+\ud835\udc52 (B)\n(C) \ud835\udc52\u22121\n(D) \ud835\udc52",
+      "image": "images/2025-CE-1-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 A thin wire is used to construct all the edges of a cube of 1 m side by bending,\ncutting and soldering the wire. If the wire is 12 m long, what is the minimum number\nof cuts required to construct the wire frame to form the cube?\n(A) 3\n(B) 4\n(C) 6\n(D) 12",
+      "image": "images/2025-CE-1-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 The figures I, II and III are parts of a sequence. Which one of the following options\ncomes next in the sequence at IV?\n?\nI II III IV\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2025-CE-1-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 \u201cWhy do they pull down and do away with crooked streets, I wonder, which are my\ndelight, and hurt no man living? Every day the wealthier nations are pulling down\none or another in their capitals and their great towns: they do not know why they do\nit; neither do I. It ought to be enough, surely, to drive the great broad ways which\ncommerce needs and which are the life-channels of a modern city, without\ndestroying all history and all the humanity in between: the islands of the past.\u201d\n(From Hilaire Belloc\u2019s \u201cThe Crooked Streets\u201d)\nBased only on the information provided in the above passage, which one of the\nfollowing statements is true?\n(A) The author of the passage takes delight in wondering.\n(B) The wealthier nations are pulling down the crooked streets in their capitals.\n(C) In the past, crooked streets were only built on islands.\n(D) Great broad ways are needed to protect commerce and history.",
+      "image": "images/2025-CE-1-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 Rohit goes to a restaurant for lunch at about 1 PM. When he enters the restaurant,\nhe notices that the hour and minute hands on the wall clock are exactly coinciding.\nAfter about an hour, when he leaves the restaurant, he notices that the clock hands\nare again exactly coinciding. How much time (in minutes) did Rohit spend at the\nrestaurant?\n6 (A) 64\n11\n(B) 5 66\n13\n(C) 5 65\n11\n6 (D) 66\n13",
+      "image": "images/2025-CE-1-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 A color model is shown in the figure with color codes: Yellow (Y), Magenta (M),\nCyan (Cy), Red (R), Blue (Bl), Green (G), and Black (K).\nWhich one of the following options displays the color codes that are consistent with\nthe color model?\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2025-CE-1-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "(\ud835\udc65, \ud835\udc66) = (0.5, 0) 0.5 Q.9 A circle with center at and radius = intersects with another\ncircle with center at (\ud835\udc65, \ud835\udc66) = (1, 1) and radius = 1 at two points. One of the points\n(\ud835\udc65, \ud835\udc66) of intersection is:\n(A) (0, 0)\n(B) (0.2, 0.4)\n(0.5, 0.5) (C)\n(D) (1, 2)",
+      "image": "images/2025-CE-1-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "\ud835\udc5b-fold Q.10 An object is said to have an rotational symmetry if the object, rotated by an\n2\ud835\udf0b\nangle of , is identical to the original.\n\ud835\udc5b\nWhich one of the following objects exhibits 4-fold rotational symmetry about an\naxis perpendicular to the plane of the screen?\nNote: The figures shown are representative.\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2025-CE-1-S7/q10.png"
+    }
+  ]
+}

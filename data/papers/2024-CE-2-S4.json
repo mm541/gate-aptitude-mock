@@ -1,0 +1,99 @@
+{
+  "id": "2024-CE-2-S4",
+  "year": 2024,
+  "session": 4,
+  "branch": "CE-2",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "CE-2",
+    "IN",
+    "MA",
+    "MN",
+    "PE"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE224S4.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE2FinalAnswerKey.pdf",
+  "fingerprint": "22fed530dcbbf6f6",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[drizzle \u2192 rain \u2192 downpour] is analogous to [ ______ \u2192 quarrel \u2192 feud].\nWhich one of the given options is appropriate to fill the blank?\n(A) bicker\n(B) bog\n(C) dither\n(D) dodge",
+      "image": "images/2024-CE-2-S4/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 Statements:\n1. All heroes are winners.\n2. All winners are lucky people.\nInferences:\nI. All lucky people are heroes.\nII. Some lucky people are heroes.\nIII. Some winners are heroes.\nWhich of the above inferences can be logically deduced from statements 1 and 2?\n(A) Only I and II\n(B) Only II and III\n(C) Only I and III\n(D) Only III",
+      "image": "images/2024-CE-2-S4/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.3 A student was supposed to multiply a positive real number \ud835\udc5d with another positive\nreal number \ud835\udc5e. Instead, the student divided \ud835\udc5d by \ud835\udc5e. If the percentage error in the\nstudent\u2019s answer is 80%, the value of \ud835\udc5e is\n(A) 5\n(B) \u221a2\n(C) 2\n(D) \u221a5",
+      "image": "images/2024-CE-2-S4/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 20 2 If the sum of the first 20 consecutive positive odd numbers is divided by , the\nresult is\n(A) 1\n(B) 20\n(C) 2\n(D) 1/2",
+      "image": "images/2024-CE-2-S4/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 The ratio of the number of girls to boys in class VIII is the same as the ratio of the\nnumber of boys to girls in class IX. The total number of students (boys and girls) in\nclasses VIII and IX is 450 and 360, respectively. If the number of girls in classes\nVIII and IX is the same, then the number of girls in each class is\n(A) 150\n(B) 200\n(C) 250\n(D) 175\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-CE-2-S4/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 In the given text, the blanks are numbered (i)\u2212(iv). Select the best match for\nall the blanks.\n(i) (ii)\nYoko Roi stands as an author for standing as an honorary\n(iii) (iv)\nfellow, after she stood her writings that stand the freedom of\nspeech.\n(A) (i) out (ii) down (iii) in (iv) for\n(B) (i) down (ii) out (iii) by (iv) in\n(C) (i) down (ii) out (iii) for (iv) in\n(D) (i) out (ii) down (iii) by (iv) for",
+      "image": "images/2024-CE-2-S4/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 Seven identical cylindrical chalk-sticks are fitted tightly in a cylindrical container.\nThe figure below shows the arrangement of the chalk-sticks inside the cylinder.\nThe length of the container is equal to the length of the chalk-sticks. The ratio of\nthe occupied space to the empty space of the container is\n(A) 5/2\n(B) 7/2\n(C) 9/2\n(D) 3",
+      "image": "images/2024-CE-2-S4/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 The plot below shows the relationship between the mortality risk of cardiovascular\ndisease and the number of steps a person walks per day. Based on the data, which\none of the following options is true?\n1\nDisease\n0.8\nCardiovascular\n0.6\n0.4\nof\nRisk\n0.2\nMortality\n0\n0 5000 10000 15000 20000\nSteps/Day\n(A) The risk reduction on increasing the steps/day from 0 to 10000 is less than the risk\nreduction on increasing the steps/day from 10000 to 20000.\n(B) The risk reduction on increasing the steps/day from 0 to 5000 is less than the risk\nreduction on increasing the steps/day from 15000 to 20000.\n(C) For any 5000 increment in steps/day the largest risk reduction occurs on going from\n0 to 5000.\n(D) For any 5000 increment in steps/day the largest risk reduction occurs on going from\n15000 to 20000.",
+      "image": "images/2024-CE-2-S4/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Five cubes of identical size and another smaller cube are assembled as shown in\nFigure A. If viewed from direction X , the planar image of the assembly appears as\nFigure B.\nFigure A Figure B\nIf viewed from direction Y, the planar image of the assembly (Figure A) will\nappear as\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2024-CE-2-S4/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 Visualize a cube that is held with one of the four body diagonals aligned to the\nvertical axis. Rotate the cube about this axis such that its view remains unchanged.\nThe magnitude of the minimum angle of rotation is\n(A) 120\u00b0\n(B) 60\u00b0\n(C) 90\u00b0\n(D) 180\u00b0\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-CE-2-S4/q10.png"
+    }
+  ]
+}

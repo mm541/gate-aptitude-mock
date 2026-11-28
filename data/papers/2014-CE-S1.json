@@ -1,0 +1,184 @@
+{
+  "id": "2014-CE-S1",
+  "year": 2014,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2014-set-1",
+  "fingerprint": "e6b8ebb76514b4a2",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "A student is required to demonstrate a high level of comprehension of the subject, especially in the social sciences.\nThe word closest in meaning to comprehension is",
+      "options": [
+        "understanding",
+        "meaning",
+        "concentration",
+        "stability"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nOne of his biggest ______ was his ability to forgive.",
+      "options": [
+        "vice",
+        "virtues",
+        "choices",
+        "strength"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Rajan was not happy that Sajan decided to do the project on his own. On observing his unhappiness, Sajan explained to Rajan that he preferred to work independently.\nWhich one of the statements below is logically valid and can be inferred from the above sentences?",
+      "options": [
+        "Rajan has decided to work only in a group.",
+        "Rajan and Sajan were formed into a group against their wishes.",
+        "Sajan had decided to give in to Rajan?s request to work with him.",
+        "Rajan had believed that Sajan and he would be working together."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If [latex]y=5x^2+3[/latex], then the tangent at [latex]x=0,y=3[/latex]",
+      "options": [
+        "passes through [latex]x=0,y=0[/latex]",
+        "has a slope of +1",
+        "is parallel to the x-axis",
+        "has a slope of -1"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "1300",
+      "topic": "Numerical Ability",
+      "text": "A foundry has a fixed daily cost of Rs 50,000 whenever it operates and a variable cost of Rs 800Q, where Q is the daily production in tonnes. What is the cost of production in Rs per tonne for a daily production of 100 tonnes?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Find the odd one in the following group: ALRVX, EPVZB, ITZDF, OYEIK",
+      "options": [
+        "ALRVX",
+        "EPVZB",
+        "ITZDF",
+        "OYEIK"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building (the ground floor is numbered 1, the floor above it 2,and so on). Anuj lives on an even-numbered floor.Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors below Faisal?s floor. Dilip does not live on floor number 2. Eswar does not live on a floor immediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the following floor-person combinations is correct?\n[latex]\\begin{array}{|c|c|c|c|c|c|c|} \\hline & \\text{Anuj} & \\text{Bhola} & \\text{Chandan} & \\text{Dilip} & \\text{Eswar} & \\text{Faisal} \\\\ \\hline (A) & 6 & 2 & 5 & 1 & 3 & 4 \\\\ \\hline (B) & 2 & 6 & 5 & 1 & 3 & 4 \\\\ \\hline (C) & 4 & 2 & 6 & 3 & 1 & 5 \\\\ \\hline (D) & 2 & 4 & 6 & 1 & 3 & 5 \\\\ \\hline \\end{array}[/latex]",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "180",
+      "topic": "Numerical Ability",
+      "text": "The smallest angle of a triangle is equal to two thirds of the smallest angle of a quadrilateral. The ratio between the angles of the quadrilateral is 3:4:5:6. The largest angle of the triangle is twice its smallest angle. What is the sum, in degree, of the second largest angle of the triangle and the largest angle of the quadrilateral?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "One percent of the people of country X are taller than 6 ft. Two percent of the people of country Y are taller than 6 ft. There are thrice as many people in country X as in country Y. Taking both countries together, what is the percentage of people taller than 6 ft?",
+      "options": [
+        "3",
+        "2.5",
+        "1.5",
+        "1.25"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure. Which of the following are true? (k percentile is the value such that k percent of the data fall below that value)\nbr>i. On average, it rains more in July than in December\nii. Every year, the amount of rainfall in August is more than that in January\niii. July rainfall can be estimated with better confidence than February rainfall\niv. In August, there is at least 500 mm of rainfall",
+      "options": [
+        "(i) and (ii)",
+        "(i) and (iii)",
+        "(ii) and (iii)",
+        "(iii) and (iv)"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2014-CE-S1/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2014-CE-S1/q10_1.jpg"
+    }
+  ]
+}

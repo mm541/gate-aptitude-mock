@@ -1,0 +1,95 @@
+{
+  "id": "2026-EC-S7",
+  "year": 2026,
+  "session": 7,
+  "branch": "EC",
+  "branch_name": "Electronics & Communication Engineering",
+  "same_session_branches": [
+    "EC"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
+  "fingerprint": "016f701399fb9690",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "the word \u2018nocturnal\u2019 is _________. Q.1 Among the following options, the antonym of\n(A) normal\n(B) diurnal\n(C) abnormal\n(D) exceptional",
+      "image": "images/2026-EC-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 The statements (S1), (S2), and (S3) pertain to the scores obtained by students in\nan exam. The maximum possible marks in the exam is 150.\n(S1) The highest score is 100.\n(S2) The fourth highest score is 76.\n(S3) There are at least four students whose scores are within 25 of each other.\nWhich one of the following options is necessarily correct?\n(A) (S1) and (S2) together imply (S3)\n(B) (S1) and (S3) together imply (S2)\n(C) (S2) and (S3) together imply (S1)\n(D) (S1) implies (S3)",
+      "image": "images/2026-EC-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.3 The figure below has exactly three intersecting line segments with a rectangular\nportion WXYZ missing. Which one of the following options P, Q, R, and S is the\nmissing portion WXYZ?\nP Q\nR S\nP\n(A)\nQ\n(B)\n(C) R\n(D) S",
+      "image": "images/2026-EC-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 Real numbers \ud835\udc66, \ud835\udc5d, and \ud835\udc5b (all greater than 1) satisfy\n(log \ud835\udc66)(log \ud835\udc5d) = 16,\n\ud835\udc5d 1/\ud835\udc5b \ud835\udc66 1/\ud835\udc5b\nwhere the logarithms are taken to the bases \ud835\udc5d 1/\ud835\udc5b and \ud835\udc66 1/\ud835\udc5b .\nThe value of \ud835\udc5b is ________\n(A) 2\n(B) 4\n(C) 8\n(D) 16",
+      "image": "images/2026-EC-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 The following observation is made about the scores obtained by 100 students in an\nexam:\n\u2018For each student, there exists another student in the class such that their scores are\nat most ten marks away.\u2019\nIf the above statement is false, which one of the following statements is necessarily\ntrue?\n(A) For each student, the scores of all the other students are more than 10 marks away.\n(B) There exists at least one student in the class for whom the scores of all the other\nstudents are more than 10 marks away.\n(C) There is exactly one student in the class for whom the scores of some students are\nmore than 10 marks away.\n(D) For each student, the score of exactly one other student is more than 10 marks\naway.",
+      "image": "images/2026-EC-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.6 Each one of the following clues contains a keyword that is partially filled.\nClue 1: Synonym of recognize (8 letters): _ D _ NT_ FY\nClue 2: A story long enough to fill a book (5 letters): _ _ _ EL\nClue 3: Two of something (6 letters): _ _ _ PLE\nClue 4: A fraction of something, split equally into two parts (4 letters): _ _ _ F\nThe first letter of each of the keywords can be rearranged to form a four-letter\nword.\nWhich one of the options below is a possible choice for the four-letter word?\n(A) CHIN\n(B) COIN\n(C) ITCH\n(D) NOSE",
+      "image": "images/2026-EC-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 Three children P, Q, R and two grown-ups X, Y play a badminton doubles\ntournament. X and Y are parents to two of the children playing. The child of X is\nnot the same as the child of Y. Exactly one of the children does not have a parent\nplaying in the tournament. The following rules are followed:\n(i) A parent and his/her child cannot be on the same team.\n(ii) A match can feature at most one parent and his/her child, that is, a\nmaximum of one parent-child pair can play in a match.\nThe following matches were played:\nTEAM 1 TEAM 2\nMATCH 1 P and X Q and R\nMATCH 2 P and R X and Y\nMATCH 3 R and X Q and Y\nWhich one of the following options is correct?\n(A) P does not have any parent playing\n(B) Q does not have any parent playing\n(C) R does not have any parent playing\n(D) X does not have a child playing",
+      "image": "images/2026-EC-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\ud835\udc43 \ud835\udc58. Q.8 Let represent the perimeter of a square with sides of length The value of the\n\ud835\udc58\nexpression \ud835\udc43 + \ud835\udc43 + \ud835\udc43 + \u22ef + \ud835\udc43 is __________ 1 2 3 10\n(A) 55\n(B) 110\n(C) 220\n(D) 440",
+      "image": "images/2026-EC-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 The city of Atlantis was crafted by the God of the seas, Poseidon. It was made\nof alternating concentric circular rings of land (shaded) and water (not shaded)\nas represented in the figure (not to scale). The radius of Inner Island was\n2.5 stades (a unit of length used in ancient Greece). The water surrounding\nInner Island was one stade wide (length AB). This was surrounded by two pairs\nof alternating rings of land and water. The first pair of land and water was two\nstades wide each (lengths BC and CD), and the outer pair is three stades wide\neach (lengths DE and EF).\nThe ratio of the surface area of the land to that of the water in the city of Atlantis\nis _________ (round off to two decimal places).\n(A) 0.45\n(B) 0.60\n(C) 0.75\n(D) 0.90",
+      "image": "images/2026-EC-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 If\nThen\nP Q\nR S\n(A) P\n(B) Q\n(C) R\n(D) S",
+      "image": "images/2026-EC-S7/q10.png"
+    }
+  ]
+}

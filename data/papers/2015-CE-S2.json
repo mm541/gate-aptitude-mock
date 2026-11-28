@@ -1,0 +1,192 @@
+{
+  "id": "2015-CE-S2",
+  "year": 2015,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2015-set-2",
+  "fingerprint": "32832f692e450032",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nThe official answered __________ that the complaints of the citizen would be looked into.",
+      "options": [
+        "respectably",
+        "respectfully",
+        "reputably",
+        "respectively"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the statement where underlined word is used correctly.",
+      "options": [
+        "The minister [latex]\\underline{\\text{insured}}[/latex] the victims that everything would be all right.",
+        "He [latex]\\underline{\\text{ensured}}[/latex] that the company will not have to bear any loss.",
+        "The actor got himself [latex]\\underline{\\text{ensured}}[/latex] against any accident.",
+        "The teacher [latex]\\underline{\\text{insured}}[/latex] students of good results."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "which word is not a synonym for the word vernacular?",
+      "options": [
+        "regional",
+        "indigenous",
+        "indigent",
+        "colloquial"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Mr. Vivek walks 6 meters North-east, then turns and walks 6 meters South-east, both at 60 degrees to east. He further moves 2 meters South and 4 meters West. What is the straight distance in meters between the point he started from and the point he finally reached?",
+      "options": [
+        "[latex]2\\sqrt{2}[/latex]",
+        "[latex]2[/latex]",
+        "[latex]\\sqrt{2}[/latex]",
+        "[latex]\\frac{1}{\\sqrt{2}}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Four cards are randomly selected from a pack of 52 cards. If the first two cards are kings, what is the probability that the third card is a king?",
+      "options": [
+        "[latex]\\frac{4}{52}[/latex]",
+        "[latex]\\frac{2}{50}[/latex]",
+        "[latex]\\left ( \\frac{1}{52}\\right )\\times\\left ( \\frac{1}{52}\\right ) \\\\[/latex]",
+        "[latex]\\left ( \\frac{1}{52}\\right )\\times\\left ( \\frac{1}{51}\\right ) \\times\\left ( \\frac{1}{50}\\right ) \\\\[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The word similar in meaning to 'dreary' is",
+      "options": [
+        "cheerful",
+        "dreamy",
+        "hard",
+        "dismal"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The given question is followed by two statements; select the most appropriate option that solves the question.\nCapacity of a solution tank A is 70% of the capacity of tank B. How many gallons of solution are in tank A and tank B?\nStatements:\nI. Tank A is 80% full and tank B is 40% full.\nII. Tank A if full contains 14,000 gallons of solution.",
+      "options": [
+        "Statement I alone is sufficient.",
+        "Statement II alone is sufficient.",
+        "Either statement I or II alone is sufficient.",
+        "Both the statements I and II together are sufficient."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "How many four digit numbers can be formed with the 10 digits 0,1,2, . . . ,9 if no number can start with 0 and if repetitions are not allowed?",
+      "options": [
+        "14523",
+        "4536",
+        "4578",
+        "9853"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Read the following table giving sales data of five types of batteries for years 2006 to 2012:\n[latex]\\begin{array}{|l|l|l|l|l|l|} \\hline \\text{Year} & \\text{Type I} & \\text{Type II} & \\text{Type III} & \\text{Type IV} & \\text{Type V} \\\\ \\hline 2006 & 75 & 144 & 144 & 102 & 108 \\\\ \\hline 2007 & 90 & 126 & 102 & 84 & 126 \\\\ \\hline 2008 & 96 & 114 & 75 & 105 & 135 \\\\ \\hline 2009 & 105 & 60 & 165 & 45 & 120 \\\\ \\hline 2010 & 90 & 75 & 135 & 75 & 90 \\\\ \\hline 2011 & 105 & 60 & 165 & 45 & 120 \\\\ \\hline 2012 & 115 & 85 & 160 & 100 & 145 \\\\ \\hline \\end{array}[/latex]\nOut of the following, which type of battery achieved highest growth between the years 2006 and 2012?",
+      "options": [
+        "Type V",
+        "Type III",
+        "Type II",
+        "Type I"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "There are 16 teachers who can teach Thermodynamics (TD), 11 who can teach Electrical Sciences (ES), and 5 who can teach both TD and Engineering Mechanics (EM). There are a total of 40 teachers, 6 cannot teach any of the three subjects, i.e. EM, ES or TD. 6 can teach only ES. 4 can teach all three subjects, i.e. EM, ES, and TD. 4 can teach ES and TD. How many can teach both ES and EM but not TD?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

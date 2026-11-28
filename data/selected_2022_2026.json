@@ -1,0 +1,2790 @@
+[
+  {
+    "id": "2026-DA-S8",
+    "year": 2026,
+    "session": 8,
+    "branch": "DA",
+    "branch_name": "Data Science & Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf",
+    "same_session_branches": [
+      "AR",
+      "DA"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2026-EC-S7",
+    "year": 2026,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf",
+    "same_session_branches": [
+      "EC"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2026-ME-S6",
+    "year": 2026,
+    "session": 6,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/ME.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/ME_Keys.pdf",
+    "same_session_branches": [
+      "BM",
+      "CE-2",
+      "ME",
+      "MT"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2026-EE-S5",
+    "year": 2026,
+    "session": 5,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
+    "same_session_branches": [
+      "CE-1",
+      "EE",
+      "PI"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2026-AE-S2",
+    "year": 2026,
+    "session": 2,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AE_Keys.pdf",
+    "same_session_branches": [
+      "AE",
+      "BT",
+      "CH",
+      "CY",
+      "GE",
+      "PH",
+      "XH-C1"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2026-IN-S1",
+    "year": 2026,
+    "session": 1,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/IN.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/IN_Keys.pdf",
+    "same_session_branches": [
+      "AG",
+      "ES",
+      "GG-1",
+      "GG-2",
+      "IN",
+      "MA",
+      "MN",
+      "TF",
+      "XE",
+      "XL"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-CE-2-S8",
+    "year": 2025,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE22025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE2_Keys.pdf",
+    "same_session_branches": [
+      "CE-2",
+      "MN",
+      "ST",
+      "XE",
+      "XL"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-CE-1-S7",
+    "year": 2025,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE12025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE1_Keys.pdf",
+    "same_session_branches": [
+      "BT",
+      "CE-1",
+      "CH",
+      "GG-1",
+      "GG-2",
+      "PH"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-EC-S6",
+    "year": 2025,
+    "session": 6,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
+    "same_session_branches": [
+      "BM",
+      "EC",
+      "EY",
+      "GE",
+      "XH-C1"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "MTA*",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-DA-S5",
+    "year": 2025,
+    "session": 5,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/DA2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/DA_Keys.pdf",
+    "same_session_branches": [
+      "AE",
+      "CY",
+      "DA",
+      "ES",
+      "PI"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-EE-S4",
+    "year": 2025,
+    "session": 4,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
+    "same_session_branches": [
+      "EE"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2025-ME-S3",
+    "year": 2025,
+    "session": 3,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/ME2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/ME_Keys.pdf",
+    "same_session_branches": [
+      "AR",
+      "ME",
+      "PE"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-EE-S8",
+    "year": 2024,
+    "session": 8,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EE24S8.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/EEFinalAnswerKey.pdf",
+    "same_session_branches": [
+      "EE"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-EC-S7",
+    "year": 2024,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
+    "same_session_branches": [
+      "EC"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-CE-2-S4",
+    "year": 2024,
+    "session": 4,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE224S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE2FinalAnswerKey.pdf",
+    "same_session_branches": [
+      "CE-2",
+      "IN",
+      "MA",
+      "MN",
+      "PE"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-CE-1-S3",
+    "year": 2024,
+    "session": 3,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE124S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE1FinalAnswerKey.pdf",
+    "same_session_branches": [
+      "BM",
+      "CE-1",
+      "CH",
+      "EY",
+      "GG-1",
+      "GG-2",
+      "XH-C1"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-ME-S2",
+    "year": 2024,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/ME24S2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MEFinalAnswerKey.pdf",
+    "same_session_branches": [
+      "GE",
+      "ME",
+      "PH"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2024-DA-S1",
+    "year": 2024,
+    "session": 1,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/DA24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/DAFinalAnswerKey.pdf",
+    "same_session_branches": [
+      "AR",
+      "CY",
+      "DA",
+      "ES",
+      "PI"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 1,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-CE-2-S8",
+    "year": 2023,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce2_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE2_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "CE-2",
+      "MN"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-CE-1-S7",
+    "year": 2023,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce1_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE1_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "CE-1",
+      "ST"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-AE-S6",
+    "year": 2023,
+    "session": 6,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ae_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AE_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "AE",
+      "AG",
+      "BT",
+      "CH",
+      "EY",
+      "GE",
+      "MT",
+      "NM",
+      "PH",
+      "PI",
+      "TF"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-IN-S5",
+    "year": 2023,
+    "session": 5,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/in_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/IN_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "GG-1",
+      "GG-2",
+      "IN",
+      "MA",
+      "PE",
+      "XE",
+      "XL"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-EC-S4",
+    "year": 2023,
+    "session": 4,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "BM",
+      "CY",
+      "EC"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-EE-S3",
+    "year": 2023,
+    "session": 3,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ee_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EE_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "EE",
+      "ES",
+      "XH"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2023-ME-S2",
+    "year": 2023,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/me_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/ME_ANS_GATE2023.pdf",
+    "same_session_branches": [
+      "AR",
+      "ME"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-AE-S8",
+    "year": 2022,
+    "session": 8,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ae_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ae_2022.pdf",
+    "same_session_branches": [
+      "AE",
+      "GE",
+      "ME"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B OR C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 8,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-PE-S7",
+    "year": 2022,
+    "session": 7,
+    "branch": "PE",
+    "branch_name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/pe_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/pe_2022.pdf",
+    "same_session_branches": [
+      "AR",
+      "ME",
+      "PE"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 7,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-XE-S6",
+    "year": 2022,
+    "session": 6,
+    "branch": "XE",
+    "branch_name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/xe_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/xe_2022.pdf",
+    "same_session_branches": [
+      "XE",
+      "XL"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 6,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-PH-S5",
+    "year": 2022,
+    "session": 5,
+    "branch": "PH",
+    "branch_name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ph_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ph_2022.pdf",
+    "same_session_branches": [
+      "BT",
+      "CE",
+      "EY",
+      "PH"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 5,
+        "type": "MCQ",
+        "answer": "MTA",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-IN-S4",
+    "year": 2022,
+    "session": 4,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/in_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/in_2022.pdf",
+    "same_session_branches": [
+      "AG",
+      "CH",
+      "CY",
+      "GG",
+      "IN",
+      "PI",
+      "TF",
+      "XH"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 4,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-EC-S3",
+    "year": 2022,
+    "session": 3,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
+    "same_session_branches": [
+      "EC",
+      "ES",
+      "MN",
+      "MT",
+      "NM",
+      "ST"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 3,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      }
+    ]
+  },
+  {
+    "id": "2022-EE-S2",
+    "year": 2022,
+    "session": 2,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ee_2022.pdf",
+    "same_session_branches": [
+      "EE",
+      "MA"
+    ],
+    "keys": [
+      {
+        "qno": 1,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "D",
+        "marks": 1
+      },
+      {
+        "qno": 2,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 3,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 4,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 1
+      },
+      {
+        "qno": 5,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 1
+      },
+      {
+        "qno": 6,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      },
+      {
+        "qno": 7,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 8,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "B",
+        "marks": 2
+      },
+      {
+        "qno": 9,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "A",
+        "marks": 2
+      },
+      {
+        "qno": 10,
+        "session": 2,
+        "type": "MCQ",
+        "answer": "C",
+        "marks": 2
+      }
+    ]
+  }
+]

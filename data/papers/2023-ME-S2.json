@@ -1,0 +1,96 @@
+{
+  "id": "2023-ME-S2",
+  "year": 2023,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "Mechanical Engineering",
+  "same_session_branches": [
+    "AR",
+    "ME"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/me_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/ME_ANS_GATE2023.pdf",
+  "fingerprint": "993743a3f8a97f2b",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 He did not manage to fix the car himself, so he _______ in the garage.\n(A) got it fixed\n(B) getting it fixed\n(C) gets fixed\n(D) got fixed",
+      "image": "images/2023-ME-S2/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Planting : Seed : : Raising : _____\n(By word meaning)\n(A) Child\n(B) Temperature\n(C) Height\n(D) Lift",
+      "image": "images/2023-ME-S2/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 A certain country has 504 universities and 25951 colleges. These are categorised into\nGrades I, II, and III as shown in the given pie charts.\nWhat is the percentage, correct to one decimal place, of higher education institutions\n(colleges and universities) that fall into Grade III?\n(A) 22.7\n(B) 23.7\n(C) 15.0\n(D) 66.8",
+      "image": "images/2023-ME-S2/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 The minute-hand and second-hand of a clock cross each other _______ times\nbetween 09:15:00 AM and 09:45:00 AM on a day.\n(A) 30\n(B) 15\n(C) 29\n(D) 31",
+      "image": "images/2023-ME-S2/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 The symbols , , , and are to be filled, one in each box, as shown below.\nThe rules for filling in the four symbols are as follows.\n1) Every row and every column must contain each of the four symbols.\n2) Every 2\u00d72 square delineated by bold lines must contain each of the four\nsymbols.\nWhich symbol will occupy the box marked with \u2018 \u2019 in the partially filled figure?\n(A)\n(B)\n(C)\n(D)\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-ME-S2/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 In a recently held parent-teacher meeting, the teachers had very few complaints\nabout Ravi. After all, Ravi was a hardworking and kind student. Incidentally, almost\nall of Ravi\u2019s friends at school were hardworking and kind too. But the teachers drew\nattention to Ravi\u2019s complete lack of interest in sports. The teachers believed that,\nalong with some of his friends who showed similar disinterest in sports, Ravi needed\nto engage in some sports for his overall development.\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty?\n(A) All of Ravi\u2019s friends are hardworking and kind.\n(B) No one who is not a friend of Ravi is hardworking and kind.\n(C) None of Ravi\u2019s friends are interested in sports.\nSome of Ravi\u2019s friends are hardworking and kind. (D)",
+      "image": "images/2023-ME-S2/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Consider the following inequalities\n\ud835\udc5d 2 \u2212 4\ud835\udc5e < 4\n3\ud835\udc5d + 2\ud835\udc5e < 6\nwhere \ud835\udc5d and \ud835\udc5e are positive integers.\nThe value of (\ud835\udc5d + \ud835\udc5e) is _______.\n(A) 2\n(B) 1\n(C) 3\n(D) 4",
+      "image": "images/2023-ME-S2/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 Which one of the sentence sequences in the given options creates a coherent\nnarrative?\n(i) I could not bring myself to knock.\n(ii) There was a murmur of unfamiliar voices coming from the big drawing\nroom and the door was firmly shut.\n(iii) The passage was dark for a bit, but then it suddenly opened into a bright\nkitchen.\n(iv) I decided I would rather wander down the passage.\n(A) (iv), (i), (iii), (ii)\n(B) (iii), (i), (ii), (iv)\n(C) (ii), (i), (iv), (iii)\n(D) (i), (iii), (ii), (iv)",
+      "image": "images/2023-ME-S2/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 How many pairs of sets (S,T) are possible among the subsets of {1, 2, 3, 4, 5, 6}\nthat satisfy the condition that S is a subset of T?\n(A) 729\n(B) 728\n(C) 665\n(D) 664",
+      "image": "images/2023-ME-S2/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 An opaque pyramid (shown below), with a square base and isosceles faces, is\nsuspended in the path of a parallel beam of light, such that its shadow is cast on a\nscreen oriented perpendicular to the direction of the light beam. The pyramid can\nbe reoriented in any direction within the light beam. Under these conditions, which\none of the shadows P , Q , R , and S is NOT possible?\n(A) P\n(B) Q\n(C) R\n(D) S\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-ME-S2/q10.png"
+    }
+  ]
+}

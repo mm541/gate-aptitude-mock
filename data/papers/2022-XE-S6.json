@@ -1,0 +1,96 @@
+{
+  "id": "2022-XE-S6",
+  "year": 2022,
+  "session": 6,
+  "branch": "XE",
+  "branch_name": "Engineering Sciences",
+  "same_session_branches": [
+    "XE",
+    "XL"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/xe_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/xe_2022.pdf",
+  "fingerprint": "6bfb9629e19c5743",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.1 The movie was funny and I _________.\n(A) could help laughing\n(B) couldn\u2019t help laughed\n(C) couldn\u2019t help laughing\n(D) could helped laughed",
+      "image": "images/2022-XE-S6/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 : : .\n\ud835\udc65\u2236\ud835\udc66\u2236\ud835\udc67\nWhat is the value of ?\n(A) 0.75\n(B) 1.25\n(C) 2.25\n(D) 3.25",
+      "image": "images/2022-XE-S6/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3\nBoth the numerator and the denominator of are increased by a positive\ninteger, \ud835\udc65, and those of are decreased by the same integer. This operation\nresults in the same value for both the fractions.\nWhat is the value of \ud835\udc65?\n(A) 1\n(B) 2\n(C) 3\n(D) 4",
+      "image": "images/2022-XE-S6/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.4 A survey of 450 students about their subjects of interest resulted in the\nfollowing outcome.\n\uf0b7 150 students are interested in Mathematics.\n\uf0b7 200 students are interested in Physics.\n\uf0b7 175 students are interested in Chemistry.\n\uf0b7 50 students are interested in Mathematics and Physics.\n\uf0b7 60 students are interested in Physics and Chemistry.\n\uf0b7 40 students are interested in Mathematics and Chemistry.\n\uf0b7 30 students are interested in Mathematics, Physics and Chemistry.\n\uf0b7 Remaining students are interested in Humanities.\nBased on the above information, the number of students interested in\nHumanities is\n(A) 10\n(B) 30\n(C) 40\n(D) 45",
+      "image": "images/2022-XE-S6/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5\nFor the picture shown above, which one of the following is the correct picture\nrepresenting reflection with respect to the mirror shown as the dotted line?\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2022-XE-S6/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 In the last few years, several new shopping malls were opened in the city. The\ntotal number of visitors in the malls is impressive. However, the total revenue\ngenerated through sales in the shops in these malls is generally low.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Fewer people are visiting the malls but spending more\n(B) More people are visiting the malls but not spending enough\n(C) More people are visiting the malls and spending more\n(D) Fewer people are visiting the malls and not spending enough",
+      "image": "images/2022-XE-S6/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 In a partnership business the monthly investment by three friends for the first\nsix months is in the ratio 3: 4: 5. After six months, they had to increase their\nmonthly investments by 10%, 15% and 20%, respectively, of their initial\nmonthly investment. The new investment ratio was kept constant for the next\nsix months.\nWhat is the ratio of their shares in the total profit (in the same order) at the end\nof the year such that the share is proportional to their individual total investment\nover the year?\n(A) 22 : 23 : 24\n(B) 22 : 33 : 50\n(C) 33 : 46 : 60\n(D) 63 : 86 : 110",
+      "image": "images/2022-XE-S6/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 Consider the following equations of straight lines:\nLine L1: 2\ud835\udc65 3\ud835\udc66 5\nLine L2: 3\ud835\udc65 2\ud835\udc66 8\n4\ud835\udc65 6\ud835\udc66 5 Line L3:\nLine L4: 6\ud835\udc65 9\ud835\udc66 6\nWhich one among the following is the correct statement?\n(A) L1 is parallel to L2 and L1 is perpendicular to L3\n(B) L2 is parallel to L4 and L2 is perpendicular to L1\n(C) L3 is perpendicular to L4 and L3 is parallel to L2\n(D) L4 is perpendicular to L2 and L4 is parallel to L3",
+      "image": "images/2022-XE-S6/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.9 Given below are two statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some soaps are clean.\nStatement 2: All clean objects are wet.\nConclusion I: Some clean objects are soaps.\nConclusion II: No clean object is a soap.\nConclusion III: Some wet objects are soaps.\nConclusion IV: All wet objects are soaps.\nWhich one of the following options can be logically inferred?\n(A) Only conclusion I is correct\n(B) Either conclusion I or conclusion II is correct\n(C) Either conclusion III or conclusion IV is correct\n(D) Only conclusion I and conclusion III are correct",
+      "image": "images/2022-XE-S6/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 An ant walks in a straight line on a plane leaving behind a trace of its\nmovement. The initial position of the ant is at point P facing east.\nThe ant first turns 72 o anticlockwise at P, and then does the following two\nsteps in sequence exactly FIVE times before halting.\n1. moves forward for 10 cm.\n2. turns 144 o clockwise.\nThe pattern made by the trace left behind by the ant is\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2022-XE-S6/q10.png"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2023-EC-S4",
+  "year": 2023,
+  "session": 4,
+  "branch": "EC",
+  "branch_name": "Electronics & Communication Engineering",
+  "same_session_branches": [
+    "BM",
+    "CY",
+    "EC"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf",
+  "fingerprint": "6138309da9bd279c",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\u201cI cannot support this proposal. My ________ will not permit it.\u201d Q.1\n(A) conscious\n(B) consensus\n(C) conscience\n(D) consent",
+      "image": "images/2023-EC-S4/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Courts : _______ : : Parliament : Legislature\n(By word meaning)\n(A) Judiciary\n(B) Executive\n(C) Governmental\n(D) Legal",
+      "image": "images/2023-EC-S4/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 What is the smallest number with distinct digits whose digits add up to 45?\n(A) 123555789\n(B) 123457869\n(C) 123456789\n(D) 99999",
+      "image": "images/2023-EC-S4/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.4 In a class of 100 students,\n(i) there are 30 students who neither like romantic movies nor comedy movies,\n(ii) the number of students who like romantic movies is twice the number of\nstudents who like comedy movies, and\n(iii) the number of students who like both romantic movies and comedy movies\nis 20.\nHow many students in the class like romantic movies?\n(A) 40\n(B) 20\n(C) 60\n(D) 30",
+      "image": "images/2023-EC-S4/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 How many rectangles are present in the given figure?\n. .\n(A) 8\n(B) 9\n(C) 10\n(D) 12\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-EC-S4/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Forestland is a planet inhabited by different kinds of creatures. Among other\ncreatures, it is populated by animals all of whom are ferocious. There are also\ncreatures that have claws, and some that do not. All creatures that have claws are\nferocious.\nBased only on the information provided above, which one of the following options\ncan be logically inferred with certainty?\n(A) All creatures with claws are animals.\n(B) Some creatures with claws are non-ferocious.\n(C) Some non-ferocious creatures have claws.\n(D) Some ferocious creatures are creatures with claws.",
+      "image": "images/2023-EC-S4/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Which one of the following options represents the given graph?\n(A) \u2212 x ( )\nf = x 2 x 2\n\u2212 (B) ( ) x\n= f\nx x . 2\n( ) \u2212 = x\n(C) f x x 2\n( ) \u2212 = x\n(D) f x x . 2",
+      "image": "images/2023-EC-S4/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 Which one of the following options can be inferred from the given passage alone?\nWhen I was a kid, I was partial to stories about other worlds and\ninterplanetary travel. I used to imagine that I could just gaze off into space\nand be whisked to another planet.\n[Excerpt from The Truth about Stories by T. King]\nIt is a child\u2019s description of what he or she likes. (A)\n(B) It is an adult\u2019s memory of what he or she liked as a child.\n(C) The child in the passage read stories about interplanetary travel only in parts.\n(D) It teaches us that stories are good for children.",
+      "image": "images/2023-EC-S4/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Out of 1000 individuals in a town, 100 unidentified individuals are covid positive.\nDue to lack of adequate covid-testing kits, the health authorities of the town devised\na strategy to identify these covid-positive individuals. The strategy is to:\n(i) Collect saliva samples from all 1000 individuals and randomly group\nthem into sets of 5.\n(ii) Mix the samples within each set and test the mixed sample for covid.\n(iii) If the test done in (ii) gives a negative result, then declare all the 5\nindividuals to be covid negative.\n(iv) If the test done in (ii) gives a positive result, then all the 5 individuals\nare separately tested for covid.\nGiven this strategy, no more than _______ testing kits will be required to identify\nall the 100 covid positive individuals irrespective of how they are grouped.\n(A) 700\n(B) 600\n(C) 800\n(D) 1000",
+      "image": "images/2023-EC-S4/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 A 100 cm \u00d7 32 cm rectangular sheet is folded 5 times. Each time the sheet is folded,\nthe long edge aligns with its opposite side. Eventually, the folded sheet is a rectangle\nof dimensions 100 cm \u00d7 1 cm.\nThe total number of creases visible when the sheet is unfolded is _______.\n(A) 32\n(B) 5\n(C) 31\n(D) 63\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-EC-S4/q10.png"
+    }
+  ]
+}

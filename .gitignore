@@ -1,0 +1,6 @@
+data/raw_keys/
+data/raw_qps/
+notes/
+__pycache__/
+*.pyc
+.DS_Store

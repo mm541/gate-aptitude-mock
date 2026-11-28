@@ -1,0 +1,196 @@
+{
+  "id": "2017-ME-S1",
+  "year": 2017,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2017-set-1",
+  "fingerprint": "40d0c46b6a03d0d8",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "He was one of my best _______ and I felt his loss _____",
+      "options": [
+        "friend, keenly",
+        "friends, keen",
+        "friend, keener",
+        "friends, keenly"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "As the two speakers become increasingly agitated, the debate became _____",
+      "options": [
+        "lukewarm",
+        "poetic",
+        "forgiving",
+        "heated"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A right-angled cone (with base radius 5 cm and height 12 cm), as shown in the figure below, is rolled on the ground keeping the point P fixed until the point Q (at the base of the cone, as shown) touches the ground again.\nBy what angle (in radians) about P does the cone travel?",
+      "options": [
+        "[latex]\\frac{5\\pi}{12} [/latex]",
+        "[latex]\\frac{5\\pi}{24} [/latex]",
+        "[latex]\\frac{24\\pi}{5} [/latex]",
+        "[latex]\\frac{10\\pi}{13} [/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-ME-S1/q3_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2017-ME-S1/q3_1.jpg"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In a company with 100 employees, 45 earn Rs.20,000 per month, 25 earn Rs.30000, 20 earn Rs.40000, 8 earn Rs.60000, and 2 earn Rs.150,000. The median of the salaries is",
+      "options": [
+        "Rs.20,000",
+        "Rs.30,000",
+        "Rs.32,300",
+        "Rs. 40,000"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "P , Q and R talk about S's car collection. P states that S has at least 3 cars. Q believes that S has less than 3 cars. R indicates that to its knowledge, S has at least one car. Only one of P,Q and R is right. The number of cars owned by S is.",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "Cannot be determined."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "\"Here, throughout the early 1820s, Stuart continued to fight is losing battle to allow his sepoys to wear their caste-marks and their own choice of facial hair on parade, being again reprimanded by the commander-in-chief. His retort that 'A stronger instance than this of European prejudice with relation to this country has never come under my observations' had no effect on his superiors.\"\nAccording to this paragraph, which of the statements below is most accurate?",
+      "options": [
+        "Stuart's commander-in-chief was moved by this demonstration of his prejudice.",
+        "The Europeans were accommodating of the sepoy's desire to wear their caste-marks.",
+        "Stuart's 'losing-battle' refers to his inability to succeed in enabling sepoys to wear caste-marks.",
+        "The commander-in-cheif was exempt from the Europeans prejudice that dictated how the sepoys were to dress."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "What is the sum of the missing digits in the subtraction problem below?\n[latex]\\begin{array}{llllll} {} &5 & \\text{\\_} & \\text{\\_} & \\text{\\_} & \\text{\\_} \\\\ \\text{\\_} &4 & 8 & \\text{\\_}& 8 & 9 \\\\ \\hline & & 1 & 1 &1 &1 \\end{array}[/latex]",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "Cannot be determined."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Let S1 be the plane figure consisting of the points [latex](x,y)[/latex] given by the inequalities [latex]|x-1|\\leq 2 \\text{ and } |y+3|\\leq 3[/latex]. Let S2 be the plane figure given by the inequalities [latex]x-y\\geq -2, y\\geq 1 \\text{ and } x \\leq 3[/latex]. Let S be the union of S1 and S2. The area of S is.",
+      "options": [
+        "26",
+        "28",
+        "32",
+        "34"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Two very famous sportsmen Mark and Steve happened to be brothers and played for country K. Mark teased James, an opponent from country E, \"There is no way you are good enough to play for your country.\" James replied, \"Maybe not, but at least I am the best player in my own family.\"\nWhich one of the following can be inferred from this conversation?",
+      "options": [
+        "Mark was known to play better than James.",
+        "Steve was known to play better than Mark.",
+        "James and Steve were good friends.",
+        "James played better than steve."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The growth of bacteria (lactobacillus) in milk leads to curd formation. A minimum bacterial population density of 0.8 (in suitable units) is needed to form curd. In the graph below, the population density of lactobacillus in 1 litre of milk is plotted as a function of time, at two different temperatures, 25[latex]^{\\circ}C[/latex] and 37[latex]^{\\circ}C[/latex].\nConsider the following statements based on the data shown above:\ni. The growth in bacterial population stops earlier at 37[latex]^{\\circ}C[/latex] as compared to 25[latex]^{\\circ}C[/latex]\nii. The time taken for curd formation at 25[latex]^{\\circ}C[/latex] is twice the time taken at 37[latex]^{\\circ}C[/latex]\nWhich one of the following options is correct?",
+      "options": [
+        "only i.",
+        "Only ii.",
+        "Both i and ii.",
+        "Neither i nor ii"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-ME-S1/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2017-ME-S1/q10_1.jpg"
+    }
+  ]
+}

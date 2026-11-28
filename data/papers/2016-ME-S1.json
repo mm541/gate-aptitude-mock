@@ -1,0 +1,192 @@
+{
+  "id": "2016-ME-S1",
+  "year": 2016,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2016-set-1",
+  "fingerprint": "ad594843b73a8a71",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Which of the following is CORRECT with respect to grammar and usage?\nMount Everest is ______",
+      "options": [
+        "the highest peak in the world",
+        "highest peak in the world",
+        "one of highest peak in the world",
+        "one of the highest peak in the world"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The policeman asked the victim of a theft, \"What did you __________?\"",
+      "options": [
+        "loose",
+        "lose",
+        "loss",
+        "louse"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Despite the new medicine's _______ in treating diabetes, it is not ________widely.",
+      "options": [
+        "effectiveness --- prescribed",
+        "availability --- used",
+        "prescription --- available",
+        "acceptance --- proscribed"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "In a huge pile of apples and oranges, both ripe and unripe mixed together, 15% are unripe fruits. Of the unripe fruits, 45% are apples. Of the ripe ones, 66% are oranges. If the pile contains a total of 5692000 fruits, how many of them are apples?",
+      "options": [
+        "2029198",
+        "2467482",
+        "2789080",
+        "3577422"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Michael lives 10 km away from where I live. Ahmed lives 5 km away and Susan lives 7 km away from where I live. Arun is farther away than Ahmed but closer than Susan from where I live. From the information provided here, what is one possible distance (in km) at which I live from Arun's place?",
+      "options": [
+        "3",
+        "4.99",
+        "6.02",
+        "7.01"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A person moving through a tuberculosis prone zone has a 50% probability of becoming infected. However, only 30% of infected people develop the disease. What percentage of people moving through a tuberculosis prone zone remains infected but does not show symptoms of disease?",
+      "options": [
+        "15",
+        "33",
+        "35",
+        "37"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "In a world filled with uncertainty, he was glad to have many good friends. He had always assisted them in times of need and was confident that they would reciprocate. However, the events of the last week proved him wrong. Which of the following inference(s) is/are logically valid and can be inferred from the above passage?\ni. His friends were always asking him to help them.\nii. He felt that when in need of help, his friends would let him down.\niii. He was sure that his friends would help him when in need.\niv. His friends did not help him last week.",
+      "options": [
+        "(i) and (ii)",
+        "(iii) and (iv)",
+        "(iii) only",
+        "(iv) only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Leela is older than her cousin Pavithra. Pavithra's brother Shiva is older than Leela. When Pavithra and Shiva are visiting Leela, all three like to play chess. Pavithra wins more often than Leela does.\nWhich one of the following statements must be TRUE based on the above?",
+      "options": [
+        "When Shiva plays chess with Leela and Pavithra, he often loses.",
+        "Leela is the oldest of the three.",
+        "Shiva is a better chess player than Pavithra.",
+        "Pavithra is the youngest of the three."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If [latex]q^{-a}=\\frac{1}{r}[/latex], [latex]r^{-b}=\\frac{1}{s}[/latex] and [latex]s^{-c}=\\frac{1}{q}[/latex], the value of [latex]abc[/latex] is",
+      "options": [
+        "[latex](rqs)^{-1}[/latex]",
+        "0",
+        "1",
+        "[latex](r+q+s)[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "P , Q, R and S are working on a project. Q can finish the task in 25 days, working alone for 12 hours a day. R can finish the task in 50 days, working alone for 12 hours per day. Q worked 12 hours a day but took sick leave in the beginning for two days. R worked 18 hours a day on all days. What is the ratio of work done by Q and R after 7 days from the start of the project?",
+      "options": [
+        "10:11",
+        "11:10",
+        "20:21",
+        "21:20"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

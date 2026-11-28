@@ -1,0 +1,184 @@
+{
+  "id": "2014-CE-S2",
+  "year": 2014,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2014-set-2",
+  "fingerprint": "c02e99df73ebc11f",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nA person suffering from Alzheimer's disease ____________ short-term memory loss.",
+      "options": [
+        "experienced",
+        "has experienced",
+        "is experiencing",
+        "experiences"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n____________ is the key to their happiness, they are satisfied with what they have.",
+      "options": [
+        "Contentment",
+        "Ambition",
+        "Perseverance",
+        "Hunger"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Which of the following options is the closest in meaning to the sentence below?\n\"As a woman, I have no country\".",
+      "options": [
+        "Women have no country.",
+        "Women are not citizens of any country.",
+        "Women's solidarity knows no national boundaries.",
+        "Women of all countries have equal legal rights."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "25",
+      "topic": "Numerical Ability",
+      "text": "In any given year, the probability of an earthquake greater than Magnitude 6 occurring in the Garhwal Himalayas is 0.04. The average time between successive occurrences of such earthquakes is ________ years.",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The population of a new city is 5 million and is growing at 20% annually. How many years would it take to double at this growth rate?",
+      "options": [
+        "3-4 years",
+        "4-5 years",
+        "5-6 years",
+        "6-7 years"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "In a group of four children, Som is younger to Riaz. Shiv is elder to Ansu. Ansu is youngest in the group. Which of the following statements is/are required to find the eldest child in the group?\nStatements\n1. Shiv is younger to Riaz.\n2. Shiv is elder to Som.",
+      "options": [
+        "Statement 1 by itself determines the eldest child.",
+        "Statement 2 by itself determines the eldest child.",
+        "Statement 1 and 2 are both required to determine the eldest child.",
+        "Statement 1 and 2 are not sufficient to determine the eldest child."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Moving into a world of big data will require us to change our thinking about the merits of exactitude. To apply the conventional mindset of measurement to the digital, connected world of the twenty-first century is to miss a crucial point. As mentioned earlier, the obsession with exactness is an artefact of the information-deprived analog era. When data was sparse, every data point was critical, and thus great care was taken to avoid letting any bias the analysis.\nFrom \"Big DATA\" Viktor Mayer-Schonberger and Kenneth Cukier\nThe main point of the paragraph is:",
+      "options": [
+        "The twenty-first century is a digital world",
+        "Big data is obsessed with exactness",
+        "Exactitude is not critical in dealing with big data",
+        "Sparse data leads to a bias in the analysis"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The total exports and revenues from the exports of a country are given in the two pie charts below.The pie chart for exports shows the quantity of each item as a percentage of the total quantity of exports. The pie chart for the revenues shows the percentage of the total revenue generated through export of each item. The total quantity of exports of all the items is 5 lakh tonnes and the total revenues are 250 crore rupees. What is the ratio of the revenue generated through export of Item 1 per kilogram to the revenue generated through export of Item 4 per kilogram?",
+      "options": [
+        "01:02",
+        "02:01",
+        "01:04",
+        "04:01"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2014-CE-S2/q8_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2014-CE-S2/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "X is 1 km northeast of Y. Y is 1 km southeast of Z. W is 1 km west of Z. P is 1 km south of W. Q is 1 km east of P. What is the distance between X and Q in km?",
+      "options": [
+        "[latex]1[/latex]",
+        "[latex]\\sqrt{2}[/latex]",
+        "[latex]\\sqrt{3}[/latex]",
+        "[latex]2[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "0.48 to 0.49",
+      "topic": "Numerical Ability",
+      "text": "10% of the population in a town is [latex]HIV^+[/latex]. A new diagnostic kit for [latex]HIV[/latex] detection is available, this kit correctly identifies [latex]HIV^+[/latex] individuals 95% of the time, and[latex]HIV^-[/latex] individuals 89% of the time. A particular patient is tested using this kit and is found to be positive. The probability that the individual is actually positive is_______",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

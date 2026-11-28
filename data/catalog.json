@@ -1,0 +1,712 @@
+[
+  {
+    "id": "2026-IN-S1",
+    "year": 2026,
+    "session": 1,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "source": "official_pdf",
+    "file": "papers/2026-IN-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2026-AE-S2",
+    "year": 2026,
+    "session": 2,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "source": "official_pdf",
+    "file": "papers/2026-AE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2026-EE-S5",
+    "year": 2026,
+    "session": 5,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2026-EE-S5.json",
+    "question_count": 10
+  },
+  {
+    "id": "2026-ME-S6",
+    "year": 2026,
+    "session": 6,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2026-ME-S6.json",
+    "question_count": 10
+  },
+  {
+    "id": "2026-EC-S7",
+    "year": 2026,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2026-EC-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2026-DA-S8",
+    "year": 2026,
+    "session": 8,
+    "branch": "DA",
+    "branch_name": "Data Science & Artificial Intelligence",
+    "source": "official_pdf",
+    "file": "papers/2026-DA-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-ME-S3",
+    "year": 2025,
+    "session": 3,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2025-ME-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-EE-S4",
+    "year": 2025,
+    "session": 4,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2025-EE-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-DA-S5",
+    "year": 2025,
+    "session": 5,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "source": "official_pdf",
+    "file": "papers/2025-DA-S5.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-EC-S6",
+    "year": 2025,
+    "session": 6,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2025-EC-S6.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-CE-1-S7",
+    "year": 2025,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2025-CE-1-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2025-CE-2-S8",
+    "year": 2025,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2025-CE-2-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-DA-S1",
+    "year": 2024,
+    "session": 1,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "source": "official_pdf",
+    "file": "papers/2024-DA-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-ME-S2",
+    "year": 2024,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2024-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-CE-1-S3",
+    "year": 2024,
+    "session": 3,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2024-CE-1-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-CE-2-S4",
+    "year": 2024,
+    "session": 4,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2024-CE-2-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-EC-S7",
+    "year": 2024,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2024-EC-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2024-EE-S8",
+    "year": 2024,
+    "session": 8,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2024-EE-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-ME-S2",
+    "year": 2023,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-EE-S3",
+    "year": 2023,
+    "session": 3,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-EE-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-EC-S4",
+    "year": 2023,
+    "session": 4,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-EC-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-IN-S5",
+    "year": 2023,
+    "session": 5,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-IN-S5.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-AE-S6",
+    "year": 2023,
+    "session": 6,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-AE-S6.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-CE-1-S7",
+    "year": 2023,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-CE-1-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2023-CE-2-S8",
+    "year": 2023,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2023-CE-2-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-EE-S2",
+    "year": 2022,
+    "session": 2,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2022-EE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-EC-S3",
+    "year": 2022,
+    "session": 3,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2022-EC-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-IN-S4",
+    "year": 2022,
+    "session": 4,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "source": "official_pdf",
+    "file": "papers/2022-IN-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-PH-S5",
+    "year": 2022,
+    "session": 5,
+    "branch": "PH",
+    "branch_name": "Physics",
+    "source": "official_pdf",
+    "file": "papers/2022-PH-S5.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-XE-S6",
+    "year": 2022,
+    "session": 6,
+    "branch": "XE",
+    "branch_name": "Engineering Sciences",
+    "source": "official_pdf",
+    "file": "papers/2022-XE-S6.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-PE-S7",
+    "year": 2022,
+    "session": 7,
+    "branch": "PE",
+    "branch_name": "Petroleum Engineering",
+    "source": "official_pdf",
+    "file": "papers/2022-PE-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2022-AE-S8",
+    "year": 2022,
+    "session": 8,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "source": "official_pdf",
+    "file": "papers/2022-AE-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-CE-S1",
+    "year": 2021,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2021-CE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-EC-S1",
+    "year": 2021,
+    "session": 1,
+    "branch": "EC",
+    "branch_name": "EC",
+    "source": "practicepaper",
+    "file": "papers/2021-EC-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-EE-S1",
+    "year": 2021,
+    "session": 1,
+    "branch": "EE",
+    "branch_name": "EE",
+    "source": "practicepaper",
+    "file": "papers/2021-EE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-ME-S1",
+    "year": 2021,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2021-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-CE-S2",
+    "year": 2021,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2021-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2021-ME-S2",
+    "year": 2021,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2021-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-IN-S1",
+    "year": 2020,
+    "session": 1,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-IN-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-PI-S2",
+    "year": 2020,
+    "session": 2,
+    "branch": "PI",
+    "branch_name": "Production & Industrial Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-PI-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-CH-S3",
+    "year": 2020,
+    "session": 3,
+    "branch": "CH",
+    "branch_name": "Chemical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-CH-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-EC-S4",
+    "year": 2020,
+    "session": 4,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-EC-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-EE-S5",
+    "year": 2020,
+    "session": 5,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-EE-S5.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-CE1-S7",
+    "year": 2020,
+    "session": 7,
+    "branch": "CE1",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-CE1-S7.json",
+    "question_count": 10
+  },
+  {
+    "id": "2020-CE2-S8",
+    "year": 2020,
+    "session": 8,
+    "branch": "CE2",
+    "branch_name": "Civil Engineering",
+    "source": "official_pdf",
+    "file": "papers/2020-CE2-S8.json",
+    "question_count": 10
+  },
+  {
+    "id": "2019-CE-S1",
+    "year": 2019,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2019-CE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2019-ME-S1",
+    "year": 2019,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2019-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2019-CE-S2",
+    "year": 2019,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2019-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2019-ME-S2",
+    "year": 2019,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2019-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2018-CE-S1",
+    "year": 2018,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2018-CE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2018-ME-S1",
+    "year": 2018,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2018-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2018-CE-S2",
+    "year": 2018,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2018-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2018-ME-S2",
+    "year": 2018,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2018-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2017-CE-S1",
+    "year": 2017,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2017-CE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2017-ME-S1",
+    "year": 2017,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2017-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2017-CE-S2",
+    "year": 2017,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2017-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2017-ME-S2",
+    "year": 2017,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2017-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2016-ME-S1",
+    "year": 2016,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2016-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2016-CE-S2",
+    "year": 2016,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2016-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2016-ME-S2",
+    "year": 2016,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2016-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2016-ME-S3",
+    "year": 2016,
+    "session": 3,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2016-ME-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2015-ME-S1",
+    "year": 2015,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2015-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2015-CE-S2",
+    "year": 2015,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2015-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2015-ME-S2",
+    "year": 2015,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2015-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2015-ME-S3",
+    "year": 2015,
+    "session": 3,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2015-ME-S3.json",
+    "question_count": 10
+  },
+  {
+    "id": "2014-CE-S1",
+    "year": 2014,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2014-CE-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2014-ME-S1",
+    "year": 2014,
+    "session": 1,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2014-ME-S1.json",
+    "question_count": 10
+  },
+  {
+    "id": "2014-CE-S2",
+    "year": 2014,
+    "session": 2,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2014-CE-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2014-ME-S2",
+    "year": 2014,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2014-ME-S2.json",
+    "question_count": 10
+  },
+  {
+    "id": "2014-ME-S4",
+    "year": 2014,
+    "session": 4,
+    "branch": "ME",
+    "branch_name": "ME",
+    "source": "practicepaper",
+    "file": "papers/2014-ME-S4.json",
+    "question_count": 10
+  },
+  {
+    "id": "2013-CE-S1",
+    "year": 2013,
+    "session": 1,
+    "branch": "CE",
+    "branch_name": "CE",
+    "source": "practicepaper",
+    "file": "papers/2013-CE-S1.json",
+    "question_count": 10
+  }
+]

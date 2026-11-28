@@ -1,0 +1,97 @@
+{
+  "id": "2024-ME-S2",
+  "year": 2024,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "Mechanical Engineering",
+  "same_session_branches": [
+    "GE",
+    "ME",
+    "PH"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/ME24S2.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MEFinalAnswerKey.pdf",
+  "fingerprint": "e4ed42fad1b09911",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[smile \u2192 giggle \u2192 laugh] is analogous to [disapprove \u2192 ________ \u2192 chide].\nWhich one of the given options is appropriate to fill the blank?\n(A) reprove\n(B) praise\n(C) reprise\n(D) grieve",
+      "image": "images/2024-ME-S2/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Find the odd one out in the set: {19, 37, 21, 17, 23, 29, 31, 11}\n(A) 21\n(B) 29\n(C) 37\n(D) 23",
+      "image": "images/2024-ME-S2/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 In the following series, identify the number that needs to be changed to form the\nFibonacci series.\n1, 1, 2, 3, 6, 8, 13, 21,\u2026\n(A) 8\n(B) 21\n(C) 6\n(D) 13",
+      "image": "images/2024-ME-S2/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 The real variables \ud835\udc65, \ud835\udc66, \ud835\udc67, and the real constants \ud835\udc5d, \ud835\udc5e, \ud835\udc5f satisfy\n\ud835\udc65 \ud835\udc66 \ud835\udc67\n= =\n\ud835\udc5d\ud835\udc5e \u2212 \ud835\udc5f 2 \ud835\udc5e\ud835\udc5f \u2212 \ud835\udc5d 2 \ud835\udc5f\ud835\udc5d \u2212 \ud835\udc5e 2\n\ud835\udc5d\ud835\udc65 + \ud835\udc5e\ud835\udc66 + \ud835\udc5f\ud835\udc67 Given that the denominators are non-zero, the value of is\n(A) 0\n(B) 1\n(C) \ud835\udc5d\ud835\udc5e\ud835\udc5f\n2 2 2 (D) \ud835\udc5d + \ud835\udc5e + \ud835\udc5f",
+      "image": "images/2024-ME-S2/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.5 Take two long dice (rectangular parallelepiped), each having four rectangular faces\nlabelled as 2, 3, 5, and 7. If thrown, the long dice cannot land on the square faces\nand has 1/4 probability of landing on any of the four rectangular faces. The label on\nthe top face of the dice is the score of the throw.\nIf thrown together, what is the probability of getting the sum of the two long dice\nscores greater than 11?\n(A) 3/8\n(B) 1/8\n(C) 1/16\n(D) 3/16\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-ME-S2/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 In the given text, the blanks are numbered (i)\u2212(iv). Select the best match for all the\nblanks.\n(i) (ii)\nProf. P merely a man who narrated funny stories. in his blackest\nmoments he was capable of self-deprecating humor.\n(iii) (iv)\nProf. Q a man who hardly narrated funny stories. in his blackest\nmoments was he able to find humor.\n(iii) wasn\u2019t (A) (i) was (ii) Only (iv) Even\nwasn\u2019t (B) (i) (ii) Even (iii) was (iv) Only\n(C) (i) was (ii) Even (iii) wasn\u2019t (iv) Only\n(i) wasn\u2019t (D) (ii) Only (iii) was (iv) Even",
+      "image": "images/2024-ME-S2/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.7 How many combinations of non-null sets A, B, C are possible from the subsets of\n{2, 3, 5} satisfying the conditions: (i) A is a subset of B, and (ii) B is a subset of C?\n(A) 28\n(B) 27\n(C) 18\n(D) 19",
+      "image": "images/2024-ME-S2/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 The bar chart gives the batting averages of VK and RS for 11 calendar years from\n2012 to 2022. Considering that 2015 and 2019 are world cup years, which one of\nthe following options is true?\n140\n120 Average\nVK RS\n100\n80\nBatting 60\n40\n20\n0\n2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022\nCalendar Year\n(A) RS has a higher yearly batting average than that of VK in every world cup year.\n(B) VK has a higher yearly batting average than that of RS in every world cup year.\nVK\u2019s yearly (C) batting average is consistently higher than that of RS between the two\nworld cup years.\n(D) RS\u2019s yearly batting average is consistently higher than that of VK in the last three\nyears.",
+      "image": "images/2024-ME-S2/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 A planar rectangular paper has two V-shaped pieces attached as shown below.\nThis piece of paper is folded to make the following closed three-dimensional object.\nThe number of folds required to form the above object is\n(A) 9\n(B) 7\n(C) 11\n(D) 8",
+      "image": "images/2024-ME-S2/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.10 Four equilateral triangles are used to form a regular closed three-dimensional object\nby joining along the edges. The angle between any two faces is\n(A) 30\u00b0\n(B) 60\u00b0\n(C) 45\u00b0\n(D) 90\u00b0\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-ME-S2/q10.png"
+    }
+  ]
+}

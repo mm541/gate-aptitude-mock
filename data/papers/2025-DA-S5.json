@@ -1,0 +1,99 @@
+{
+  "id": "2025-DA-S5",
+  "year": 2025,
+  "session": 5,
+  "branch": "DA",
+  "branch_name": "Data Science and Artificial Intelligence",
+  "same_session_branches": [
+    "AE",
+    "CY",
+    "DA",
+    "ES",
+    "PI"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/DA2025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/DA_Keys.pdf",
+  "fingerprint": "3582f18ae3f29442",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 Courage : Bravery :: Yearning : __________\nSelect the most appropriate option to complete the analogy.\n(A) Longing\n(B) Yelling\n(C) Yawning\n(D) Glaring",
+      "image": "images/2025-DA-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 We __________ tennis in the lawn when it suddenly started to rain.\nSelect the most appropriate option to complete the above sentence.\n(A) have been playing\n(B) had been playing\n(C) would have been playing\n(D) could be playing",
+      "image": "images/2025-DA-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 A 4 \u00d7 4 digital image has pixel intensities (\ud835\udc48) as shown in the figure. The number of\npixels with \ud835\udc48 \u2264 4 is:\n(A) 3\n(B) 8\n(C) 11\n(D) 9",
+      "image": "images/2025-DA-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 In the given figure, the numbers associated with the rectangle, triangle, and ellipse\nare 1, 2, and 3, respectively. Which one among the given options is the most\nappropriate combination of P, Q, and R ?\n2\nR\n4\nQ\n1 P\n3\n(A) P = 6; Q = 5; R = 3\n(B) P = 5; Q = 6; R = 3\n(C) P = 3; Q = 6; R = 6\n(D) P = 5; Q = 3; R = 6",
+      "image": "images/2025-DA-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 A rectangle has a length L and a width W, where L > W. If the width, W, is increased\nby 10%, which one of the following statements is correct for all values of L and W?\n(A) Perimeter increases by 10%.\n(B) Length of the diagonals increases by 10%.\n(C) Area increases by 10%.\n(D) The rectangle becomes a square.\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2025-DA-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Column-I has statements made by Shanthala; and, Column-II has responses given\nby Kanishk.\nColumn-I Column-II\nP. This house is in a mess. 1. Alright, I won\u2019t bring it up during\nour conversations.\nQ. I am not happy with the marks 2. Well, you can easily look it up.\ngiven to me.\nR. Politics is a subject I avoid talking 3. No problem, let me clear it up for\nabout. you.\nS. I don\u2019t know what this word 4. Don\u2019t worry, I will take it up with\nmeans. your teacher.\nIdentify the option that has the correct match between Column-I and Column-II.\n\u2013 \u2013 \u2013 \u2013 (A) P 2; Q 3; R 1; S 4\n(B) P \u2013 3; Q \u2013 4; R \u2013 1; S \u2013 2\n\u2013 \u2013 \u2013 \u2013 (C) P 4; Q 1; R 2; S 3\n\u2013 \u2013 \u2013 \u2013 (D) P 1; Q 2; R 4; S 3",
+      "image": "images/2025-DA-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 Weight of a person can be expressed as a function of their age. The function usually\nvaries from person to person. Suppose this function is identical for two brothers,\nand it monotonically increases till the age of 50 years and then it monotonically\ndecreases. Let \ud835\udc4e and \ud835\udc4e (in years) denote the ages of the brothers and \ud835\udc4e < \ud835\udc4e . 1 2 1 2\nWhich one of the following statements is correct about their age on the day when\nthey attain the same weight?\n(A) \ud835\udc4e < \ud835\udc4e < 50 1 2\n(B) \ud835\udc4e < 50 < \ud835\udc4e 1 2\n(C) 50 < \ud835\udc4e < \ud835\udc4e 1 2\n\ud835\udc4e = 50 \ud835\udc4e = 50 (D) Either or\n1 2",
+      "image": "images/2025-DA-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius r\ncm as shown in the figure. The side of the dodecagon is d cm. All the triangles\n(numbered 1 to 12) in the figure are used to form squares of side r cm and each\nnumbered triangle is used only once to form a square.\nThe number of squares that can be formed and the number of triangles required to\nform each square, respectively, are:\nNote: The figure shown is representative.\n(A) 3; 4\n(B) 4; 3\n(C) 3; 3\n(D) 3; 2",
+      "image": "images/2025-DA-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "2 Q.9 \ud835\udc65\n2 2\n\ud835\udc65 3 \ud835\udc65 = 27 \u00d7 9 \ud835\udc65 If a real variable satisfies , then the value of is:\n(2 \ud835\udc65 ) 2\n(A) 2 \u22121\n0 (B) 2\n2 3 (C)\n(D) 2 15",
+      "image": "images/2025-DA-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 The number of patients per shift (\ud835\udc4b) consulting Dr. Gita in her past 100 shifts is\nshown in the figure. If the amount she earns is \u20b9 1000(\ud835\udc4b \u2212 0.2), what is the average\n(in \u20b9) amount she has earned per shift in the past 100 shifts?\nNote: The figure shown is representative.\n50\n40\n40\nshifts\n30\n30\nof\n20\nNumber\n20\n10\n10\n0\n5 6 7 8\nNumber of patients per shift (X)\n(A) 6,100\n(B) 6,300\n(C) 6,000\n(D) 6,500",
+      "image": "images/2025-DA-S5/q10.png"
+    }
+  ]
+}

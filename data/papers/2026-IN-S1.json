@@ -1,0 +1,104 @@
+{
+  "id": "2026-IN-S1",
+  "year": 2026,
+  "session": 1,
+  "branch": "IN",
+  "branch_name": "Instrumentation Engineering",
+  "same_session_branches": [
+    "AG",
+    "ES",
+    "GG-1",
+    "GG-2",
+    "IN",
+    "MA",
+    "MN",
+    "TF",
+    "XE",
+    "XL"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/IN.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/IN_Keys.pdf",
+  "fingerprint": "0c60426f669811dd",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Suresh said, \u201cI did it yesterday.\u201d Q.1\nWhich one of the following options is the correct form of this sentence in indirect\nspeech?\n(A) Suresh said that I did it yesterday.\n(B) Suresh says I did it yesterday.\n(C) Suresh says that he did it the day before.\n(D) Suresh said that he had done it the day before.",
+      "image": "images/2026-IN-S1/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 To continue the sequence of tiles shown, the tile indicated by the question mark\nshould be\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2026-IN-S1/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.3 Consider an art gallery whose walkways are shown as lines in the diagram. A\nblack dot represents a junction of two walkways. A guard may be placed at a\njunction to watch over the walkways that join at that junction. The minimum\nnumber of guards needed to watch all the walkways is ________.\n(A) 2\n(B) 3\n(C) 4\n(D) 5",
+      "image": "images/2026-IN-S1/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "nd Q.4 The 2 of June is a Thursday in a certain year. Which day of the week is the\n3 rd of July in that year?\n(A) Thursday\n(B) Friday\n(C) Saturday\n(D) Sunday",
+      "image": "images/2026-IN-S1/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 A coin with heads facing up is shown as and a coin with tails facing up is\nshown as .\nSix coins are placed in the Starting Arrangement, as shown in the figure below.\nA \u201cstep\u201d is defined as interchanging a pair of adjacent coins without flipping\nthem. The minimum number of steps needed to go from the Starting Arrangement\nto the Final Arrangement, as shown in the figure, is ________.\n(A) 3\n(B) 6\n(C) 9\n(D) 12",
+      "image": "images/2026-IN-S1/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.6 Exacerbate : Mitigate :: ___________\nChoose the option with the correct pair of words to fill the blank.\n(A) Aggravate : Alleviate\n(B) Alleviate : Precipitate\n(C) Aggravate : Precipitate\n(D) Emancipate : Exonerate",
+      "image": "images/2026-IN-S1/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 A paper shown in Panel I is folded along the dashed lines (- - -) to construct a\ncube. The shaded regions shown in Panel I appear on the outer surface of the cube.\nReferring to cubes shown in Panel II, which one of the options is correct?\n(A) Only (i) can correspond to the unfolded cube in Panel I.\n(B) Only (ii) can correspond to the unfolded cube in Panel I.\n(C) Both (i) and (ii) can correspond to the unfolded cube in Panel I.\n(D) Neither (i) nor (ii) can correspond to the unfolded cube in Panel I.",
+      "image": "images/2026-IN-S1/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 In a population, patients who have high cholesterol also have high blood-pressure\n(BP). Some patients with high BP also have diabetes. There are no patients who\nhave both high cholesterol and diabetes. Furthermore,\n1. the total number of patients with at least one of these conditions is 75,\n2. the number of patients with high cholesterol is 10,\n3. the number of patients with high BP is 45, and\n4. the number of patients with only high BP and no other conditions is 20.\nThen the number of patients who have both diabetes and high BP is _______\n(A) 0\n(B) 15\n(C) 20\n(D) 10",
+      "image": "images/2026-IN-S1/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 Four people P, Q, R, and S, of different ages, make the following observations.\n\u2013 P I am younger than S.\nQ \u2013 I am neither the youngest nor the oldest.\n\u2013 R P is older than me.\nBased on these observations, the youngest person is ______.\n(A) P\n(B) Q\n(C) R\n(D) S",
+      "image": "images/2026-IN-S1/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc36 \ud835\udc36 \ud835\udc36 \ud835\udc42 \ud835\udc42 \ud835\udc42 \ud835\udc5f \ud835\udc5f \ud835\udc5f Q.10 Circles , , and , with centers , , and , and radii , , and ,\n1 2 3 1 2 3 1 2 3\nrespectively, touch each other as shown in the following figure. Given \ud835\udc5f = 2 cm, 1\n\ud835\udc5f = 1 \u2220\ud835\udc42 \ud835\udc42 \ud835\udc42 90\u00b0, \ud835\udc5f cm and the angle is = _____ cm.\n2 1 3 2 3\n(A) 1\n(\u22123 + \u221a17 )\n2\n(B) 1\n(3 + \u221a17 )\n2\n1 (C)\n(\u22122 + \u221a17 )\n2\n1 (D)\n(\u22123 + 2\u221a17 )\n2",
+      "image": "images/2026-IN-S1/q10.png"
+    }
+  ]
+}

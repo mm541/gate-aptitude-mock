@@ -1,0 +1,184 @@
+{
+  "id": "2014-ME-S1",
+  "year": 2014,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2014-set-1",
+  "fingerprint": "85699a4e08511c73",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate phrase from the options given below to complete the following sentence.\nThe aircraft _________ take off as soon as its flight plan was filed.",
+      "options": [
+        "is allowed to",
+        "will be allowed to",
+        "was allowed to",
+        "has been allowed to"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Read the statements:\nAll women are entrepreneurs.\nSome women are doctors.\nWhich of the following conclusions can be logically inferred from the above statements?",
+      "options": [
+        "All women are doctors",
+        "All doctors are entrepreneurs",
+        "All entrepreneurs are women",
+        "Some entrepreneurs are doctors"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nMany ancient cultures attributed disease to supernatural causes. However, modern science has largely helped _________ such notions.",
+      "options": [
+        "impel",
+        "dispel",
+        "propel",
+        "repel"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The statistics of runs scored in a series by four batsmen are provided in the following table. Who is the most consistent batsman of these four?\n[latex]\\begin{array}{|c|c|c|} \\hline \\text{Batsman} & \\text{Average} & \\text{Standard Deviation} \\\\ \\hline K & 31.2 & 5.21 \\\\ \\hline L & 46.0 & 6.35 \\\\ \\hline M & 54.4 & 6.22 \\\\ \\hline N & 17.9 & 5.90 \\\\ \\hline \\end{array}[/latex]",
+      "options": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "725",
+      "topic": "Numerical Ability",
+      "text": "What is the next number in the series?\n12 35 81 173 357 ____,",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Find the odd one from the following group:\nW,E,K,O\nI,Q,W,A\nF,N,T,X\nN,V,B,D",
+      "options": [
+        "W,E,K,O",
+        "I,Q,W,A",
+        "F,N,T,X",
+        "N,V,B,D"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "For submitting tax returns, all resident males with annual income below Rs 10 lakh should fill up\nForm P and all resident females with income below Rs 8 lakh should fill up Form Q. All people with incomes above Rs 10 lakh should fill up Form R, except non residents with income above Rs 15 lakhs, who should fill up Form S. All others should fill Form T. An example of a person who should fill Form T is",
+      "options": [
+        "a resident male with annual income Rs9 lakh",
+        "a resident female with annual income Rs 9 lakh",
+        "a non-resident male with annual income Rs 16 lakh",
+        "a non-resident female with annual income Rs 16 lakh"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "560",
+      "topic": "Numerical Ability",
+      "text": "A train that is 280 meters long, traveling at a uniform speed, crosses a platform in 60 seconds and passes a man standing on the platform in 20 seconds. What is the length of the platform in meters?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The exports and imports (in crores of Rs.) of a country from 2000 to 2007 are given in the following bar chart. If the trade deficit is defined as excess of imports over exports, in which year is the trade deficit 1/5th of the exports?",
+      "options": [
+        "2005",
+        "2004",
+        "2007",
+        "2006"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2014-ME-S1/q9_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2014-ME-S1/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "You are given three coins: one has heads on both faces, the second has tails on both faces, and the third has a head on one face and a tail on the other. You choose a coin at random and toss it, and it comes up heads. The probability that the other face is tails is",
+      "options": [
+        "01-Apr",
+        "01-Mar",
+        "01-Feb",
+        "02-Mar"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

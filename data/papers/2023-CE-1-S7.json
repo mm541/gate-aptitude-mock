@@ -1,0 +1,96 @@
+{
+  "id": "2023-CE-1-S7",
+  "year": 2023,
+  "session": 7,
+  "branch": "CE-1",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "CE-1",
+    "ST"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce1_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE1_ANS_GATE2023.pdf",
+  "fingerprint": "7ab004805b521fb5",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\u201cI have not yet decided what I will do this evening; I ______ visit a friend.\u201d Q.1\n(A) mite\n(B) would\n(C) might\ndidn\u2019t (D)",
+      "image": "images/2023-CE-1-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 Eject : Insert : : Advance : _______\n(By word meaning)\n(A) Advent\n(B) Progress\n(C) Retreat\n(D) Loan",
+      "image": "images/2023-CE-1-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 In the given figure, PQRSTV is a regular hexagon with each side of length 5 cm. A\ncircle is drawn with its centre at V such that it passes through P. What is the area\n2 (in cm ) of the shaded region? (The diagram is representative)\n25\u03c0 (A)\n3\n(B) 20\u03c0\n3\n(C) 6\u03c0\n(D) 7\u03c0",
+      "image": "images/2023-CE-1-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "\u201cAll Q.4 A duck named Donald Duck says ducks always lie.\u201d\nBased only on the information above, which one of the following statements can be\nlogically inferred with certainty?\n(A) Donald Duck always lies.\n(B) Donald Duck always tells the truth.\nDonald Duck\u2019s (C) statement is true.\nDonald Duck\u2019s (D) statement is false.",
+      "image": "images/2023-CE-1-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe figure below consists of 20 unit squares arranged as shown. In addition to the\ngiven black squares, upto 5 more may be coloured black. Which one among the\nfollowing options depicts the minimum number of boxes that must be coloured\nblack to achieve two lines of symmetry? (The figure is representative)\na b\nc d\ne f g h\ni\nj k\n(A) d\n(B) c, d, i\n(C) c, i\n(D) c, d, i, f, g\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-CE-1-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "\u2018Some humans are intelligent\u2019, which one Q.6 Based only on the truth of the statement\nof the following options can be logically inferred with certainty?\n(A) No human is intelligent.\n(B) All humans are intelligent.\n(C) Some non-humans are intelligent.\n(D) Some intelligent beings are humans.",
+      "image": "images/2023-CE-1-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Which one of the options can be inferred about the mean, median, and mode for the\ngiven probability distribution (i.e. probability mass function), \ud835\udc43(\ud835\udc65), of a variable x?\n(A) = \u2260 mean median mode\n(B) mean = median = mode\n(C) mean \u2260 median = mode\n(D) mean \u2260 mode = median",
+      "image": "images/2023-CE-1-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 The James Webb telescope, recently launched in space, is giving humankind\nunprecedented access to the depths of time by imaging very old stars formed almost\n13 billion years ago. Astrophysicists and cosmologists believe that this odyssey in\nspace may even shed light on the existence of dark matter. Dark matter is supposed\nto interact only via the gravitational interaction and not through the\nelectromagnetic-, the weak- or the strong-interaction. This may justify the epithet\n\u201cdark\u201d in dark matter.\nBased on the above paragraph, which one of the following statements is FALSE?\n(A) No other telescope has captured images of stars older than those captured by the\nJames Webb telescope.\n(B) People other than astrophysicists and cosmologists may also believe in the existence\nof dark matter.\n(C) The James Webb telescope could be of use in the research on dark matter.\n(D) If dark matter was known to interact via the strong-interaction, then the epithet\n\u201cdark\u201d would be justified.",
+      "image": "images/2023-CE-1-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Let \ud835\udc4e = 30! , \ud835\udc4f = 50! , and \ud835\udc50 = 100! . Consider the following numbers:\nlog \ud835\udc50, log \ud835\udc4e, log \ud835\udc4e, log \ud835\udc4f\n\ud835\udc4e \ud835\udc50 \ud835\udc4f \ud835\udc4e\nWhich one of the following inequalities is CORRECT?\n(A) log \ud835\udc4e < log \ud835\udc4e < log \ud835\udc4f < log \ud835\udc50 \ud835\udc50 \ud835\udc4f \ud835\udc4e \ud835\udc4e\nlog \ud835\udc4e < log \ud835\udc4f < log \ud835\udc4e < log \ud835\udc50 (B)\n\ud835\udc50 \ud835\udc4e \ud835\udc4f \ud835\udc4f\n(C) log \ud835\udc4e < log \ud835\udc4e < log \ud835\udc50 < log \ud835\udc4f \ud835\udc50 \ud835\udc4f \ud835\udc4e \ud835\udc4e\n(D) log \ud835\udc4e < log \ud835\udc4e < log \ud835\udc4f < log \ud835\udc50 \ud835\udc4f \ud835\udc50 \ud835\udc4e \ud835\udc4e",
+      "image": "images/2023-CE-1-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 A square of side length 4 cm is given. The boundary of the shaded region is defined\nby one semi-circle on the top and two circular arcs at the bottom, each of radius\n2 cm, as shown.\nThe area of the shaded region is _______ cm 2 .\n(A) 8\n(B) 4\n(C) 12\n(D) 10\n\u2013 Q.11 Q.35 Carry ONE mark Each\nFor the integral\n1",
+      "image": "images/2023-CE-1-S7/q10.png"
+    }
+  ]
+}

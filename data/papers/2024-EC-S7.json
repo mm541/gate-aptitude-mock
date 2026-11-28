@@ -1,0 +1,95 @@
+{
+  "id": "2024-EC-S7",
+  "year": 2024,
+  "session": 7,
+  "branch": "EC",
+  "branch_name": "Electronics and Communication Engineering",
+  "same_session_branches": [
+    "EC"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf",
+  "fingerprint": "4f9205dd350c574a",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[charm \u2192 enamor \u2192 bewitch] is analogous to [bored \u2192 _______ \u2192 weary].\nWhich one of the given options is appropriate to fill the blank?\n(A) jaded\n(B) baffled\n(C) dead\n(D) worsted",
+      "image": "images/2024-EC-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 P, Q, R, S, and T have launched a new startup. Two of them are siblings. The office\nof the startup has just three rooms. All of them agree that the siblings should not\nshare the same room.\nIf S and Q are single children, and the room allocations shown below are acceptable\nto all,\nP R T S Q P Q R T S\nthen, which one of the given options is the siblings?\n(A) P and T\n(B) P and S\n(C) T and Q\n(D) T and R",
+      "image": "images/2024-EC-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Five years ago, the ratio of Aman\u2019s age to his father\u2019s age was 1:4, and five Q.3 years\nfrom now, the ratio will be 2:5. What was his father\u2019s age when Aman was born?\n(A) 28 years\n(B) 30 years\n(C) 35 years\n(D) 32 years",
+      "image": "images/2024-EC-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.4 \ud835\udc65 > 1 For a real number ,\n1 1 1\n+ + =1\nlog \ud835\udc65 log \ud835\udc65 log \ud835\udc65\n2 3 4\nThe value of \ud835\udc65 is\n(A) 4\n(B) 12\n(C) 24\n(D) 36",
+      "image": "images/2024-EC-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "199 196 Q.5 The greatest prime factor of (3 \u2212 3 ) is\n(A) 13\n(B) 17\n(C) 3\n(D) 11\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-EC-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 Sequence the following sentences (P, Q, R, S) in a coherent passage:\nShifu\u2019s student exclaimed, \u201cWhy do you run since the bull is an illusion?\u201d P:\nShifu said, \u201cSurely my running away from the bull is also an illusion.\u201d Q:\nR: Shifu once proclaimed that all life is illusion.\nS: One day, when a bull gave him chase, Shifu began running for his life.\n(A) SPRQ\n(B) SRPQ\n(C) RSPQ\n(D) RPQS",
+      "image": "images/2024-EC-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 Four identical cylindrical chalk-sticks, each of radius \ud835\udc5f = 0.5 cm and length\n\ud835\udc59 = 10 cm, are bound tightly together using a duct tape as shown in the following\nfigure.\nThe width of the duct tape is equal to the length of the chalk-stick. The area (in cm 2 )\nof the duct tape required to wrap the bundle of chalk-sticks once, is\n(A) 20 (4 + \ud835\udf0b)\n(B) 20 (8 + \ud835\udf0b)\n(C) 10 (8 + \ud835\udf0b)\n(D) 10 (4 + \ud835\udf0b)",
+      "image": "images/2024-EC-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 The bar chart shows the data for the percentage of population falling into different\ncategories based on Body Mass Index (BMI) in 2003 and 2023.\n2023 2003\nObese\nOverweight\nNormal\nUnderweight\n0% 5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55%\nPercentage of population\nBased on the data provided, which one of the following options is INCORRECT?\n(A) The ratio of the percentage of population falling into overweight category to the\npercentage of population falling into normal category has increased in 20 years.\n(B) The ratio of the percentage of population falling into underweight category to the\npercentage of population falling into normal category has decreased in 20 years.\n(C) The ratio of the percentage of population falling into obese category to the\npercentage of population falling into normal category has decreased in 20 years.\n(D) The percentage of population falling into normal category has decreased in 20 years.",
+      "image": "images/2024-EC-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Examples of mirror and water reflections are shown in the figures below:\nAn object appears as the following image after first reflecting in a mirror and then\nreflecting on water.\nThe original object is\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2024-EC-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "cm cm Q.10 Two identical sheets A and B, of dimensions 24 \u00d7 16 , can be folded into\nhalf using two distinct operations, FO1 or FO2.\nIn FO1, the axis of folding remains parallel to the initial long edge, and in FO2, the\naxis of folding remains parallel to the initial short edge.\nIf sheet A is folded twice using FO1, and sheet B is folded twice using FO2, the\nratio of the perimeters of the final shapes of A and B is\n(A) 14:11\n(B) 11:14\n(C) 18:11\n(D) 11:18\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-EC-S7/q10.png"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "2026-AE-S2",
+  "year": 2026,
+  "session": 2,
+  "branch": "AE",
+  "branch_name": "Aerospace Engineering",
+  "same_session_branches": [
+    "AE",
+    "BT",
+    "CH",
+    "CY",
+    "GE",
+    "PH",
+    "XH-C1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AE.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AE_Keys.pdf",
+  "fingerprint": "8ace6785f1d22e8b",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\u201cHe often _____ the numbers. False claims are not going to help. Honesty _____ Q.1\ntrust\u201d, said the manager.\nChoose the option with the correct order of words to fill the blanks.\n(A) exaggerates; engenders\n(B) excels; encourages\n(C) aggravates; alleviates\n(D) diminishes; eliminates",
+      "image": "images/2026-AE-S2/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 In the sequence of tiles shown below, the missing tile indicated by the question\nmark should be\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2026-AE-S2/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 A school has 100 students distributed among 1 st to 10 th standards.\nBased on this, which one of the following statements is always correct?\n(A) There are at least 10 students who belong to the same standard.\n(B) There is at least one student in each standard.\n(C) There are at most 10 students in 10 th standard.\nst th (D) The total number of students from 1 to 5 standards is at least 50.",
+      "image": "images/2026-AE-S2/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 How many 3-digit numbers can be formed using three distinct single digit prime\nnumbers?\n(A) 64\n(B) 24\n(C) 12\n(D) 4",
+      "image": "images/2026-AE-S2/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 In a group of students, 10 students like Mathematics, 12 students like English,\n4 students like both Mathematics and English, and 6 students like neither\nMathematics nor English. The number of students in the group is ____\n(A) 18\n(B) 20\n(C) 24\n(D) 32",
+      "image": "images/2026-AE-S2/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Charity : P :: Retaliation : Q\nChoose the appropriate pair of words P and Q that fit the analogy.\n(A) P = Parsimonious; Q = Vengeful\n(B) P = Altruistic; Q = Amicable\n(C) P = Resentful; Q = Spiteful\n(D) P = Magnanimous; Q = Vindictive",
+      "image": "images/2026-AE-S2/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 A paper shown in Panel I is folded along the dashed lines (- - -) to construct a\ncube. The shaded regions shown in Panel I appear on the outer surface of the cube.\nReferring to cubes shown in Panel II, which one of the options is correct?\n(A) Only (i) can correspond to the unfolded cube in Panel I.\n(B) Only (ii) can correspond to the unfolded cube in Panel I.\n(C) Both (i) and (ii) can correspond to the unfolded cube in Panel I.\n(D) Neither (i) nor (ii) can correspond to the unfolded cube in Panel I.",
+      "image": "images/2026-AE-S2/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 Consider the cube shown below with its 8 corners labelled a, b, c, d, e, f, g,\nand h. The figure is representative. All corners are to be colored such that any two\ncorners that are connected by an edge must be of different colors. The minimum\nnumber of colors required to achieve this is ________\n(A) 8\n(B) 4\n(C) 3\n(D) 2",
+      "image": "images/2026-AE-S2/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 Four hills H1, H2, H3, and H4 are present in an area. The following observations\nare made about them:\ni. Neither H2 nor H3 is the easternmost hill.\nii. Neither H2 nor H3 is the westernmost hill.\niii. Neither the easternmost hill nor the westernmost hill is the southernmost\nhill.\niv. Two hills are located to the west of H2.\nv. The southernmost hill has at least two hills to its east.\nThe southernmost hill is ________.\n(A) H1\n(B) H2\n(C) H3\n(D) H4",
+      "image": "images/2026-AE-S2/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\ud835\udc36 \ud835\udc42 \ud835\udc5f Q.10 As shown in the figure, circle with center and radius touches the square\n1 1 1\n\ud835\udc49\ud835\udc4a\ud835\udc4b\ud835\udc4c at points \ud835\udc43 and \ud835\udc44 while circle \ud835\udc36 with center \ud835\udc42 and radius \ud835\udc5f touches the\n2 2 2\n\ud835\udc49\ud835\udc4a\ud835\udc4b\ud835\udc4c \ud835\udc45 \ud835\udc46. \ud835\udc47. square at points and The two circles touch each other at\n\u0305\u0305\u0305\u0305 \u0305\u0305\u0305\u0305\u0305 Given \ud835\udc5f = 1 cm and \ud835\udc49\ud835\udc4c = \ud835\udc49\ud835\udc4a = 4 cm, \ud835\udc5f = _____ cm.\n1 2\n(A) 4 \u2212 3\u221a2\n(B) 1 + 2\u221a2\n(C) 7 \u2212 4\u221a2\n(D) 5 + 3\u221a2",
+      "image": "images/2026-AE-S2/q10.png"
+    }
+  ]
+}

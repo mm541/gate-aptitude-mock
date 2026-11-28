@@ -1,0 +1,97 @@
+{
+  "id": "2026-EE-S5",
+  "year": 2026,
+  "session": 5,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "CE-1",
+    "EE",
+    "PI"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf",
+  "fingerprint": "5aa8fc8199cfe089",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\u2018The shopkeeper sells lemons.\u2019 Q.1\nIn this sentence, the word \u2018lemons\u2019 is the ________.\n(A) object\n(B) subject\n(C) predicate\n(D) verb",
+      "image": "images/2026-EE-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\u2013 Q.2 The figure below is supposed to show three non-overlapping shapes one oval\nand two triangles. Which one of the following figures P, Q, R, or S fits the\nmissing portion indicated by \u2018?\u2019 and completes the oval and the two triangles?\nP Q\nR S\n(A) P\n(B) Q\n(C) R\n(D) S",
+      "image": "images/2026-EE-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc66 = \ud835\udc65 2 \ud835\udc66 = \u2212\ud835\udc65 2 \u2212 2\ud835\udc65 \u2212 1 Q.3 At how many points will the curves and intersect in\nthe real (\ud835\udc65, \ud835\udc66) plane?\n(A) 0\n(B) 1\n(C) 2\n(D) 3",
+      "image": "images/2026-EE-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\u2018If Anish had scored hundred runs in today\u2019s match, he would have been made the Q.4\ncaptain of his team. He would have then become the youngest captain in his\nteam\u2019s history. Unfortunately, he got out without scoring any runs. Hence, there\nwon\u2019t be any change in the captaincy for now.\u2019\nBased on the paragraph above, which one of the following statements is true?\n(A) Anish made hundred runs but was denied captaincy.\n(B) Anish was the captain of his team before the game today.\n(C) The current captain is older than Anish.\n(D) Anish is the youngest player in his team.",
+      "image": "images/2026-EE-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "45\u00b0 Q.5 Which one of the following figures P, Q, R, or S, correctly shows the\nclockwise-rotated version of figure (I)?\n(I)\nP Q\nR S\n(A) P\n(B) Q\n(C) R\n(D) S",
+      "image": "images/2026-EE-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.6 Match the words in Column I with their synonyms in Column II.\nColumn I Column II\n(i) Lonely (p) Verbatim\n(ii) Literal (q) Solitary\n(iii) Lousy (r) Deadly\n(iv) Lethal (s) Terrible\n(A) (i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)\n(B) (i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)\n(C) (i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)\n(D) (i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)",
+      "image": "images/2026-EE-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "\u0305\u0305\u0305\u0305 \ud835\udc43\ud835\udc44 \ud835\udc42. \ud835\udc45 Q.7 In the given figure, is the diameter of a circle with center Two points\n\u0305\u0305\u0305\u0305 \u0305\u0305\u0305\u0305 and \ud835\udc46 are chosen on the circle such that \u2220\ud835\udc45\ud835\udc42\ud835\udc46 = 80\u00b0. When \ud835\udc43\ud835\udc45 and \ud835\udc44\ud835\udc46 are\nextended, they meet at \ud835\udc47. The value of \u2220\ud835\udc45\ud835\udc47\ud835\udc46 is _________________\n(A) 40\u00b0\n(B) 50\u00b0\n(C) 60\u00b0\n(D) 80\u00b0",
+      "image": "images/2026-EE-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 Based on the relationship between each polygon and the number inside it, the\nvalue of \u2018X\u2019 is ______\n(A) 720\n(B) 596\n(C) 24\n(D) 240",
+      "image": "images/2026-EE-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 Consider a linear arrangement of seven bulbs, each of which can be in the ON or\nOFF states. The initial configuration of the bulbs is shown in the figure. In every\nStep, the states of the bulbs are changed based on the following rules:\n\uf0b7 Any OFF bulb with exactly one ON neighbor at the end of the\nprevious Step is turned ON.\n\uf0b7 Any ON bulb with both neighbors ON at the end of the previous\nStep is turned OFF.\n\uf0b7 The state of any bulb not meeting the conditions above is left\nunchanged.\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\nThe number of bulbs which are ON at the end of Step 8 is ______\n(A) 5\n(B) 4\n(C) 3\n(D) 0",
+      "image": "images/2026-EE-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "\ud835\udc43 \ud835\udc44 \ud835\udc43 2 = \ud835\udc44 2 + 13. Q.10 and are two positive integers such that\nThe product of the numbers \ud835\udc43 and \ud835\udc44 is _________\n(A) 13\n(B) 26\n(C) 39\n(D) 42",
+      "image": "images/2026-EE-S5/q10.png"
+    }
+  ]
+}

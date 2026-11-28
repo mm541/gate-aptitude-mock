@@ -1,0 +1,290 @@
+[
+  {
+    "id": "2026-IN-S1",
+    "year": 2026,
+    "session": 1,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "fingerprint": "0c60426f669811dd",
+    "file": "papers/2026-IN-S1.json"
+  },
+  {
+    "id": "2026-AE-S2",
+    "year": 2026,
+    "session": 2,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "fingerprint": "8ace6785f1d22e8b",
+    "file": "papers/2026-AE-S2.json"
+  },
+  {
+    "id": "2026-EE-S5",
+    "year": 2026,
+    "session": 5,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "fingerprint": "5aa8fc8199cfe089",
+    "file": "papers/2026-EE-S5.json"
+  },
+  {
+    "id": "2026-ME-S6",
+    "year": 2026,
+    "session": 6,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "fingerprint": "1ea1e2598de11ea7",
+    "file": "papers/2026-ME-S6.json"
+  },
+  {
+    "id": "2026-EC-S7",
+    "year": 2026,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "fingerprint": "016f701399fb9690",
+    "file": "papers/2026-EC-S7.json"
+  },
+  {
+    "id": "2026-DA-S8",
+    "year": 2026,
+    "session": 8,
+    "branch": "DA",
+    "branch_name": "Data Science & Artificial Intelligence",
+    "fingerprint": "196b7c88c7a2e9fa",
+    "file": "papers/2026-DA-S8.json"
+  },
+  {
+    "id": "2025-ME-S3",
+    "year": 2025,
+    "session": 3,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "fingerprint": "901cecc492bf1304",
+    "file": "papers/2025-ME-S3.json"
+  },
+  {
+    "id": "2025-EE-S4",
+    "year": 2025,
+    "session": 4,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "fingerprint": "f1ee772b25c1dc58",
+    "file": "papers/2025-EE-S4.json"
+  },
+  {
+    "id": "2025-DA-S5",
+    "year": 2025,
+    "session": 5,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "fingerprint": "3582f18ae3f29442",
+    "file": "papers/2025-DA-S5.json"
+  },
+  {
+    "id": "2025-EC-S6",
+    "year": 2025,
+    "session": 6,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "fingerprint": "0d36332b6168efd2",
+    "file": "papers/2025-EC-S6.json"
+  },
+  {
+    "id": "2025-CE-1-S7",
+    "year": 2025,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "496ed228f48a4fb8",
+    "file": "papers/2025-CE-1-S7.json"
+  },
+  {
+    "id": "2025-CE-2-S8",
+    "year": 2025,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "6d48ca284532ab5c",
+    "file": "papers/2025-CE-2-S8.json"
+  },
+  {
+    "id": "2024-DA-S1",
+    "year": 2024,
+    "session": 1,
+    "branch": "DA",
+    "branch_name": "Data Science and Artificial Intelligence",
+    "fingerprint": "89a7c9ce6ba07587",
+    "file": "papers/2024-DA-S1.json"
+  },
+  {
+    "id": "2024-ME-S2",
+    "year": 2024,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "fingerprint": "e4ed42fad1b09911",
+    "file": "papers/2024-ME-S2.json"
+  },
+  {
+    "id": "2024-CE-1-S3",
+    "year": 2024,
+    "session": 3,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "05524fb993a57111",
+    "file": "papers/2024-CE-1-S3.json"
+  },
+  {
+    "id": "2024-CE-2-S4",
+    "year": 2024,
+    "session": 4,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "22fed530dcbbf6f6",
+    "file": "papers/2024-CE-2-S4.json"
+  },
+  {
+    "id": "2024-EC-S7",
+    "year": 2024,
+    "session": 7,
+    "branch": "EC",
+    "branch_name": "Electronics and Communication Engineering",
+    "fingerprint": "4f9205dd350c574a",
+    "file": "papers/2024-EC-S7.json"
+  },
+  {
+    "id": "2024-EE-S8",
+    "year": 2024,
+    "session": 8,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "fingerprint": "718ce135eed553a5",
+    "file": "papers/2024-EE-S8.json"
+  },
+  {
+    "id": "2023-ME-S2",
+    "year": 2023,
+    "session": 2,
+    "branch": "ME",
+    "branch_name": "Mechanical Engineering",
+    "fingerprint": "993743a3f8a97f2b",
+    "file": "papers/2023-ME-S2.json"
+  },
+  {
+    "id": "2023-EE-S3",
+    "year": 2023,
+    "session": 3,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "fingerprint": "c467b1c092ae67cd",
+    "file": "papers/2023-EE-S3.json"
+  },
+  {
+    "id": "2023-EC-S4",
+    "year": 2023,
+    "session": 4,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "fingerprint": "6138309da9bd279c",
+    "file": "papers/2023-EC-S4.json"
+  },
+  {
+    "id": "2023-IN-S5",
+    "year": 2023,
+    "session": 5,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "fingerprint": "3050d934c1e99eba",
+    "file": "papers/2023-IN-S5.json"
+  },
+  {
+    "id": "2023-AE-S6",
+    "year": 2023,
+    "session": 6,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "fingerprint": "c9edf3fb8a55ac21",
+    "file": "papers/2023-AE-S6.json"
+  },
+  {
+    "id": "2023-CE-1-S7",
+    "year": 2023,
+    "session": 7,
+    "branch": "CE-1",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "7ab004805b521fb5",
+    "file": "papers/2023-CE-1-S7.json"
+  },
+  {
+    "id": "2023-CE-2-S8",
+    "year": 2023,
+    "session": 8,
+    "branch": "CE-2",
+    "branch_name": "Civil Engineering",
+    "fingerprint": "accbc5dbb8c12b6e",
+    "file": "papers/2023-CE-2-S8.json"
+  },
+  {
+    "id": "2022-EE-S2",
+    "year": 2022,
+    "session": 2,
+    "branch": "EE",
+    "branch_name": "Electrical Engineering",
+    "fingerprint": "483fc6ab91c86435",
+    "file": "papers/2022-EE-S2.json"
+  },
+  {
+    "id": "2022-EC-S3",
+    "year": 2022,
+    "session": 3,
+    "branch": "EC",
+    "branch_name": "Electronics & Communication Engineering",
+    "fingerprint": "d11d310bcf668171",
+    "file": "papers/2022-EC-S3.json"
+  },
+  {
+    "id": "2022-IN-S4",
+    "year": 2022,
+    "session": 4,
+    "branch": "IN",
+    "branch_name": "Instrumentation Engineering",
+    "fingerprint": "a16ffb8e68488b0e",
+    "file": "papers/2022-IN-S4.json"
+  },
+  {
+    "id": "2022-PH-S5",
+    "year": 2022,
+    "session": 5,
+    "branch": "PH",
+    "branch_name": "Physics",
+    "fingerprint": "135e64f8a6167c06",
+    "file": "papers/2022-PH-S5.json"
+  },
+  {
+    "id": "2022-XE-S6",
+    "year": 2022,
+    "session": 6,
+    "branch": "XE",
+    "branch_name": "Engineering Sciences",
+    "fingerprint": "6bfb9629e19c5743",
+    "file": "papers/2022-XE-S6.json"
+  },
+  {
+    "id": "2022-PE-S7",
+    "year": 2022,
+    "session": 7,
+    "branch": "PE",
+    "branch_name": "Petroleum Engineering",
+    "fingerprint": "5f6d6ee1de1adc11",
+    "file": "papers/2022-PE-S7.json"
+  },
+  {
+    "id": "2022-AE-S8",
+    "year": 2022,
+    "session": 8,
+    "branch": "AE",
+    "branch_name": "Aerospace Engineering",
+    "fingerprint": "79694eaac453a266",
+    "file": "papers/2022-AE-S8.json"
+  }
+]

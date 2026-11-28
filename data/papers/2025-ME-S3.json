@@ -1,0 +1,97 @@
+{
+  "id": "2025-ME-S3",
+  "year": 2025,
+  "session": 3,
+  "branch": "ME",
+  "branch_name": "Mechanical Engineering",
+  "same_session_branches": [
+    "AR",
+    "ME",
+    "PE"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/ME2025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/ME_Keys.pdf",
+  "fingerprint": "901cecc492bf1304",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 Fish : Shoal :: Lion : _______\nSelect the correct option to complete the analogy.\n(A) Pride\n(B) School\n(C) Forest\n(D) Series",
+      "image": "images/2025-ME-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Identify the grammatically correct sentence:\n(A) It is I who am responsible for this fiasco.\n(B) It is myself who is responsible for this fiasco.\n(C) It is I who is responsible for this fiasco.\n(D) It is I who are responsible for this fiasco.",
+      "image": "images/2025-ME-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 Two cars, P and Q, start from a point X in India at 10 AM. Car P travels North with\na speed of 25 km/h and car Q travels East with a speed of 30 km/h. Car P travels\ncontinuously but car Q stops for some time after travelling for one hour. If both the\ncars are at the same distance from X at 11:30 AM, for how long (in minutes) did\ncar Q stop?\n(A) 10\n(B) 12\n(C) 15\n(D) 18",
+      "image": "images/2025-ME-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "\ud835\udc65, \ud835\udc50\ud835\udc52(\ud835\udc65), Q.4 The ceiling function of a real number denoted by is defined as the smallest\ninteger that is greater than or equal to \ud835\udc65. Similarly, the floor function, denoted by\n\ud835\udc53\ud835\udc59(\ud835\udc65), \ud835\udc65. is defined as the largest integer that is smaller than or equal to Which one\nof the following statements is NOT correct for all possible values of \ud835\udc65?\n(A) \ud835\udc50\ud835\udc52(\ud835\udc65) \u2265 \ud835\udc65\n(B) \ud835\udc53\ud835\udc59(\ud835\udc65) \u2264 \ud835\udc65\n\ud835\udc50\ud835\udc52(\ud835\udc65) \u2265 \ud835\udc53\ud835\udc59(\ud835\udc65) (C)\n(D) \ud835\udc53\ud835\udc59(\ud835\udc65) < \ud835\udc50\ud835\udc52(\ud835\udc65)",
+      "image": "images/2025-ME-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5 P and Q play chess frequently against each other. Of these matches, P has won 80%\nof the matches, drawn 15% of the matches and lost 5% of the matches.\nIf they play 3 more matches, what is the probability of P winning exactly 2 of these\n3 matches?\n48 (A)\n125\n16 (B)\n125\n16 (C)\n25\n25 (D)\n48",
+      "image": "images/2025-ME-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Identify the option that has the most appropriate sequence such that a coherent\nparagraph is formed:\nP. At once, without thinking much, people rushed towards the city in hordes\nwith the sole aim of grabbing as much gold as they could.\nQ. However, little did they realize about the impending hardships they would\nhave to face on their way to the city: miles of mud, unfriendly forests,\nhungry beasts and inimical local lords \u2013 all of which would reduce their\nchances of getting gold to almost zero.\nR. All of them thought that easily they could lay their hands on gold and\nbecome wealthy overnight.\nS. About a hundred years ago, the news that gold had been discovered in Kolar\nspread like wildfire and the whole State was in raptures.\n\u2192 \u2192 \u2192 (A) P Q R S\n\u2192 \u2192 \u2192 (B) Q S R P\n\u2192 \u2192 \u2192 (C) S Q P R\n(D) S \u2192 P \u2192 R \u2192 Q",
+      "image": "images/2025-ME-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 If HIDE and CAGE are coded as 19-23-7-11 and 5-2-17-11 respectively, then what\nis the code for HIGH?\n(A) 5-17-1-2\n(B) 17-19-13-17\n(C) 13-3-1-2\n(D) 19-23-17-19",
+      "image": "images/2025-ME-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 The given figure is reflected about the horizontal dashed line and then rotated\nclockwise by 90\u00b0 about an axis perpendicular to the plane of the figure.\nWhich one of the following options correctly shows the resultant figure?\nNote: The figures shown are representative.\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2025-ME-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 Which one of the following options has the correct sequence of objects arranged in\nthe increasing number of mirror lines (lines of symmetry)?\n(A) Circle; Square; Equilateral triangle; Isosceles triangle\n(B) Isosceles triangle; Equilateral triangle; Square; Circle\n(C) Equilateral triangle; Isosceles triangle; Square; Circle\n(D) Isosceles triangle; Square; Equilateral triangle; Circle",
+      "image": "images/2025-ME-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "S and T. Q.10 A final year student appears for placement interview in two companies,\nBased on her interview performance, she estimates the probability of receiving job\n\ud835\udc5d offers from companies S and T to be 0.8 and 0.6, respectively. Let be the\nprobability that she receives job offers from both the companies. Select the most\nappropriate option.\n(A) 0 \u2264 \ud835\udc5d \u2264 0.2\n(B) 0.4 \u2264 \ud835\udc5d \u2264 0.6\n(C) 0.2 \u2264 \ud835\udc5d \u2264 0.4\n0.6 \u2264 \ud835\udc5d \u2264 1.0 (D)",
+      "image": "images/2025-ME-S3/q10.png"
+    }
+  ]
+}

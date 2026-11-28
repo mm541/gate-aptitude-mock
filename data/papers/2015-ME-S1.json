@@ -1,0 +1,192 @@
+{
+  "id": "2015-ME-S1",
+  "year": 2015,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2015-set-1",
+  "fingerprint": "a8759304386e9538",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the appropriate word/phrase, out of the four options given below,to complete the following sentence:\nDhoni,as well as the other team members of Indian team,______present on the occasion",
+      "options": [
+        "were",
+        "was",
+        "has",
+        "have"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Choose the word most similar in meaning to the given word\nAwkward",
+      "options": [
+        "Inept",
+        "Graceful",
+        "Suitable",
+        "Dreadful"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "What is the adverb for the given word below?\nMisogynous",
+      "options": [
+        "Misogynousness",
+        "Misogynity",
+        "Misogynously",
+        "Misogynous"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "An electric bulb has onboard instruments that report the total electricity consumed since the start of the trip as well as the total distance covered.During a single day of operation,the bus travels on stretches M,N,O,and P, in that order.The cumulative distance travelled and the corresponding electricity consumption are shown in the table below:\n[latex]\\begin{array}{|l|l|l|} \\hline \\text{Stretch} & \\text{Cumulative distance (km)} & \\text{Electricity used (kWh)} \\\\ \\hline M & 20 & 12 \\\\ \\hline N & 45 & 25 \\\\ \\hline O & 75 & 45 \\\\ \\hline P & 100 & 57 \\\\ \\hline \\end{array}[/latex]\nThe stretches where the electricity consumption per km is minimum is",
+      "options": [
+        "M",
+        "N",
+        "O",
+        "P"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Ram and Ramesh appeared in an interview for two vacancies in the same department.The probability of Ram's selection is 1/6 and of Ramesh is 1/8.What is the pobabilty that only one of them will be selected?",
+      "options": [
+        "47/48",
+        "04-Jan",
+        "13/48",
+        "35/48"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "In the following sentence certain parts are underlined and marked P, Q and R.One of the parts may contain certain error or may not be acceptable in standard written communication. Select the part containing an error.choose D as your answer if there is no error.\n[latex]\\text{The student corrected } \\underset{P}{\\underline{\\text{all the errors}}} \\text{ that } \\underset{Q}{\\underline{\\text{the instructor marked}}} \\text{ on the } \\underset{R}{\\underline{\\text{answer book}}}[/latex]",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "no error"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Given below are two statements followed by two conclusions.Assuming these statements to be true,decide which one logically follows\nStatements:\nI. All film stars are playback singers.\nII. All film directors are film stars\nConclusions:\nI. All film directors are playback singers\nII. some film stars are film director",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither conclusion I nor II follows",
+        "both conclusion I nor II follows"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A tiger is 50 leaps of its own behind a tree.The tiger takes 5 leaps per minute to the deer's 4. If the tiger and the deer covers 8 meter and 5 meter per leap respectively,what distance in meters will the tiger have to run before it catches the deer?",
+      "options": [
+        "100",
+        "400",
+        "800",
+        "1600"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]a^2+b^2+c^2=1[/latex] then [latex]ab+bc+ac[/latex] lies in the interval",
+      "options": [
+        "[latex][1,2/3][/latex]",
+        "[latex][-1/2,1][/latex]",
+        "[latex][-1,1/2][/latex]",
+        "[latex][2,-4][/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Lamenting the gradual sidelining of the arts in school curricula, a group of prominent artists wrote to the chief minister last year, asking him to allocate more funds to support art education in schools. However, no such increase has been announced in this year's budget. The artists expressed their deep anguish at their request not being approved, but many of them approved, but many of them remain optimistic about funding in the future.\nWhich of the statements (s) below is/are logically valid and can be inferred from the above statements?\ni. The artists expected funding for the arts to increase this year.\nii.\nThe chief minister was receptive to the idea of increasing funding for arts.\niii. The chief minister is a prominent artist.\niv. Schools are giving less importance to arts education these days",
+      "options": [
+        "(iii) and (iv)",
+        "(i) and (ii)",
+        "(i),(ii) and (iii)",
+        "(i) and (ii)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

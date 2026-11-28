@@ -1,0 +1,100 @@
+{
+  "id": "2022-EC-S3",
+  "year": 2022,
+  "session": 3,
+  "branch": "EC",
+  "branch_name": "Electronics & Communication Engineering",
+  "same_session_branches": [
+    "EC",
+    "ES",
+    "MN",
+    "MT",
+    "NM",
+    "ST"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf",
+  "fingerprint": "d11d310bcf668171",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.1 Mr. X speaks _________ Japanese _________ Chinese.\n(A) neither / or\n(B) either / nor\n(C) neither / nor\n(D) also / but",
+      "image": "images/2022-EC-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.2 A sum of money is to be distributed among P, Q, R, and S in the\nproportion 5 : 2 : 4 : 3, respectively.\nIf R gets \u20b9 1000 more than S, what is the share of Q (in \u20b9)?\n(A) 500\n(B) 1000\n(C) 1500\n(D) 2000",
+      "image": "images/2022-EC-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.3 A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise).\nThe side PQ is parallel to side SR.\nFurther, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.\nWhat is the shortest distance between PQ and SR (in cm)?\n(A) 1.80\n(B) 2.40\n(C) 4.20\n(D) 5.76",
+      "image": "images/2022-EC-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 The figure shows a grid formed by a collection of unit squares. The unshaded\nunit square in the grid represents a hole.\nWhat is the maximum number of squares without a \u201chole in the interior\u201d that\ncan be formed within the 4 \u00d7 4 grid using the unit squares as building blocks?\n(A) 15\n(B) 20\n(C) 21\n(D) 26",
+      "image": "images/2022-EC-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 An art gallery engages a security guard to ensure that the items displayed are\nprotected. The diagram below represents the plan of the gallery where the\nboundary walls are opaque. The location the security guard posted is identified\nsuch that all the inner space (shaded region in the plan) of the gallery is within\nthe line of sight of the security guard.\nIf the security guard does not move around the posted location and has a 360 o\nview, which one of the following correctly represents the set of ALL possible\nlocations among the locations P, Q, R and S, where the security guard can be\nposted to watch over the entire inner space of the gallery.\n(A) P and Q\n(B) Q\n(C) Q and S\n(D) R and S",
+      "image": "images/2022-EC-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Mosquitoes pose a threat to human health. Controlling mosquitoes using\nchemicals may have undesired consequences. In Florida, authorities have used\ngenetically modified mosquitoes to control the overall mosquito population. It\nremains to be seen if this novel approach has unforeseen consequences.\nWhich one of the following is the correct logical inference based on the\ninformation in the above passage?\n(A) Using chemicals to kill mosquitoes is better than using genetically modified\nmosquitoes because genetic engineering is dangerous\n(B) Using genetically modified mosquitoes is better than using chemicals to kill\nmosquitoes because they do not have any side effects\n(C) Both using genetically modified mosquitoes and chemicals have undesired\nconsequences and can be dangerous\n(D) Using chemicals to kill mosquitoes may have undesired consequences but it is\nnot clear if using genetically modified mosquitoes has any negative\nconsequence",
+      "image": "images/2022-EC-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7\n(i) 2\ud835\udc65 \u2212 1 > 7\n(ii) 2\ud835\udc65 \u2212 9 < 1\nWhich one of the following expressions below satisfies the above two\ninequalities?\n(A) \ud835\udc65 \u2264 \u22124\n(B) \u22124 < \ud835\udc65 \u2264 4\n(C) 4 < \ud835\udc65 < 5\n(D) \ud835\udc65 \u2265 5",
+      "image": "images/2022-EC-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8\nof a quadrilateral.\nWhat is the area enclosed by the quadrilateral?\n(A) 4\n(B) 2\n4\n(C) 8\n(D) 8\u221a2",
+      "image": "images/2022-EC-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is\n(A) R\n(B) P\n(C) Q\n(D) T",
+      "image": "images/2022-EC-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 Consider the following square with the four corners and the\ncenter marked as P, Q, R, S and T respectively.\nLet X, Y and Z represent the following operations:\nX: rotation of the square by 180 degree with respect to the\nS-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis\nperpendicular, going into the screen and passing through the point T.\nConsider the following three distinct sequences of operation (which are applied\nin the left to right order).\n(1) XYZZ\n(2) XY\n(3) ZZZZ\nWhich one of the following statements is correct as per the information\nprovided above?\n(A) The sequence of operations (1) and (2) are equivalent\n(B) The sequence of operations (1) and (3) are equivalent\n(C) The sequence of operations (2) and (3) are equivalent\n(D) The sequence of operations (1), (2) and (3) are equivalent",
+      "image": "images/2022-EC-S3/q10.png"
+    }
+  ]
+}

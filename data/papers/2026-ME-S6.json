@@ -1,0 +1,98 @@
+{
+  "id": "2026-ME-S6",
+  "year": 2026,
+  "session": 6,
+  "branch": "ME",
+  "branch_name": "Mechanical Engineering",
+  "same_session_branches": [
+    "BM",
+    "CE-2",
+    "ME",
+    "MT"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/ME.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/ME_Keys.pdf",
+  "fingerprint": "1ea1e2598de11ea7",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\u2018The Q.1 team ______ more than 300 runs in 20 overs ___________ rains.\nHowever, some players needed to improve their batting skills.\u2019\nChoose the option with the correct sequence of words to fill the blanks.\n(A) score; despite\n(B) scoring; instead of\n(C) scored; despite\n(D) scoring; in spite of",
+      "image": "images/2026-ME-S6/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc65 Q.2 If a positive real satisfies the following equation\nlog \ud835\udc65 + log \ud835\udc65 = 48,\n2 \u221a2\nthen the value of \ud835\udc65 is _________________\n(A) 2 16\n16 (B) 4\n(C) 2 14\n14 (D) 4",
+      "image": "images/2026-ME-S6/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "The next figure (indicated by \u2018?\u2019) in the sequence is Q.3\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2026-ME-S6/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "\u2018All the mangoes in the basket are good.\u2019 Q.4\nIf the above statement is false, then which one of the following statements is\nnecessarily true?\n(A) All the mangoes in the basket are not good.\n(B) No mango in the basket is good.\n(C) In the basket, some of the mangoes are good and some are not good.\n(D) There exists at least one mango in the basket that is not good.",
+      "image": "images/2026-ME-S6/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 Consider the following statements about four numbers:\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\nChoose the option that is necessarily correct.\n(A) (S1) and (S2) together imply (S3)\n(B) (S2) and (S3) together imply (S1)\n(C) (S1) and (S3) together imply (S2)\n(D) (S1) implies (S3)",
+      "image": "images/2026-ME-S6/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 \u2018People are crowding around ___ pit into which ___ elephant has fallen. I have\nnever seen an elephant looking more bewildered ___ miserable. Here it is in a\nmost undignified position, thrust into a pit and made to look up ___ a vast,\ncuriosity-stricken crowd.\u2019\nChoose the option with the correct sequence of words to fill the blanks.\n(A) an; a; at; and\n(B) a; an; and; at\n(C) and; a; an; at\n(D) at; a; an; and",
+      "image": "images/2026-ME-S6/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 The table lists the unit selling price of five products P, Q, R, S, and T. On a\nparticular day, 250 items were sold with the average selling price of Rs. 60.\nThe following observations were made:\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\nProduct P Q R S T\nUnit selling price (Rs.) 100 50 40 60 60\nWhat is the quantity of product P sold on that day?\n(A) 40\n(B) 50\n(C) 60\n(D) 70",
+      "image": "images/2026-ME-S6/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\ud835\udc59 Q.8 Consider a string P of length that is laid out as a straight-line segment. Another\nstring K is laid out as a semicircular arc with string P as its diameter, as\n\ud835\udc65 represented in Figure (i). When both the strings are shortened by a length they\ncan be re-arranged such that the shortened string K forms a full circle with the\n\ud835\udc65/\ud835\udc59 shortened string P as its diameter, as represented in Figure (ii). The value of\nis __________\n(A) \ud835\udf0b\n(B) \ud835\udf0b\u22121\n2\ud835\udf0b\n\ud835\udf0b (C)\n2(\ud835\udf0b\u22121)\n\ud835\udf0b (D)\n\ud835\udf0b\u22121",
+      "image": "images/2026-ME-S6/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 The Roman senator Meritorius, his brother, his son, and his daughter have\nvarying oratory skill levels. They are seated in rows and columns as shown\nin the figure with exactly one person sitting in each box. It is known that\nMeritorius\u2019 daughter and his brother are seated in the same column. (i)\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\nWho is the best orator?\n(A) Meritorius\nMeritorius\u2019 brother (B)\n(C) Meritorius\u2019 son\ndaughter (D) Meritorius\u2019",
+      "image": "images/2026-ME-S6/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 Which one of the patterns labelled P, Q, R, and S is used to generate the following\nfigure?\nP Q\nR S\n(A) P\n(B) Q\n(C) R\n(D) S",
+      "image": "images/2026-ME-S6/q10.png"
+    }
+  ]
+}

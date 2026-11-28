@@ -1,0 +1,95 @@
+{
+  "id": "2020-CE1-S7",
+  "year": 2020,
+  "session": 7,
+  "branch": "CE1",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "CE1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2020/ce_2020.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2020/ce_2020.pdf",
+  "fingerprint": "85b8519e0be19d3a",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CE1-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-CE1-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-CE1-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-CE1-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "",
+      "image": "images/2020-CE1-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "",
+      "image": "images/2020-CE1-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-CE1-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-CE1-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-CE1-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-CE1-S7/q10.png"
+    }
+  ]
+}

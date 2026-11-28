@@ -1,0 +1,98 @@
+{
+  "id": "2022-PH-S5",
+  "year": 2022,
+  "session": 5,
+  "branch": "PH",
+  "branch_name": "Physics",
+  "same_session_branches": [
+    "BT",
+    "CE",
+    "EY",
+    "PH"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ph_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ph_2022.pdf",
+  "fingerprint": "135e64f8a6167c06",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 You should _________ when to say _________.\n(A) no / no\n(B) no / know\n(C) know / know\n(D) know / no",
+      "image": "images/2022-PH-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Two straight lines pass through the origin (\ud835\udc65 , \ud835\udc66 ) = (0,0). One of them passes\nthrough the point (\ud835\udc65 , \ud835\udc66 ) = (1,3) and the other passes through the point\n(\ud835\udc65 , \ud835\udc66 ) = (1,2).\nWhat is the area enclosed between the straight lines in the interval [0, 1] on\nthe \ud835\udc65-axis?\n(A) 0.5\n(B) 1.0\n(C) 1.5\n(D) 2.0\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.3 If\n\ud835\udc5d\u2236\ud835\udc5e=1\u22362\n\ud835\udc5e\u2236\ud835\udc5f=4\u22363\n\ud835\udc5f\u2236\ud835\udc60=4\u22365\nand is more than what is the ratio \ud835\udc62 50% \ud835\udc60, \ud835\udc5d \u2236 \ud835\udc62?\n(A) 2 \u2236 15\n(B) 16 \u2236 15\n(C) 1: 5\n(D) 16: 45\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 Given the statements:\n\uf0b7 P is the sister of Q.\n\uf0b7 Q is the husband of R.\n\uf0b7 R is the mother of S.\n\uf0b7 T is the husband of P.\nBased on the above information, T is ______ of S.\n(A) the grandfather\n(B) an uncle\n(C) the father\n(D) a brother\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 In the following diagram, the point R is the center of the circle. The lines PQ\nand ZV are tangential to the circle. The relation among the areas of the squares,\nPXWR, RUVZ and SPQT is\n(A) Area of SPQT = Area of RUVZ = Area of PXWR\n(B) \uf02d Area of SPQT = Area of PXWR Area of RUVZ\n(C) Area of PXWR = Area of SPQT \uf02d Area of RUVZ\n(D) Area of PXWR = Area of RUVZ \uf02d Area of SPQT\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Healthy eating is a critical component of healthy aging. When should one start\neating healthy? It turns out that it is never too early. For example, babies who\nstart eating healthy in the first year are more likely to have better overall health\nas they get older.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Healthy eating is important for those with good health conditions, but not for\nothers\n(B) Eating healthy can be started at any age, earlier the better\n(C) Eating healthy and better overall health are more correlated at a young age, but\nnot older age\n(D) Healthy eating is more important for adults than kids\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 P invested \u20b9 5000 per month for 6 months of a year and Q invested \u20b9 per \ud835\udc65\nmonth for 8 months of the year in a partnership business. The profit is shared in\nproportion to the total investment made in that year.\nIf at the end of that investment year, Q receives of the total profit, what is the\nvalue of \ud835\udc65 (in \u20b9)?\n(A) 2500\n(B) 3000\n(C) 4687\n(D) 8437\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 16\n14\n14\n11 12\n10 9 Frequency\n8 7\n6\n4\n4 3\n2\n2\n0\n3 4 5 6 7 8 9\nMarks\nThe above frequency chart shows the frequency distribution of marks obtained\nby a set of students in an exam.\nFrom the data presented above, which one of the following is CORRECT?\n(A) mean > mode > median\n(B) mode > median > mean\n(C) mode > mean > median\n(D) median > mode > mean",
+      "image": "images/2022-PH-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 In the square grid shown on the left, a person standing at P2 position is required\nto move to P5 position.\nGATE 2022 Physics (PH)\nThe only movement allowed for a step involves, \u201ctwo moves along one\ndirection followed by one move in a perpendicular direction\u201d. The permissible\ndirections for movement are shown as dotted arrows in the right.\nFor example, a person at a given position Y can move only to the positions\nmarked X on the right.\nWithout occupying any of the shaded squares at the end of each step, the\nminimum number of steps required to go from P2 to P5 is\n1 2 3 4 5\nP\nQ\nR\nS\nT\nExample: Allowed steps for a person at Y\n(A) 4\n(B) 5\n(C) 6\n(D) 7\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.10\nConsider a cube made by folding a single sheet of paper of appropriate shape.\nThe interior faces of the cube are all blank. However, the exterior faces that are\nnot visible in the above view may not be blank.\nWhich one of the following represents a possible unfolding of the cube?\n(A)\n(B)\n(C)\n(D)\nEND OF THE QUESTION PAPER\nGATE 2022 Physics (PH)",
+      "image": "images/2022-PH-S5/q10.png"
+    }
+  ]
+}

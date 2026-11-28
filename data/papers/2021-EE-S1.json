@@ -1,0 +1,199 @@
+{
+  "id": "2021-EE-S1",
+  "year": 2021,
+  "session": 1,
+  "branch": "EE",
+  "branch_name": "EE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ee/gate-ee-2021",
+  "fingerprint": "9bdbe446d313bbac",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The people ________ were at the demonstration were from all sections of society.",
+      "options": [
+        "whose",
+        "which",
+        "who",
+        "whom"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "We cannot use 'which' for people, 'who' is the only word which acts as a subject for the verb.",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A transparent square sheet shown above is folded along the dotted line. The folded sheet will look like __________",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-EE-S1/q2_1.jpg",
+        "images/2021-EE-S1/q2_2.jpg"
+      ],
+      "solution": "Upon rotation, we get the below figure.",
+      "image": "images/2021-EE-S1/q2_1.jpg"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "For a regular polygon having 10 sides, the interior angle between the sides of the polygon, in degrees, is:",
+      "options": [
+        "396",
+        "324",
+        "216",
+        "144"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Sum of the interior angle [latex]=(n-2) \\times 180=1440[/latex]\nThe interior angle between two sides of polygon is [latex]\\frac{1440}{10}=144.[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Which one of the following numbers is exactly divisible by [latex]\\left(11^{13}+1\\right)[/latex]?",
+      "options": [
+        "[latex]11^{26}+1[/latex]",
+        "[latex]11^{33}+1[/latex]",
+        "[latex]11^{39}-1[/latex]",
+        "[latex]11^{52}-1[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Consider expression [latex]\\frac{x^{n}-a^{n}}{x+a}.[/latex]\nNow assuming similar expression [latex]11^{52}-1=\\left(11^{13}\\right)^{4}-(1)^{4}[/latex]\n[latex]\n\\begin{aligned}\n\\frac{\\left(11^{13}\\right)^{4}-(1)^{4}}{11^{3}+1} &=\\frac{\\left.\\left((11)^{13}\\right)^{2}-(1)^{2}\\right)\\left(\\left(11^{13}\\right)^{2}+(1)^{2}\\right)}{11^{3}+1} \\\\\n&=\\left[\\left(11^{13}-1\\right)\\right]\\left[\\left(11^{13}\\right)^{2}+(1)^{2}\\right]\n\\end{aligned}[/latex]\nHence, [latex]11^{52}-1[/latex] is divisible by [latex]11^{13}+1.[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Oasis is to sand as island is to _____________\nWhich one of the following options maintains a similar logical relation in the above sentence?",
+      "options": [
+        "Stone",
+        "Land",
+        "Water",
+        "Mountain"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Oasis is surrounded by sand as Island is surrounded by water",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The importance of sleep is often overlooked by students when they are preparing for exams. Research has consistently shown that sleep deprivation greatly reduces the ability to recall the material learnt. Hence, cutting down on sleep to study longer hours can be counterproductive.\nWhich one of the following statements is the CORRECT inference from the above passage?",
+      "options": [
+        "Sleeping well alone is enough to prepare for an exam. Studying has lesser benefit.",
+        "Students are efficient and are not wrong in thinking that sleep is a waste of time.",
+        "If a student is extremely well prepared for an exam, he needs little or no sleep.",
+        "To do well in an exam, adequate sleep must be part of the preparation."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "First statement is ridiculous, third and fourth are contradictory to what is given in the passage.",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In the figure shown above, each inside square is formed by joining the midpoints of the sides of the next larger square. The area of the smallest square (shaded) as shown, in [latex]\\text{cm}^{2}[/latex] is:",
+      "options": [
+        "12.5",
+        "6.25",
+        "3.125",
+        "1.5625"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-EE-S1/q7_1.jpg"
+      ],
+      "solution": "Side of outer first square [latex]=10 \\mathrm{~cm}[/latex]\nSide of outer second [latex]=\\frac{10}{\\sqrt{2}} \\mathrm{~cm}[/latex]\nlike wise,\nSide of outer third square [latex]=\\left(\\frac{10}{(\\sqrt{2})^{2}}\\right)[/latex]\nHence,\nside of smallest square [latex]=\\frac{10}{(\\sqrt{2})^{5}} [/latex]\nArea of smallest square [latex]=\\left(\\frac{10}{(\\sqrt{2})^{5}}\\right)^{2}=\\frac{100}{2^{5}}=3.125[/latex]",
+      "image": "images/2021-EE-S1/q7_1.jpg"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Let X be a continuous random variable denoting the temperature measured. The range of temperature is [latex][0,100][/latex] degree Celsius and let the probability density function of X be [latexf(x)=0.01[/latex] for [latex]0 \\leq X \\leq 100[/latex].\nThe mean of X is __________",
+      "options": [
+        "2.5",
+        "5",
+        "25",
+        "50"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "n is a continuous random variable for continuous random variable\n[latex] \\begin{aligned} \\therefore \\qquad f(x)&=\\left\\{\\begin{array}{cc} \\frac{1}{\\beta-\\alpha} & \\alpha \\leq x \\leq \\beta \\\\ 0 & \\text { otherwise } \\end{array}\\right.\\\\ \\text{From here},\\qquad \\alpha&=0, \\beta=100 \\end{aligned}[/latex]\nFor continuous probability function mean\n[latex] =\\frac{\\alpha+\\beta}{2}=\\frac{0+100}{2}=50[/latex]\nAlternate Solution:\n[latex] \\begin{aligned} \\text{Given:}\\qquad \\text { pdf } f(x) &=10^{-2}, 0\\lt x \\lt 100 \\\\ E(x) &=\\int_{0}^{100} x f(x) d x=\\int_{0}^{100} x 10^{-2} d x \\\\ &\\left.=\\frac{1}{100} \\frac{x^{2}}{2}\\right]_{0}^{100}=\\frac{100}{2}=50 \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The number of students passing or failing in an exam for a particular subject is presented in the bar chart above. Students who pass the exam cannot appear for the exam again. Students who fail the exam in the first attempt must appear for the exam in the following year. Students always pass the exam in their second attempt.\nThe number of students who took the exam for the first time in the year 2 and the year 3 respectively, are ________.",
+      "options": [
+        "65 and 53",
+        "60 and 50",
+        "55 and 53",
+        "55 and 48"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-EE-S1/q9_1.jpg"
+      ],
+      "solution": "Total number of student in the year-2\n[latex]= 60 + 5 = 65[/latex]\nStudents who failed in the year and appeared in year-2 = 10\nSo the students who appeared first time in year-2 [latex]= 65 - 10 = 55[/latex]\nSimilarly, Total number of students in year-3 = 53\nStudents who failed in the year-2 and appeared in year-3 = 5\nSo, the students who appeared first time in year-3\n[latex] = 53 - 5 = 48[/latex]",
+      "image": "images/2021-EE-S1/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Seven cars P, Q. R, S, T, U and V are parked in a row not necessarily in that order. The cars T and U should be parked next to each other. The cars S and V also should be parked next to each other, whereas P and Q cannot be parked next to each other. Q and S must be parked next to each other. R is parked to the immediate right of V. T is parked to the left of U.\nBased on the above statements, the only INCORRECT option given below is:",
+      "options": [
+        "There are two cars parked in between Q and V.",
+        "Q and R are not parked together.",
+        "V is the only car parked in between S and R.",
+        "Car?PP?is parked at the extreme end."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\because [/latex] S and V must be parked together and Q and S also must be parked together.\nThese two condition possiible parkings are:\nQSV----\nVSQ----\nWe can observe that in all cases only one car can be parked in between Q and V which is car S.\nHence option (a) is incorrect.",
+      "image": ""
+    }
+  ]
+}

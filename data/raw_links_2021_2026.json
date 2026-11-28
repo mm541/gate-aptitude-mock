@@ -1,0 +1,1409 @@
+[
+  {
+    "year": 2026,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AE_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/IN.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/IN_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AG.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AG_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/MA.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/MA_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/AR.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/AR_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/ME.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/ME_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/BM.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/BM_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/MN.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/MN_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/BT.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/BT_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/MT.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/MT_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CE-1",
+    "name": "Civil Engineering (CE-1) (Forenoon)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CE_1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CE1_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "NM",
+    "name": "Naval Architecture & Marine Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/NM.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/NM_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CE-2",
+    "name": "Civil Engineering (CE-2) (Afternoon)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CE_2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CE2_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/PE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/PE_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CH.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CH_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/PH.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/PH_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CS-1",
+    "name": "Computer Science & Information Technology (CS-1) (Forenoon)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS1_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "PI",
+    "name": "Production & Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/PI.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/PI_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CS-2",
+    "name": "Computer Science & Information Technology (CS-2) (Afternoon)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS2_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/ST.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/ST_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CY.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CY_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "TF",
+    "name": "Textile Engineering & Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/TF.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/TF_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "DA",
+    "name": "Data Science & Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XE_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "EC",
+    "name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EC.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EC_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C1",
+    "name": "Humanities & Social Sciences - Economics (XH-C1)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC1_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EE_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C2",
+    "name": "Humanities & Social Sciences - English (XH-C2)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC2_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/ES.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/ES_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C3",
+    "name": "Humanities & Social Sciences - Linguistics (XH-C3)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC3_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/EY.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/EY_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C4",
+    "name": "Humanities & Social Sciences - Philosophy (XH-C4)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC4_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/GE.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/GE_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C5",
+    "name": "Humanities & Social Sciences - Psychology (XH-C5)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC5_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "GG-1",
+    "name": "Geology and Geophysics - Geology (GG-1)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/GG1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/GG1_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XH-C6",
+    "name": "Humanities & Social Sciences - Sociology (XH-C6)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XH-C6.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XHC6_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "GG-2",
+    "name": "Geology and Geophysics - Geophysics (GG-2)",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/GG2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/GG2_Keys.pdf"
+  },
+  {
+    "year": 2026,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/XL.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/XL_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/AE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/AE_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/IN2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/IN_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/AG2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/AG_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/MA2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/MA_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/AR2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/AR_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/ME2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/ME_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/BM2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/BM_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/MN2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/MN_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/BT2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/BT_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/MT2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/MT_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CE-1",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE12025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE1_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "NM",
+    "name": "Naval Architecture and Marine Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/NM2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/NM_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CE-2",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE22025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE2_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/PE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/PE_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CH2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CH_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/PH2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/PH_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CS-1",
+    "name": "Computer Science and Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CS12025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS1_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "PI",
+    "name": "Production and Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/PI2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/PI_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CS-2",
+    "name": "Computer Science and Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS2_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/ST2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/ST_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CY2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CY_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "TF",
+    "name": "Textile Engineering and Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/TF2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/TF_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "DA",
+    "name": "Data Science and Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/DA2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/DA_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XE_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "EC",
+    "name": "Electronics and Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C1",
+    "name": "Humanities & Social Sciences - Economics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C1-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC1_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C2",
+    "name": "Humanities & Social Sciences - English",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C2-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC2_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/ES2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/ES_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C3",
+    "name": "Humanities & Social Sciences - Linguistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C3-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC3_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EY2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EY_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C4",
+    "name": "Humanities & Social Sciences - Philosophy",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C4-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC4_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/GE2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/GE_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C5",
+    "name": "Humanities & Social Sciences - Psychology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C5-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC5_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "GG-1",
+    "name": "Geology and Geophysics - Geology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/GG-1_2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/GG1_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XH-C6",
+    "name": "Humanities & Social Sciences - Sociology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XH-C6-2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XHC6_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "GG-2",
+    "name": "Geology and Geophysics - Geophysics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/GG-2_2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/GG2_Keys.pdf"
+  },
+  {
+    "year": 2025,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/XL2025.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/XL_Keys.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/AE24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/AEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/IN24S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/INFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/AG24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/AGFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/MA24S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MAFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/AR24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/ARFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/ME24S2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/BM24S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/BMFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/MN24S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MNFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/BT24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/BTFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/MT24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/MTFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CE-1",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE124S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE1FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "NM",
+    "name": "Naval Architecture and Marine Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/NM24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/NMFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CE-2",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE224S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE2FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/PE24S4.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/PEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CH24S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CHFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/PH24S2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/PHFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CS-1",
+    "name": "Computer Science and Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS1FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "PI",
+    "name": "Production and Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/PI24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/PIFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CS-2",
+    "name": "Computer Science and Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS2FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/ST24S6.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/STFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CY24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CYFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "TF",
+    "name": "Textile Engineering and Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/TF24S5.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/TFFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "DA",
+    "name": "Data Science and Artificial Intelligence",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/DA24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/DAFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XE24S6.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "EC",
+    "name": "Electronics and Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EC24S7.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/ECFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C1",
+    "name": "Humanities & Social Sciences - Economics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC124S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C1FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EE24S8.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/EEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C2",
+    "name": "Humanities & Social Sciences - English",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC224S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C2FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/ES24S1.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/ESFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C3",
+    "name": "Humanities & Social Sciences - Linguistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC324S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C3FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EY24S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/EYFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C4",
+    "name": "Humanities & Social Sciences - Philosophy",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC424S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C4FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/GE24S2.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/GEFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C5",
+    "name": "Humanities & Social Sciences - Psychology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC524S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C5FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "GG-1",
+    "name": "Geology and Geophysics - Geology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/GG124S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/GG1FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XH-C6",
+    "name": "Humanities & Social Sciences - Sociology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XHC624S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XH-C6FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "GG-2",
+    "name": "Geology and Geophysics - Geophysics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/GG224S3.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/GG2FinalAnswerKey.pdf"
+  },
+  {
+    "year": 2024,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/XL24S6.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/XLFinalAnswerKey.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ae_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AE_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "GG-1",
+    "name": "Geology and Geophysics - Geology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/gg1_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/GG_G1_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ag_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AG_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "GG-2",
+    "name": "Geology and Geophysics - Geophysics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/gg2_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/GG_G2_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ar_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AR_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/in_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/IN_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/bm_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/BM_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ma_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/MA_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/bt_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/BT_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/me_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/ME_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "CE-1",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce1_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE1_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/mn_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/MN_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "CE-2",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce2_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE2_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/mt_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/MT_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ch_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CH_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "NM",
+    "name": "Naval Architecture & Marine Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/nm_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/NM_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "CS",
+    "name": "Computer Science & Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/pe_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/PE_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/cy_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CY_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ph_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/PH_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "EC",
+    "name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ec_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EC_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "PI",
+    "name": "Production & Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/pi_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/PI_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ee_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EE_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/st_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/ST_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/es_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/ES_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "TF",
+    "name": "Textile Engineering & Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/tf_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/TF_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ey_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EY_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/xe_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/XE_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ge_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/GE_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "XH",
+    "name": "Humanities & Social Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/xh_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/XH_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2023,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/xl_2023.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/XL_ANS_GATE2023.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ae_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ae_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/in_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/in_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ag_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ag_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ma_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ma_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ar_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ar_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/me_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/me-merged_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/bm_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/bm_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/mn_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/mn_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/bt_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/bt_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/mt_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/mt_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "CE",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ce_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ce_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "NM",
+    "name": "Naval Architecture & Marine Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/nm_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/nm_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ch_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ch_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/pe_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/pe_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "CS",
+    "name": "Computer Science & Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/cs_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ph_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ph_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/cy_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/cy_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "PI",
+    "name": "Production & Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/pi_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/pi_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "EC",
+    "name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ec_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ec_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/st_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/st_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ee_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "TF",
+    "name": "Textile Engineering & Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/tf_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/tf_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/es_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/es_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/xe_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/xe_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ey_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ey_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "XH",
+    "name": "Humanities & Social Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/xh_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/xh_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "GE",
+    "name": "Geomatics Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ge_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ge_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/xl_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/xl_2022.pdf"
+  },
+  {
+    "year": 2022,
+    "code": "GG",
+    "name": "Geology & Geophysics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/gg_2022.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/gg-merged_2022.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "AE",
+    "name": "Aerospace Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ae_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ae_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "IN",
+    "name": "Instrumentation Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/in_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/in_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "AG",
+    "name": "Agricultural Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ag_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ag_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "MA",
+    "name": "Mathematics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ma_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ma_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "AR",
+    "name": "Architecture and Planning",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ar_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ar_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/me_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/me_merged_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "BM",
+    "name": "Biomedical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/bm_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/bm_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "MN",
+    "name": "Mining Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/mn_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/mn_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "BT",
+    "name": "Biotechnology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/bt_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/bt_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "MT",
+    "name": "Metallurgical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/mt_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/mt_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "CE",
+    "name": "Civil Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ce_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ce_merged_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "PE",
+    "name": "Petroleum Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/pe_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/pe_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "CH",
+    "name": "Chemical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ch_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ch_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "PH",
+    "name": "Physics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ph_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ph_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "CS",
+    "name": "Computer Science & Information Technology",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/cs_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cs_merged_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "PI",
+    "name": "Production & Industrial Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/pi_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/pi_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "CY",
+    "name": "Chemistry",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/cy_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/cy_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "ST",
+    "name": "Statistics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/st_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/st_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "EC",
+    "name": "Electronics & Communication Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ec_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ec_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "TF",
+    "name": "Textile Engineering & Fibre Science",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/tf_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/tf_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "EE",
+    "name": "Electrical Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ee_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ee_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "XE",
+    "name": "Engineering Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/xe_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/xe_2021_merged.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "ES",
+    "name": "Environmental Science & Engineering",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/es_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/es_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "XH",
+    "name": "Humanities & Social Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/xh_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/xh-2021_merged.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "EY",
+    "name": "Ecology and Evolution",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/ey_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/ey_2021.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "XL",
+    "name": "Life Sciences",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/xl_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/xl-2021_merged.pdf"
+  },
+  {
+    "year": 2021,
+    "code": "GG",
+    "name": "Geology & Geophysics",
+    "qp_url": "https://gate2026.iitg.ac.in/doc/download/2021/gg_2021.pdf",
+    "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2021/gg_2021.pdf"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "id": "2024-EE-S8",
+  "year": 2024,
+  "session": 8,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "EE"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/EE24S8.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/EEFinalAnswerKey.pdf",
+  "fingerprint": "718ce135eed553a5",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words\n\u2192 \u2192 \u2192 \u2192 [talk shout scream] is analogous to [please ________ pander].\nWhich one of the given options is appropriate to fill the blank?\n(A) flatter\n(B) flutter\n(C) fritter\n(D) frizzle",
+      "image": "images/2024-EE-S8/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 P and Q have been allotted a hostel room with two beds, a study table, and an\nalmirah. P is an avid bird-watcher and wants to sit at the table and watch birds\noutside the window. Q does not mind that as long as his bed is close to the ceiling\nfan.\nWhich one of the following arrangements suits them the most?\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2024-EE-S8/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "The decimal number system uses the characters 0, 1, 2, \u2026, 8, 9, and the octal Q.3\nnumber system uses the characters 0, 1, 2, \u2026, 6, 7.\n1 0 For example, the decimal number 12 ( = 1 \u00d7 10 + 2 \u00d7 10 ) is expressed as\n14 ( = 1 \u00d7 8 1 + 4 \u00d7 8 0 ) in the octal number system.\nThe decimal number 108 in the octal number system is\n(A) 168\n(B) 108\n(C) 150\n(D) 154",
+      "image": "images/2024-EE-S8/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.4 A shopkeeper buys shirts from a producer and sells them at 20% profit. A customer\nhas to pay \u20b93,186.00 including 18% taxes, per shirt. At what price did the\nshopkeeper buy each shirt from the producer?\n\u20b92,500.00 (A)\n\u20b91,975.40 (B)\n\u20b92,250.00 (C)\n\u20b92,548.80 (D)",
+      "image": "images/2024-EE-S8/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5 If, for non-zero real variables \ud835\udc65, \ud835\udc66 , and real parameter \ud835\udc4e > 1,\n\ud835\udc65: \ud835\udc66 = (\ud835\udc4e + 1) \u2236 (\ud835\udc4e \u2212 1),\nthen, the ratio (\ud835\udc65 2 \u2212 \ud835\udc66 2 ) \u2236 (\ud835\udc65 2 + \ud835\udc66 2 ) is\n2 (A) 2\ud835\udc4e \u2236 (\ud835\udc4e + 1)\n2 (B) \ud835\udc4e \u2236 (\ud835\udc4e + 1)\n(C) 2\ud835\udc4e \u2236 (\ud835\udc4e 2 \u2212 1)\n2 (D) \ud835\udc4e \u2236 (\ud835\udc4e \u2212 1)\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-EE-S8/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 In the given text, the blanks are numbered (i)\u2212(iv). Select the best match for\nall the blanks.\n(i) (ii)\nFollowing a row the shopkeeper the price of a frying pan, the\n(iii) (iv)\ncook stood a row to withdraw cash the ATM booth.\n(A) (i) with (ii) over (iii) at (iv) with\n(B) (i) at (ii) over (iii) over (iv) in\n(C) (i) with (ii) over (iii) in (iv) at\n(D) (i) over (ii) with (iii) over (iv) at",
+      "image": "images/2024-EE-S8/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.7 In the following figure,\nCD = 5 cm, BE = 10 cm, AE = 12 cm,\n\u2220DAB = \u2220DCB, and \u2220DAE = \u2220DBC = 90\u00b0\nPoints AFCD create a rhombus.\nThe length of BF (in cm) is\n(A) 3\n(B) 2\n(C) 4\n(D) 6",
+      "image": "images/2024-EE-S8/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 The chart below shows the data of the number of cars bought by Millennials and\nGen X people in a country from the year 2010 to 2020 as well as the yearly fuel\nconsumption of the country (in Million liters).\nGen X Millenials Fuel Consumption\n100 100000\nliters) cars\n90 90000\n80 80000\n(Million buying\n70 70000\n60 60000\npeople\nConsumption 50 50000\n40 40000\nof\n30 30000\nNumber\n20 20000\nFuel 10 10000\n0 0\n2010 2015 2020\nYear\nConsidering the data presented in the chart, which one of the following options is\ntrue?\n(A) The percentage increase in fuel consumption from 2010 to 2015 is more than the\npercentage increase in fuel consumption from 2015 to 2020.\n(B) The increase in the number of Millennial car buyers from 2015 to 2020 is less than\nthe decrease in the number of Gen X car buyers from 2010 to 2015.\n(C) The increase in the number of Millennial car buyers from 2010 to 2015 is more than\nthe decrease in the number of Gen X car buyers from 2010 to 2015.\n(D) The decrease in the number of Gen X car buyers from 2015 to 2020 is more than\nthe increase in the number of Millennial car buyers from 2010 to 2015.",
+      "image": "images/2024-EE-S8/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 The assembly shown below has three teethed circular objects (Pinions) and two\nteethed flat objects (Racks), which are perfectly mating with each other. Pinions can\nonly rotate clockwise or anti-clockwise staying at its own center. Racks can\ntranslate towards the left (\u2190) or the right (\u2192) direction.\nIf the object A (Rack) is translating towards the right (\u2192) direction, the correct\nstatement among the following is\n(A) Object B translates towards the right direction.\n(B) Object B translates towards the left direction.\n(C) Object R rotates in the anticlockwise direction.\n(D) Object Q rotates in the clockwise direction.",
+      "image": "images/2024-EE-S8/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 A surveyor has to measure the horizontal distance from her position to a distant\nreference point C. Using her position as the center, a 200 m horizontal line segment\nis drawn with the two endpoints A and B. Points A, B, and C are not collinear. Each\nof the angles \u2220CAB and \u2220CBA are measured as 87.8\u00b0. The distance (in m) of the\nreference point C from her position is nearest to\n(A) 2603\n(B) 2606\n(C) 2306\n(D) 2063\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-EE-S8/q10.png"
+    }
+  ]
+}

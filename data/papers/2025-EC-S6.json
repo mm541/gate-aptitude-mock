@@ -1,0 +1,99 @@
+{
+  "id": "2025-EC-S6",
+  "year": 2025,
+  "session": 6,
+  "branch": "EC",
+  "branch_name": "Electronics and Communication Engineering",
+  "same_session_branches": [
+    "BM",
+    "EC",
+    "EY",
+    "GE",
+    "XH-C1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EC2025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EC_Keys.pdf",
+  "fingerprint": "0d36332b6168efd2",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 Here are two analogous groups, Group-I and Group-II, that list words in their\ndecreasing order of intensity. Identify the missing word in Group-II.\n\u2192 \u2192 Group-I: Abuse Insult Ridicule\nGroup-II: ________ \u2192 Praise \u2192 Appreciate\n(A) Extol\n(B) Prize\n(C) Appropriate\n(D) Espouse",
+      "image": "images/2025-EC-S6/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.2 Had I learnt acting as a child, I ________ a famous film star.\nSelect the most appropriate option to complete the above sentence.\n(A) will be\n(B) can be\n(C) am going to be\n(D) could have been",
+      "image": "images/2025-EC-S6/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "# # # # # Q.3 The 12 musical notes are given as \ud835\udc36, \ud835\udc36 , \ud835\udc37, \ud835\udc37 , \ud835\udc38, \ud835\udc39, \ud835\udc39 , \ud835\udc3a, \ud835\udc3a , \ud835\udc34, \ud835\udc34 , and \ud835\udc35.\n12 \u221a2\nFrequency of each note is times the frequency of the previous note. If the\n# frequency of the note C is 130.8 Hz, then the ratio of frequencies of notes \ud835\udc39 and \ud835\udc36\nis:\n6 (A) \u221a2\n(B) \u221a2\n(C) 4 \u221a2\n(D) 2",
+      "image": "images/2025-EC-S6/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 The following figures show three curves generated using an iterative algorithm. The\ntotal length of the curve generated after \u2018Iteration \ud835\udc5b\u2019 is:\nNote: The figures shown are representative.\n1\nIteration 0:\n1\n1\nIteration 1:\nLength of each segment: 3\n3\n1\n1\nLength of each segment: Iteration 2: 9\n9\n\ud835\udc5b (A)\n5 2\n( )\n3\n\ud835\udc5b (B) 5\n( )\n3\n(C) 5 2\ud835\udc5b\n( )\n3\n\ud835\udc5b(2\ud835\udc5b\u22121) (D) 5\n( )\n3",
+      "image": "images/2025-EC-S6/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "|\ud835\udc65| Q.5\n\ud835\udc53 (\ud835\udc65 ) = \u2212 , Which one of the following plots represents where \ud835\udc65 is a non-\n\ud835\udc65\nzero real number?\nNote: The figures shown are representative.\nf(x)\n(A)\n(0,1)\nx\n(0, \u22121)\nf(x)\n(B)\n(0,1)\nx\n(0, \u22121)\nf(x)\n(C)\n(1,0)\nx\n(\u22121,0)\nf(x)\n(D)\n(0,1)\nx\n(0, \u22121)\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2025-EC-S6/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Identify the option that has the most appropriate sequence such that a coherent\nparagraph is formed:\nP. Over time, such adaptations lead to significant evolutionary changes with\nthe potential to shape the development of new species.\nQ. In natural world, organisms constantly adapt to their environments in\nresponse to challenges and opportunities.\nR. This process of adaptation is driven by the principle of natural selection,\nwhere favorable traits increase an organism\u2019s chances of survival and\nreproduction.\nS. As environments change, organisms that can adapt their behavior, structure\nand physiology to such changes are more likely to survive.\n\u2192 \u2192 \u2192 (A) P Q R S\n\u2192 \u2192 \u2192 (B) Q S R P\n(C) R \u2192 S \u2192 Q \u2192 P\n\u2192 \u2192 \u2192 (D) S P R Q",
+      "image": "images/2025-EC-S6/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 A stick of length one meter is broken at two locations at distances of \ud835\udc4f and \ud835\udc4f from 1 2\nthe origin (0), as shown in the figure. Note that 0 < \ud835\udc4f < \ud835\udc4f < 1. Which one of the 1 2\nfollowing is NOT a necessary condition for forming a triangle using the three\npieces?\nNote: All lengths are in meter. The figure shown is representative.\n\ud835\udc4f < 0.5 (A)\n1\n(B) \ud835\udc4f > 0.5 2\n(C) \ud835\udc4f < \ud835\udc4f + 0.5 2 1\n(D) \ud835\udc4f + \ud835\udc4f < 1 1 2",
+      "image": "images/2025-EC-S6/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA*",
+      "text": "Q.8 Eight students (P, Q, R, S, T, U, V, and W) are playing musical chairs. The figure\nindicates their order of position at the start of the game. They play the game by\nmoving forward in a circle in the clockwise direction.\nAfter the 1 st round, 4 th student behind P leaves the game. After 2 nd round, 5 th student\nrd rd behind Q leaves the game. After 3 round, 3 student behind V leaves the game.\nAfter 4 th round, 4 th student behind U leaves the game. Who all are left in the game\nth after the 4 round?\nNote: The figure shown is representative.\nP\nW R\nU T\nQ\nV\nS\n(A) P; T; Q; S\n(B) V; P; T; Q\n(C) W; R; Q; V\n(D) Q; T; V; W",
+      "image": "images/2025-EC-S6/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 The table lists the top 5 nations according to the number of gold medals won in a\ntournament; also included are the number of silver and the bronze medals won by\nthem. Based only on the data provided in the table, which one of the following\nstatements is INCORRECT?\nNation Gold Silver Bronze\nUSA 40 44 41\nCanada 39 27 24\nJapan 20 12 13\nAustralia 17 19 16\nFrance 16 26 22\n(A) France will occupy the third place if the list were made on the basis of the total\nnumber of medals won.\n(B) The order of the top two nations will not change even if the list is made on the basis\nof the total number of medals won.\n(C) USA and Canada together have less than 50% of the medals awarded to the nations\nin the above table.\n(D) Canada has won twice as many total medals as Japan.",
+      "image": "images/2025-EC-S6/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 An organization allows its employees to work independently on consultancy\nprojects but charges an overhead on the consulting fee. The overhead is 20% of the\nconsulting fee, if the fee is up to \u20b9 5,00,000. For higher fees, the overhead is\n\u20b9 1,00,000 plus 10% of the amount by which the fee exceeds \u20b9 5,00,000. The\ngovernment charges a Goods and Services Tax of 18% on the total amount (the\nconsulting fee plus the overhead). An employee of the organization charges this\nentire amount, i.e., the consulting fee, overhead, and tax, to the client. If the client\ncannot pay more than \u20b9 10,00,000, what is the maximum consulting fee that the\nemployee can charge?\n\u20b9 (A) 7,01,438\n\u20b9 (B) 7,24,961\n(C) \u20b9 7,51,232\n\u20b9 (D) 7,75,784\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2025-EC-S6/q10.png"
+    }
+  ]
+}

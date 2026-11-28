@@ -1,0 +1,192 @@
+{
+  "id": "2013-CE-S1",
+  "year": 2013,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2013",
+  "fingerprint": "47efc799b990fb37",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A number is as much greater than 75 as it is smaller than 117. The number is:",
+      "options": [
+        "91",
+        "93",
+        "89",
+        "96"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "[latex]\\underset{I}{\\underline{\\text{The professor }}} \\underset{II}{\\underline{\\text{ ordered to }}} \\underset{III}{\\underline{\\text{ the student to go }}} \\underset{IV}{\\underline{\\text{ out of the class}}}[/latex]\nWhich of the above underlined parts of the sentence is grammatically incorrect?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Which of the following options is the closest in meaning to the word given below: Primeval",
+      "options": [
+        "Modern",
+        "Historic",
+        "Primitive",
+        "Antique"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Friendship, no matter how _________it is, has its limitations.",
+      "options": [
+        "cordial",
+        "intimate",
+        "secret",
+        "pleasant"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Select the pair that best expresses a relationship similar to that expressed in the pair:\nMedicine: Health",
+      "options": [
+        "Science: Experiment",
+        "Wealth: Peace",
+        "Education: Knowledge",
+        "Money: Happiness"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "[latex]X[/latex] and [latex]Y[/latex] are two positive real numbers such that [latex]2X+Y \\leq 6[/latex] and [latex]X+2Y \\leq 8[/latex]. For which of the following values of [latex](X,Y)[/latex] the function [latex]f(X,Y)=3X+6Y[/latex] will give maximum value ?",
+      "options": [
+        "[latex]\\left(\\frac{4}{3} , \\frac{10}{3}\\right)[/latex]",
+        "[latex]\\left(\\frac{8}{3} , \\frac{20}{3}\\right)[/latex]",
+        "[latex]\\left(\\frac{8}{3} , \\frac{10}{3}\\right)[/latex]",
+        "[latex]\\left(\\frac{4}{3} , \\frac{20}{3}\\right)[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]| 4X-7 |=5[/latex] then the values of [latex]2|X|-|-X|[/latex] is:",
+      "options": [
+        "2,1/3",
+        "1/2,3",
+        "3/2,9",
+        "2/3,9"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Following table provides figures(in rupees) on annual expenditure of a firm for two years -2010 and 2011.\n[latex]\\begin{array}{|l|r|r|} \\hline \\textbf{Category} & \\textbf{2010} &\\textbf{2011 }\\\\ \\hline \\text{Raw material} & \\text{5200} &\\text{6240}\\\\\\hline \\text{Power and fuel} & \\text{7000} &\\text{9450}\\\\ \\hline \\text{Salary and wages} & \\text{9000} &\\text{12600}\\\\ \\hline \\text{Plant and machinery} & \\text{20000} &\\text{25000}\\\\ \\hline \\text{Advertising} & \\text{15000} &\\text{19500}\\\\\\hline \\text{Research and Development} & \\text{22000} &\\text{26400}\\\\ \\hline \\end{array}[/latex]\nIn 2011, which of the two categories have registered increase by same percentage?",
+      "options": [
+        "Raw material and Salary & wages.",
+        "Salary & wages and Advertising.",
+        "Power & fuel and Advertising.",
+        "Raw material and research & Development."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "A firm is selling its product at Rs. 60 per unit. The total cost of production is Rs. 100 and firm is earning total profit of Rs. 500. Later, the total cost increased by 30%. By what percentage the price should be increased to maintain the same profit level.",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "30"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Abhishek is elder to Savar.\nSavar is younger to Anshul.\nWhich of the given conclusions is logically valid and is inferred from the above statements?",
+      "options": [
+        "Abhishek is elder to Anshul",
+        "Anshul is elder to Abhishek",
+        "Abhishek and Anshul are of the same age",
+        "No conclusion follows"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

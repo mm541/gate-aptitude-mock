@@ -1,0 +1,194 @@
+{
+  "id": "2016-CE-S2",
+  "year": 2016,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2016-set-2",
+  "fingerprint": "3687876321b3dab7",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "If I were you, I _______ that laptop. It's much too expensive.",
+      "options": [
+        "won't buy",
+        "shan't buy",
+        "wouldn't buy",
+        "would buy"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "He [latex]\\underline{\\text{turned a deaf ear to}}[/latex] my request\nWhat does the underlined phrasal verb mean?",
+      "options": [
+        "ignored",
+        "appreciated",
+        "twisted",
+        "returned"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate set of words from the options given below to complete the following sentence.\n________ _________ is a will, ________ is a way.",
+      "options": [
+        "Wear, there, their",
+        "Were, their, there",
+        "Where, there, there",
+        "Where, their, their"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "[latex](x\\% \\text{ of }y)+ (y\\% \\text{ of }x)[/latex] is equivalent to ______ .",
+      "options": [
+        "[latex]2\\% \\text{ of } xy[/latex]",
+        "[latex]2\\% \\text{ of } xy/100[/latex]",
+        "[latex]xy\\% \\text{ of } 100[/latex]",
+        "[latex]100\\% \\text{ of } xy[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The sum of the digits of a two digit number is 12. If the new number formed by reversing the digits is greater than the original number by 54, find the original number.",
+      "options": [
+        "39",
+        "57",
+        "66",
+        "93"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested with them. The rates of interest offered by these companies may differ from year to year. Year-wise annual rates offered by these companies are shown by the line graph provided below.\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio 8:9, then the amounts received after one year as interests from companies P and Q would be in the ratio:",
+      "options": [
+        "02:03",
+        "03:04",
+        "06:07",
+        "04:03"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2016-CE-S2/q6_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2016-CE-S2/q6_1.jpg"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Today, we consider Ashoka as a great ruler because of the copious evidence he left behind in the form of stone carved edicts. Historians tend to correlate greatness of a king at his time with the availability of evidence today.\nWhich of the following can be logically inferred from the sentence?",
+      "options": [
+        "Emperors who do not leave significant sculpted evidence are completely forgotten.",
+        "Ashoka produced stone carved edicts to ensure that later historians will respect him.",
+        "Statues of kings are a reminder of their greatness.",
+        "A king's greatness, as wee know him today, is interpreted by historians."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Fact 1: Humans are mammals.\nFact 2: Some humans are engineers.\nFact 3: Engineers build houses.\nIf the above statement are facts, which of the following can be logically inferred?\nI. All mammals build houses.\nII. Engineers are mammals.\nIII. Some humans are not engineers.",
+      "options": [
+        "II only.",
+        "III only.",
+        "I, II and III.",
+        "I only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A square pyramid has a base perimeter [latex]x[/latex], and the slant height is half of the perimeter. What is the lateral surface area of the pyramid?",
+      "options": [
+        "[latex]x^2[/latex]",
+        "[latex]0.75x^2[/latex]",
+        "[latex]0.50x^2[/latex]",
+        "[latex]0.25x^2[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Ananth takes 6 hours and Bharath takes 4 hours to read a book. Both started reading copies of the book at the same time. After how many hours is the number of pages to be read by Ananth, twice that to be read by Bharath? Assume Ananth and Bharath read all the pages with constant pace.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

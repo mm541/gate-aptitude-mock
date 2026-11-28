@@ -1,0 +1,194 @@
+{
+  "id": "2018-CE-S2",
+  "year": 2018,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2018-set-2",
+  "fingerprint": "37b1b64716fe6bd8",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\"His face ____ with joy when the solution of the puzzle was ___ to him.\"\nThe words that best fill the blanks in the above sentence are",
+      "options": [
+        "shone, shown",
+        "shone, shone",
+        "shown, shone",
+        "shown, shown"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\"Although it does contain some pioneering ideas, one would hardly characterize the work as _____.\"",
+      "options": [
+        "innovative",
+        "simple",
+        "dull",
+        "boring"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "[latex]\\underbrace{a+a+a+ \\dots +a}_{\\text{n times}}=a^2b[/latex] and [latex]\\underbrace{b+b+b+ \\dots +b}_{\\text{m times}} = ab^2[/latex] , where [latex]a,b,n,m[/latex] are natural numbers.\nWhat is the value of [latex]\\Bigg( \\underbrace{m+m+m+ \\dots +m}_{\\text{n times}} \\Bigg) \\Bigg( \\underbrace{n+ n+ n+ \\dots + n}_{\\text{m times}} \\Bigg)?[/latex]",
+      "options": [
+        "[latex]2a^{2}b^{2}[/latex]",
+        "[latex]a^{4}b^{4}[/latex]",
+        "[latex]ab(a+b)[/latex]",
+        "[latex]a^{2}+b^{2}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A three-member committee has to be formed from a group of 9 people. How many such distinct committees can be formed?",
+      "options": [
+        "27",
+        "72",
+        "81",
+        "84"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "For non-negative integers, a,b,c, what would be the value of [latex]a+b+c [/latex], if [latex]\\log a + \\log b + \\log c = 0[/latex]?",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "-1"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In manufacturing industries, loss is usually taken to be proportional to the square of the deviation from a target. If the loss is Rs. 4900 for a deviation of 7 units, what would be the loss in Rupees for a deviation of 4 units from the target?",
+      "options": [
+        "400",
+        "1200",
+        "1600",
+        "2800"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A faulty wall clock is known to gain 15 minutes every 24 hours. It is synchronized to the correct time at 9 AM on 11th July. What will be the correct time to the nearest minute when the clock shows 2 PM on 15th July of the same year?",
+      "options": [
+        "12:45 PM",
+        "12:58 PM",
+        "1:00 PM",
+        "2:00 PM"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The annual average rainfall in a tropical city is 1000 mm. On a particular rainy day (24-hour period), the cumulative rainfall experienced by the city is shown in the graph. Over the 24-hour period, 50% of the rainfall falling on a rooftop, which had an obstruction-free area of 50 [latex]m^2[/latex], was harvested into a tank. What is the total volume of water collected in the tank litters?",
+      "options": [
+        "25000",
+        "18750",
+        "7500",
+        "3.125"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2018-CE-S2/q8_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2018-CE-S2/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Given that [latex]\\dfrac{\\log P}{y-z} = \\dfrac{\\log Q}{z-x} = \\dfrac{\\log R}{x-y} = 10[/latex] for [latex]x \\neq y \\neq z[/latex], what is the value of the product PQR?",
+      "options": [
+        "0",
+        "1",
+        "[latex]xyz[/latex]",
+        "[latex]10^{xyz}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Each of the letters in the figure below represents a unique integer from 1 to 9. The letters are positioned in the figure such that each of (A+B+C), (C+D+E), (E+F+G) and (G+H+K) is equal to 13. Which integer does E represent?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "7"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

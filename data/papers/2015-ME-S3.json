@@ -1,0 +1,194 @@
+{
+  "id": "2015-ME-S3",
+  "year": 2015,
+  "session": 3,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2015-set-3",
+  "fingerprint": "186bb459514a4572",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\nApparent lifelessness _________ dormant life.",
+      "options": [
+        "harbours",
+        "leads to",
+        "supports",
+        "affects"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Fill the blank with the correct idiom/phrase.\nThat boy from the town was ______________________ in the sleepy village.",
+      "options": [
+        "dog out of heard",
+        "sheep from the heap",
+        "fish out of water",
+        "bird from the flock"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the statement where underlined word is used correctly",
+      "options": [
+        "When the teacher eludes to different authors, he is being [latex]\\underline{elusive.}[/latex]",
+        "When the thief keeps eluding the police, he is being [latex]\\underline{elusive.}[/latex]",
+        "Matters that are difficult to understand, identify or remember are [latex]\\underline{allusive.}[/latex]",
+        "Mirages can be [latex]\\underline{allusive}[/latex], but a better way to express them is illusory."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Tanya is older than Eric.\nCliff is older than Tanya.\nEric is older than Cliff.\nIf the first two statements are true ,then the third statement is :",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "Uncertain",
+        "Data insufficient"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Five teams have to compete in a league, with every team playing every other team exactly once, before going to the next round. How many matches will have to held to complete the league round of matches?",
+      "options": [
+        "20",
+        "10",
+        "8",
+        "5"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Select the option in place of underlined parts of sentence.\n[latex]\\underline{\\text{Increased productivity necessary }}[/latex] reflects greater efforts made by the employees.",
+      "options": [
+        "Increase in productivity necessary",
+        "Increase productivity is necessary",
+        "Increase in productivity necessarily",
+        "No improvement required"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows:\nStatements:\nI. No manager is a leader.\nII. All leaders are executives.\nConclusions:\nI. No manager is an executive.\nII. No executive is a manager.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Neither conclusion I nor II follows",
+        "Both conclusion I and II follows"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In the given figure Q is a right triangle,\n[latex]PS:QS = 3:1[/latex]\n[latex]RT:QT = 5:2[/latex]\n[latex]PU:UR = 1:1[/latex]\nIf area of triangle [latex]QTS[/latex] is [latex]20 \\; cm^2[/latex], then the area of triangle [latex]PQR[/latex] in [latex]cm^2[/latex] is_____",
+      "options": [
+        "80",
+        "280",
+        "160",
+        "240"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2015-ME-S3/q8_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2015-ME-S3/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Right triangle PQR is to be constructed in xy-plane so that the right angle is at P and line PR is parallel to x-axis.The x and y coordinates of P, Q and R are to be integers that satisfies the inequalities: [latex]-4\\leq x\\leq 5[/latex] and [latex]6\\leq y\\leq 16 [/latex]. How many different triangles could be constructed with these properties?",
+      "options": [
+        "110",
+        "1100",
+        "9900",
+        "10000"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A coin is tossed thrice. Let C be the event that head occurs in each of first two tosses. Let Y be the event that tails occurs in third toss. Let Z be the event that two tails occur in three tosses. Based on the above information, which one of the following statement is TRUE?",
+      "options": [
+        "X and Y are not independent",
+        "Y and Z are dependent",
+        "Y and Z are independent",
+        "X and Z are independent"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

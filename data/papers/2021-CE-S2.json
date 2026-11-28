@@ -1,0 +1,197 @@
+{
+  "id": "2021-CE-S2",
+  "year": 2021,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2021-set-2",
+  "fingerprint": "d8ca3fe7872b6f9b",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "i. Arun and Aparna are here.\nii. Arun and Aparna is here.\niii. Arun's families is here.\niv. Arun's family is here.\nWhich of the above sentences are grammatically CORRECT?",
+      "options": [
+        "(i) and (ii)",
+        "(i) and (iv)",
+        "(ii) and (iv)",
+        "(iii) and (iv)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Two subject joined with 'and' become plural and hence plural verb is there in first\nstatement, in fourth sentence the subject is family which is singular and takes singular verb.",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The mirror image of the above text about X-axis is",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CE-S2/q2_1.jpg",
+        "images/2021-CE-S2/q2_2.jpg"
+      ],
+      "solution": "",
+      "image": "images/2021-CE-S2/q2_1.jpg"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Two identical cube shaped dice each with faces numbered 1 to 6 are rolled simultaneously. The probability that an even number is rolled out on each dice is:",
+      "options": [
+        "[latex]\\frac{1}{36}[/latex]",
+        "[latex]\\frac{1}{12}[/latex]",
+        "[latex]\\frac{1}{8}[/latex]",
+        "[latex]\\frac{1}{4}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Probability of getting even number on a dice[latex]=\\frac{3}{6}=\\frac{1}{2}[/latex]\n[latex]\\therefore[/latex]Two dice are rolled simultaneously,\nHence required probability [latex]=\\frac{1}{2} \\times \\frac{1}{2}=\\frac{1}{4}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "[latex]\\oplus[/latex] and [latex]\\odot[/latex] are two operators on numbers p and q such that [latex]p \\odot q=p-q[/latex], and [latex]p \\oplus q=p \\times q[/latex]\nThen, [latex](9 \\odot(6 \\oplus 7)) \\odot(7 \\oplus(6 \\odot 5))=[/latex]",
+      "options": [
+        "40",
+        "-26",
+        "-33",
+        "-40"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\begin{aligned} [9-(6 \\times 7)]-[7 \\times 1] &=-33-7 \\\\ &=-40 \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Four persons P, Q, R and S are to be seated in a row. R should not be seated at the second position from the left end of the row. The number of distinct seating arrangements possible is:",
+      "options": [
+        "6",
+        "9",
+        "18",
+        "24"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Number of arrangements [latex]=3 \\times 3 !=18[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "On a planar field, you travelled 3 units East from a point O. Next you travelled 4 units South to arrive at point P. Then you travelled from P in the North-East direction such that you arrive at a point that is 6 units East of point O. Next, you travelled in the North-West direction, so that you arrive at point Q that is 8 units North of point P.\nThe distance of point Q to point O, in the same units, should be _____________",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]O Q=\\sqrt{3^{2}+4^{2}}=5[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "The author said, \"Musicians rehearse before their concerts. Actors rehearse their roles before the opening of a new play. On the other hand, I find it strange that many public speakers think they can just walk onto the stage and start speaking. In my opinion, it is no less important for public speaker to rehearse their talks.\"\nBased on the above passage., which one of the following is TRUE?",
+      "options": [
+        "The author is of the opinion that rehearsing is important for musicians, actors and public speakers",
+        "The author is of the opinion that rehearsing is less important for public speakers than for musicians and actors",
+        "The author is of the opinion that rehearsing is more important only for musicians than public speakers",
+        "The author is of the opinion that rehearsal is more important for actors than musicians"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The last sentence of the passage decides the answer with the key words \"No Less\nImportant\".",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "1.Some football players play cricket.\n2.All cricket players play hockey.\nAmong the options given below, the statement that logically follows from the two statements 1 and 2 above, is :",
+      "options": [
+        "No football player plays hockey",
+        "Some football players play hockey",
+        "All football players play hockey",
+        "All hockey players play football"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In the figure shown above, PQRS is a square. The shaded portion is formed by the intersection of sectors of circles with radius equal to the side of the square and centers at S and Q.\nThe probability that any point picked randomly within the square falls in the shaded area is __________",
+      "options": [
+        "[latex]4-\\frac{\\pi}{2}[/latex]",
+        "[latex]\\frac{1}{2}[/latex]",
+        "[latex]\\frac{\\pi}{2}-1[/latex]",
+        "[latex]\\frac{\\pi}{4}[/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CE-S2/q9_1.jpg"
+      ],
+      "solution": "[latex]\\begin{aligned} \\text { Probability } &=\\frac{f A}{T A} \\\\ f A &=\\left(\\frac{\\pi r^{2}}{4}-\\frac{r^{2}}{2}\\right) \\times 2 \\\\ \\frac{f A}{T A} &=\\frac{\\left(\\frac{\\pi r^{2}}{4}-\\frac{r^{2}}{2}\\right) \\times 2}{r^{2}}=\\left(\\frac{\\pi}{2}-1\\right) \\end{aligned}[/latex]",
+      "image": "images/2021-CE-S2/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "In an equilateral triangle PQR, side PQ is divided into four equal parts, side QR is divided into six equal parts and side PR is divided into eight equals parts. The length of each subdivided part in cm is an integer. The minimum area of the triangle PQR possible, in [latex]cm^2[/latex], is",
+      "options": [
+        "18",
+        "24",
+        "[latex]48 \\sqrt{3}[/latex]",
+        "[latex]144 \\sqrt{3}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "For [latex]\\left(\\frac{a}{4}, \\frac{a}{6}, \\frac{a}{8}\\right)[/latex] to be integer, a must be LCM of 4, 6 and 8. So a = 24\n[latex]\\text { Area }=\\frac{\\sqrt{3}}{4} a^{2}=\\frac{\\sqrt{3}}{4} \\times 24^{2}=144 \\sqrt{3}[/latex]",
+      "image": ""
+    }
+  ]
+}

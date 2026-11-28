@@ -1,0 +1,199 @@
+{
+  "id": "2021-ME-S1",
+  "year": 2021,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2021-set-1",
+  "fingerprint": "1bf98bac1d5a0530",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Consider the following sentences:\n(i) After his surgery, Raja hardly could walk.\n(ii) After his surgery, Raja could barely walk.\n(iii) After his surgery, Raja barely could walk.\n(iv) After his surgery, Raja could hardly walk.\nWhich of the above sentences are grammatically CORRECT",
+      "options": [
+        "(i) and (ii)",
+        "(i) and (iii)",
+        "(iii) and (iv)",
+        "(ii) and (iv)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Hardly/Scarcely/Barely have same sense that is negative and they are used after the verb (could barely and could hardly).",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Ms. X came out of a building through its front door to find her shadow due to the morning sun falling to her right side with the building to her back.\nFrom this, it can be inferred that building is facing _____",
+      "options": [
+        "North",
+        "East",
+        "West",
+        "South"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Morning sun is falling from east then the shadow will fall to the west. So west should be on the right side of Ms. X. So Ms. X came out towards south. Hence, her building is facing south.",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "In the above figure, O is the center of the circle and, M and N lie on the circle.\nThe area of the right triangle MON is 50 [latex]cm^2[/latex].\nWhat is the area of the circle in [latex]cm^2[/latex]?",
+      "options": [
+        "[latex]2 \\pi[/latex]",
+        "[latex]50 \\pi[/latex]",
+        "[latex]75 \\pi[/latex]",
+        "[latex]100 \\pi[/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-ME-S1/q3_1.jpg"
+      ],
+      "solution": "[latex]\\begin{aligned} \\therefore \\quad \\text { Area of } \\Delta \\mathrm{MON}&=50 \\mathrm{~cm}^{2} \\\\ \\qquad \\frac{1}{2} \\times r \\times r&=50\\\\ r^{2} &=100 \\\\ \\text { Area of circle } &=\\pi r^{2} \\\\ &=\\pi \\times 100 \\\\ &=100 \\pi \\end{aligned}[/latex]",
+      "image": "images/2021-ME-S1/q3_1.jpg"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "[latex]If\\left\\{\\begin{matrix} \"\\oplus \" \\text{ means }\"-\"\\\\ \"\\otimes \" \\text{ means }\"\\div \"\\\\ \\\\ \"\\triangle \" \\text{ means }\"+\"\\\\ \\\\ \"\\triangledown \" \\text{ means }\"\\times \"\\\\ \\end{matrix}\\right.[/latex]\nthen, the value of the expression [latex]\\triangle 2\\oplus 3\\triangle ((4\\otimes 2)\\triangledown 4)=[/latex]",
+      "options": [
+        "-1",
+        "-0.5",
+        "6",
+        "7"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\begin{aligned} \\triangle 2 \\oplus 3 \\triangle((4 \\otimes 2) \\nabla 4) &=+2-3+((4 \\div 2) \\times 4) \\\\ &=+2-3+(2 \\times 4) \\\\ &=+2-3+8 \\\\ &=7 \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "\"The increased consumption of leafy vegetables in the recent months is a clear indication that the people in the state have begun to lead a healthy lifestyle\"\nWhich of the following can be logically inferred from the information presented in the above statement?",
+      "options": [
+        "The people in the state did not consume leafy vegetables earlier.",
+        "Consumption of leafy vegetables may not be the only indicator of healthy lifestyle.",
+        "Leading a healthy lifestyle is related to a diet with leafy vegetables.",
+        "The people in the state have increased awareness of health hazards causing by consumption of junk foods."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The last sentence of the passage is reflecting in option (c) only.",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Oxpeckers and rhinos manifest a symbiotic relationship in the wild. The oxpeckers warn the rhinos about approaching poachers, thus possibly saving the lives of the rhinos. Oxpeckers also feed on the parasitic ticks found on rhinos.\nIn the symbiotic relationship described above, the primary benefits for oxpeckers and rhinos respectively are,",
+      "options": [
+        "Oxpeckers get a food source, rhinos have no benefit.",
+        "Oxpeckers save their habitat from poachers while the rhinos have no benefit.",
+        "Oxpeckers get a food source, rhinos may be saved from the poachers.",
+        "Oxpeckers save the lives of poachers, rhinos save their own lives."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Option (A) and (B) are weekend by expression 'rhinos have no benefit'. Oxpeckers do not save life of poachers, so option (D) is incorrect.\nHence, option (C) is correct.",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of the given options for the missing piece when assembled will form a rectangle? The piece can be moved, rotated or flipped to assemble with the above piece.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-ME-S1/q7_1.jpg",
+        "images/2021-ME-S1/q7_2.jpg"
+      ],
+      "solution": "",
+      "image": "images/2021-ME-S1/q7_1.jpg"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The number of hens, ducks and goats in farm P are 65, 91 and 169, respectively. The total number of hens, ducks and goats in a nearby farm Q is 416. The ratio of hens:ducks:goats in farm Q is 5:14:13. All the hens, ducks and goats are sent from farm Q to farm P.\nThe new ratio of hens:ducks:goats in farm P is",
+      "options": [
+        "05:07:13",
+        "05:14:13",
+        "10:21:26",
+        "21:10:26"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "In farm P,\nHens =65, Ducks =91, Goats =169\nIn farm Q,\nHens : Ducks : Goats\n5: 14: 13\n[latex] \\begin{aligned} \\text { Hens } &=\\frac{5}{32} \\times 416=65 \\\\ \\text { Ducks }&=\\frac{14}{32} \\times 416=182\\\\ \\text { Goats }&=\\frac{13}{32} \\times 416=169 \\end{aligned}[/latex]\n[latex] \\because [/latex]From farm d, hens, ducks and goats are sent to farm P.\n[latex] \\begin{aligned} \\therefore \\text{ Total hens }&=65+65=130\\\\ \\text { Total ducks } &=91+182=273 \\\\ \\text { Total goats } &=169+169=338 \\\\ \\text { New ratio } &=130: 273: 338 \\\\ &=10: 21: 26 \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The distribution of employees at the rank of executives, across different companies C1, C2,... ,C6 is presented in the chart given above. The ratio of executives with a management degree to those without a management degree in each of these companies is provided in the table above. The total number of executives across all companies is 10,000.\nThe total number of management degree holders among the executives in companies C2 and C5 together is .",
+      "options": [
+        "225",
+        "600",
+        "1900",
+        "2500"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-ME-S1/q9_1.jpg"
+      ],
+      "solution": "Number of employee in [latex]C2[/latex] company [latex]=\\frac{5}{100} \\times 10000=500[/latex]\nNumber of management degree holder employee in [latex]\\mathrm{C} 2=\\frac{1}{5} \\times 500=100[/latex]\nNumber of employee in [latex]\\mathrm{C} 5[/latex] company [latex]=\\frac{20}{100} \\times 10000=2000[/latex]\nNumber of management degree holder employee in [latex]\\mathrm{C} 5=\\frac{9}{10} \\times 2000=1800[/latex]\nTotal management degree holder employee [latex]=100+1800=1900[/latex]",
+      "image": "images/2021-ME-S1/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Five persons P, Q, R, S and T are sitting in a row not necessarily in the same order. Q and R are separated by one person, and S should not be seated adjacent to Q.\nThe number of distinct seating arrangements possible is:",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "16"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The possible seating arrangements are\nQPRST, QTRSP\nQPRTS, QTRPS\nPQTRS, TQPRS\nSPQTR, STQPR\nRPQTS, RTQPS\nSRPQT, SRTQP\nSPRTQ, STRPQ\nPSRTQ, TSRPQ\nHence, total seating arrangements are 16",
+      "image": ""
+    }
+  ]
+}

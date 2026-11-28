@@ -1,0 +1,184 @@
+{
+  "id": "2014-ME-S2",
+  "year": 2014,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2014-set-2",
+  "fingerprint": "0874b69867ba854c",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nCommunication and interpersonal skills are__________ important in their own ways.",
+      "options": [
+        "each",
+        "both",
+        "all",
+        "either"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Which of the options given below best completes the following sentence?\nShe will feel much better if she _____",
+      "options": [
+        "will get some rest",
+        "gets some rest",
+        "will be getting some rest",
+        "is getting some rest"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate pair of words from the options given below to complete the following sentence.\nShe could not _____ the thought of _________ the election to her bitter rival.",
+      "options": [
+        "bear, loosing",
+        "bare, loosing",
+        "bear, losing",
+        "bare, losing"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A regular die has six sides with numbers 1 to 6 marked on its sides. If a very large number of throws show the following frequencies of occurrence:\n[latex]1 \\rightarrow 0.167; 2 \\rightarrow 0.167; 3\\rightarrow 0.152; 4 \\rightarrow 0.166; 5\\rightarrow 0.168; 6\\rightarrow 0.180[/latex]\nWe call this die",
+      "options": [
+        "irregular",
+        "biased",
+        "Gaussian",
+        "insufficient"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "45",
+      "topic": "Numerical Ability",
+      "text": "Fill in the missing number in the series.\n2 3 6 15 __________ 157.5 630",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Find the odd one in the following group:\nQ,W,Z,B\nB,H,K,M\nW,C,G,J\nM,S,V,X",
+      "options": [
+        "Q,W,Z,B",
+        "B,H,K,M",
+        "W,C,G,J",
+        "M,S,V,X"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Lights of four colors (red, blue, green, yellow) are hung on a ladder. On every step of the ladder there are two lights. If one of the lights is red, the other light on that step will always be blue. If one of the lights on a step is green, the other light on that step will always be yellow. Which of the following statements is not necessarily correct?",
+      "options": [
+        "The number of red lights is equal to the number of blue lights",
+        "The number of green lights is equal to the number of yellow lights",
+        "The sum of the red and green lights is equal to the sum of the yellow and blue lights",
+        "The sum of the red and blue lights is equal to the sum of the green and yellow lights"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "163",
+      "topic": "Numerical Ability",
+      "text": "The sum of eight consecutive odd numbers is 656. The average of four consecutive even numbers is 87. What is the sum of the smallest odd number and second largest even number?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The total exports and revenues from the exports of a country are given in the two charts shown below. The pie chart for exports shows the quantity of each item exported as a percentage of the total quantity of exports. The pie chart for the revenues shows the percentage of the total revenue generated through export of each item. The total quantity of exports of all the items is 500 thousand tonnes and the total revenues are 250 crore rupees. Which item among the following has generated the maximum revenue per kg?",
+      "options": [
+        "Item 2",
+        "Item 3",
+        "Item 6",
+        "Item 5"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2014-ME-S2/q9_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2014-ME-S2/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "It takes 30 minutes to empty a half-full tank by draining it at a constant rate. It is decided to simultaneously pump water into the half-full tank while draining it. What is the rate at which water has to be pumped in so that it gets fully filled in 10 minutes?",
+      "options": [
+        "4 times the draining rate",
+        "3 times the draining rate",
+        "2.5 times the draining rate",
+        "2 times the draining rate"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "2016-ME-S2",
+  "year": 2016,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2016-set-2",
+  "fingerprint": "959c9a7064e70947",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The volume of a sphere of diameter 1 unit is ________ than the volume of a cube of side 1 unit.",
+      "options": [
+        "least",
+        "less",
+        "lesser",
+        "low"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "The unruly crowd demanded that the accused be _______ without trial.",
+      "options": [
+        "hanged",
+        "hanging",
+        "hankering",
+        "hung"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Choose the statement (s) where the underlined word is used correctly:\ni. A prone is a dried plum.\nIi. He was lying prone on the floor.\niii. People who eat a lot of fat are prone to heart disease.",
+      "options": [
+        "(i) and (iii) only",
+        "(iii) only",
+        "(i) and (ii) only",
+        "(ii) and (iii) only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Fact: If it rains, then the field is wet.\nRead the following statements:\ni. It rains\nii. The field is not wet\niii. The field is wet\niv. It did not rain\nWhich one of the options given below is NOT logically possible, based on the given fact?",
+      "options": [
+        "If (iii), then (iv).",
+        "If (i), then (iii).",
+        "If (i), then (ii).",
+        "If (ii), then (iv)."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A window is made up of a square portion and an equilateral triangle portion above it. The base of the triangular portion coincides with the upper side of the square. If the perimeter of the window is 6 [latex]m[/latex], the area of the window in [latex]m^2[/latex] is ___",
+      "options": [
+        "1.43",
+        "2.06",
+        "2.68",
+        "2.88"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Students taking an exam are divided into two groups, P and Q such that each group has the same number of students. The performance of each of the students in a test was evaluated out of 200 marks. It was observed that the mean of group P was 105, while that of group Q was 85. The standard deviation of group P was 25, while that of group Q was 5. Assuming that the marks were distributed on a normal distribution, which of the following statements will have the highest probability of being TRUE?",
+      "options": [
+        "No student in group Q scored less marks than any student in group P.",
+        "No student in group P scored less marks than any student in group Q.",
+        "Most students of group Q scored marks in a narrower range than students in group P.",
+        "The median of the marks of group P is 100100."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "A smart city integrates all modes of transport, uses clean energy and promotes sustainable use of resources. It also uses technology to ensure safety and security of the city, something which critics argue, will lead to a surveillance state.\nWhich of the following can be logically inferred from the above paragraph?\ni. All smart cities encourage the formation of surveillance states.\nii. Surveillance is an integral part of a smart city.\niii. Sustainability and surveillance go hand in hand in a smart city.\niv. There is a perception that smart cities promote surveillance.",
+      "options": [
+        "(i) and (iv) only",
+        "(ii) and (iii) only",
+        "(iv) only",
+        "(i) only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Find the missing sequence in the letter series.\nB, FH, LNP, _ _ _ _.",
+      "options": [
+        "SUWY",
+        "TUVW",
+        "TVXZ",
+        "TWXZ"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The binary operation [latex]\\square [/latex] is defined as [latex]a \\square b = ab+(a+b)[/latex], where [latex]a \\text{ and } b[/latex] are any two real numbers. The value of the identity element of this operation, defined as the number[latex]x[/latex] such that [latex]a \\square x = a[/latex], for any [latex]a[/latex], is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "10"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Which of the following curves represents the function [latex]ln(|e^{[|\\sin(|x|)]}|)[/latex] for [latex]|x| \\lt 2 \\pi[/latex] ? Here, [latex]x[/latex] represents the abscissa and [latex]y[/latex] represents the ordinate.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2016-ME-S2/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2016-ME-S2/q10_1.jpg"
+    }
+  ]
+}

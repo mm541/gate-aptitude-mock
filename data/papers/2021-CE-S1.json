@@ -1,0 +1,209 @@
+{
+  "id": "2021-CE-S1",
+  "year": 2021,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2021-set-1",
+  "fingerprint": "866cc6069cd2b0e1",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Getting to the top is _____ than staying on top.",
+      "options": [
+        "more easy",
+        "much easy",
+        "easiest",
+        "easier"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "When the comparison is between two things we use the second degree of the adjective.The degree form of easy are: (easy - easier - easiest)",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The mirror image of the above test about the X-axis is",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "option_images": [
+        [
+          "images/2021-CE-S1/q2_opt1_1.jpg"
+        ],
+        [
+          "images/2021-CE-S1/q2_opt2_1.jpg"
+        ],
+        [
+          "images/2021-CE-S1/q2_opt3_1.jpg"
+        ],
+        [
+          "images/2021-CE-S1/q2_opt4_1.jpg"
+        ]
+      ],
+      "images": [
+        "images/2021-CE-S1/q2_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2021-CE-S1/q2_1.jpg"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In a company, 35% of the employees drink coffee, 40% of the employees drink tea and 10% of the employees drink both tea and coffee. What % of employees drink neither tea nor coffee?",
+      "options": [
+        "15",
+        "25",
+        "35",
+        "40"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Percent of employees drink neither tea nor coffee = 100 - 25 - 1 0 - 30 = 35",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "[latex]\\oplus[/latex] and [latex]\\odot[/latex] are two operators on numbers p and q such that [latex]p \\oplus q=\\frac{p^{2}+q^{2}}{p q}[/latex] and [latex]p \\odot q=\\frac{p^{2}}{q}[/latex];\nIf [latex]x \\oplus y=2 \\odot 2[/latex], then x =",
+      "options": [
+        "[latex]\\frac{y}{2}[/latex]",
+        "y",
+        "[latex]\\frac{3y}{2}[/latex]",
+        "2y"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\begin{aligned} x \\oplus y &=2 \\odot 2 \\\\ \\frac{x^{2}+y^{2}}{x y} &=\\frac{2^{2}}{2} \\\\ x^{2}+y^{2} &=2 x y \\\\ (x-y)^{2} &=0 \\\\ x &=y \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Four persons P, Q, R and S are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and R cannot sit adjacent to each other. S should be seated to the right of Q. The number of distinct seating arrangements possible is:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Following cases can be\nPQSR, RQSP, QPSR, QRSP, RQPS and PQRS",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Statement: Either P marries Q or X marries Y\nAmong the options below, the logical NEGATION of the above statement is :",
+      "options": [
+        "P does not marry Q and X marries Y",
+        "Neither P marries Q nor X marries Y",
+        "X does not marry Y and P marries Q",
+        "P marries Q and X marries Y"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The statement says only one of these two action will happen, it's NEGATION should be a confirmed action, hence option (c) is the answer.",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6cm x 4cm each.\nFolding operation 1: The sheet is folded into half by joining the short edges of the current shape.\nFolding operation 2: The sheet is folded into half by joining the long edges of the current shape.\nFolding operation 1 is carried out on Sheet M three times.\nFolding operation 2 is carried out on Sheet N three times.\nThe ratio of perimeters of the final folded shape of Sheet N to the final folded shape of Sheet M is ____.",
+      "options": [
+        "0.546527778",
+        "0.126388889",
+        "0.295138889",
+        "0.217361111"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex](\\text { Perimeter })_{M}=2(2+1.5)=7[/latex]\n[latex]\\text { (Perimeter })_{N}=2(0.5+6)=13[/latex]\nRequired ratio [latex]=\\frac{13}{7}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Five line segments of equal lengths, PR, PS, QS, QT and RT are used to form a star as shown in the figure above.\nThe value of [latex]\\theta[/latex], in degrees, is ________",
+      "options": [
+        "36",
+        "45",
+        "72",
+        "108"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CE-S1/q8_1.jpg"
+      ],
+      "solution": "Sum of angle formed at the pentagon = [latex]540^{\\circ} [/latex]\nEach angle of [latex]=\\frac{540}{5}=108^{\\circ}[/latex]\n[latex] \\angle x=180-108=72^{\\circ}[/latex]\nSum of angle of triangle [latex]=180^{\\circ}[/latex]\n[latex] \\begin{aligned} 72^{\\circ}+72^{\\circ}+\\theta &=180^{\\circ} \\\\ \\theta &=36^{\\circ} \\end{aligned}[/latex]",
+      "image": "images/2021-CE-S1/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A function, [latex]\\lambda[/latex], is defined by\n[latex]\\lambda(p, q)=\\left\\{\\begin{array}{cl} (p-q)^{2}, & \\text { if } p \\geq q \\\\ p+q, & \\text { if } p \\lt q \\end{array}\\right.[/latex]\nThe value of the expression [latex]\\frac{\\lambda(-(-3+2),(-2+3))}{(-(-2+1))}[/latex] is:",
+      "options": [
+        "-1",
+        "0",
+        "[latex]\\frac{16}{3}[/latex]",
+        "16"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\frac{\\lambda(-(-3+2),(-2+3))}{(-(2+1))}=\\lambda \\frac{(1,1)}{1}=\\lambda(1,1)[/latex]\nSo, 1st definition will be applicable as p = q.\n[latex]\\text { Hence, } \\qquad \\lambda(1,1)=(1-1)^{2}=0[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Humans have the ability to construct worlds entirely in their minds, which don't exist in the physical world. So far as we know, no other species possesses this ability. This skill is so important that we have different words to refer to its different flavors, such as imagination, invention and innovation.\nBased on the above passage, which one of the following is TRUE?",
+      "options": [
+        "No species possess the ability to construct worlds in their minds",
+        "The terms imagination, invention and innovation refer to unrelated skills",
+        "We do not know of any species other than humans who possess the ability to construct mental worlds",
+        "Imagination, invention and innovation are unrelated to the ability to construct mental worlds"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Option (B) and (D) are weekend by the word 'UNRELATED SKILLS'. Option (A) is weekend by the expression, no species posses the ability.\nHence answer is option (C) which reflects the information given in the passage.",
+      "image": ""
+    }
+  ]
+}

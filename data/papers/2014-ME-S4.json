@@ -1,0 +1,184 @@
+{
+  "id": "2014-ME-S4",
+  "year": 2014,
+  "session": 4,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2014-set-4",
+  "fingerprint": "3963a1f48150a4a2",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Which of the following options is the closest in meaning to the word underlined in the sentence below?\nIn a democracy, everybody has the freedom to disagree with the government.",
+      "options": [
+        "dissent",
+        "descent",
+        "decent",
+        "decadent"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "After the discussion, Tom said to me, 'Please revert!'. He expects me to _____",
+      "options": [
+        "retract",
+        "get back to him",
+        "move in reverse",
+        "retreat"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "While receiving the award, the scientist said, \"I feel vindicated\". Which of the following is closest in meaning to the word 'vindicated'?",
+      "options": [
+        "punished",
+        "substantiated",
+        "appreciated",
+        "chastened"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Let [latex]f(x,y)=x^n y^m=P[/latex] If [latex]x[/latex] is doubled and [latex]y[/latex] is halved, the new value of [latex]f[/latex] is",
+      "options": [
+        "[latex]2^{n-m}P[/latex]",
+        "[latex]2^{m-n}P[/latex]",
+        "[latex]2(n-m)P[/latex]",
+        "[latex]2(m-n)P[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "495",
+      "topic": "Numerical Ability",
+      "text": "In a sequence of 12 consecutive odd numbers, the sum of the first 5 numbers is 425. What is the sum of the last 5 numbers in the sequence?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Find the next term in the sequence: 13M, 17Q, 19S, ___",
+      "options": [
+        "21W",
+        "21V",
+        "23W",
+        "23V"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "If 'KCLFTSB' stands for 'best of luck' and 'SHSWDG' stands for 'good wishes', which of the following indicates 'ace the exam'?",
+      "options": [
+        "MCHTX",
+        "MXHTC",
+        "XMHCT",
+        "XMHTC"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Industrial consumption of power doubled from 2000-2001 to 2010-2011. Find the annual rate of increase in percent assuming it to be uniform over the years.",
+      "options": [
+        "5.6",
+        "7.2",
+        "10",
+        "12.2"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "22",
+      "topic": "Numerical Ability",
+      "text": "A firm producing air purifiers sold 200 units in 2012. The following pie chart presents the share of raw material, labour, energy, plant & machinery, and transportation costs in the total manufacturing cost of the firm in 2012. The expenditure on labour in 2012 is Rs. 4,50,000. In 2013, the raw material expenses increased by 30% and all other expenses increased by 20%. What is the percentage increase in total cost for the company in 2013?",
+      "options": [],
+      "option_images": [],
+      "images": [
+        "images/2014-ME-S4/q9_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2014-ME-S4/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A five digit number is formed using the digits 1, 3, 5, 7 and 9 without repeating any of them. What is the sum of all such possible five digit numbers?",
+      "options": [
+        "6666660",
+        "6666600",
+        "6666666",
+        "6666606"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

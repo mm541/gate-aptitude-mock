@@ -1,0 +1,97 @@
+{
+  "id": "2023-EE-S3",
+  "year": 2023,
+  "session": 3,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "EE",
+    "ES",
+    "XH"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ee_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/EE_ANS_GATE2023.pdf",
+  "fingerprint": "c467b1c092ae67cd",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Rafi told Mary, \u201cI am thinking of watching a film this weekend.\u201d Q.1\nThe following reports the above statement in indirect speech:\nRafi told Mary that he _______ of watching a film that weekend.\n(A) thought\n(B) is thinking\n(C) am thinking\n(D) was thinking",
+      "image": "images/2023-EE-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 Permit : _______ : : Enforce : Relax\n(By word meaning)\n(A) Allow\n(B) Forbid\n(C) License\n(D) Reinforce",
+      "image": "images/2023-EE-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "dice where the faces are labelled \u20181\u2019, \u20182\u2019, \u20183\u2019, \u20184\u2019, \u20185\u2019, and \u20186\u2019, Q.3 Given a fair six-faced\nwhat is the probability of getting a \u20181\u2019 on the first roll of the dice and a \u20184\u2019 on the\nsecond roll?\n1 (A)\n36\n1 (B)\n6\n5 (C)\n6\n1 (D)\n3",
+      "image": "images/2023-EE-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 A recent survey shows that 65% of tobacco users were advised to stop consuming\ntobacco. The survey also shows that 3 out of 10 tobacco users attempted to stop\nusing tobacco.\nBased only on the information in the above passage, which one of the following\noptions can be logically inferred with certainty?\n(A) A majority of tobacco users who were advised to stop consuming tobacco made an\nattempt to do so.\n(B) A majority of tobacco users who were advised to stop consuming tobacco did not\nattempt to do so.\n(C) Approximately 30% of tobacco users successfully stopped consuming tobacco.\n(D) Approximately 65% of tobacco users successfully stopped consuming tobacco.",
+      "image": "images/2023-EE-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 How many triangles are present in the given figure?\n(A) 12\n(B) 16\n(C) 20\n(D) 24\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-EE-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Students of all the departments of a college who have successfully completed the\nregistration process are eligible to vote in the upcoming college elections. However,\nby the time the due date for registration was over, it was found that suprisingly none\nof the students from the Department of Human Sciences had completed the\nregistration process.\nBased only on the information provided above, which one of the following sets of\nstatement(s) can be logically inferred with certainty?\n(i) All those students who would not be eligible to vote in the college elections\nwould certainly belong to the Department of Human Sciences.\n(ii) None of the students from departments other than Human Sciences failed to\ncomplete the registration process within the due time.\n(iii) All the eligible voters would certainly be students who are not from the\nDepartment of Human Sciences.\n(A) (i) and (ii)\n(B) (i) and (iii)\n(C) only (i)\n(D) only (iii)",
+      "image": "images/2023-EE-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 Which one of the following options represents the given graph?\n\u2212 (A) ( ) x\n= 2 f\nx x 2\n\u2212 (B) ( ) x\n= f x\n. x 2\n( ) \u2212 = x\n(C) f x x 2\n( ) \u2212\n(D) = x f x x . 2",
+      "image": "images/2023-EE-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 Which one of the options does NOT describe the passage below or follow from it?\nWe tend to think of cancer as a \u2018modern\u2019 illness because its metaphors are\nso modern. It is a disease of overproduction, of sudden growth, a growth\nthat is unstoppable, tipped into the abyss of no control. Modern cell biology\nencourages us to imagine the cell as a molecular machine. Cancer is that\nmachine unable to quench its intial command (to grow) and thus transform\ninto an indestructible, self-propelled automaton.\n[Adapted from The Emperor of All Maladies by Siddhartha Mukherjee]\n(A) It is a reflection of why cancer seems so modern to most of us.\n(B) It tells us that modern cell biology uses and promotes metaphors of machinery.\n(C) Modern cell biology encourages metaphors of machinery, and cancer is often\nimagined as a machine.\n(D) Modern cell biology never uses figurative language, such as metaphors, to describe\nor explain anything.",
+      "image": "images/2023-EE-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 999 \uf0b4 1000 The digit in the unit\u2019s place of the product 3 7\nis _______.\n(A) 7\n(B) 1\n(C) 3\n(D) 9",
+      "image": "images/2023-EE-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 A square with sides of length 6 cm is given. The boundary of the shaded region is\ndefined by two semi-circles whose diameters are the sides of the square, as shown.\n2 The area of the shaded region is _______ cm .\n(A) 6\u03c0\n(B) 18\n(C) 20\n9\u03c0 (D)\nElectrical Engineering\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-EE-S3/q10.png"
+    }
+  ]
+}

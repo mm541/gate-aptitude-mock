@@ -1,0 +1,101 @@
+{
+  "id": "2024-CE-1-S3",
+  "year": 2024,
+  "session": 3,
+  "branch": "CE-1",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "BM",
+    "CE-1",
+    "CH",
+    "EY",
+    "GG-1",
+    "GG-2",
+    "XH-C1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE124S3.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CE1FinalAnswerKey.pdf",
+  "fingerprint": "05524fb993a57111",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[simmer \u2192 seethe \u2192 smolder] is analogous to [break \u2192 raze \u2192 ________ ].\nWhich one of the given options is appropriate to fill the blank?\n(A) obfuscate\n(B) obliterate\n(C) fracture\n(D) fissure",
+      "image": "images/2024-CE-1-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 In a locality, the houses are numbered in the following way:\nThe house-numbers on one side of a road are consecutive odd integers starting from\n301, while the house-numbers on the other side of the road are consecutive even\nnumbers starting from 302. The total number of houses is the same on both sides of\nthe road.\nIf the difference of the sum of the house-numbers between the two sides of the road\nis 27, then the number of houses on each side of the road is\n(A) 27\n(B) 52\n(C) 54\n(D) 26",
+      "image": "images/2024-CE-1-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 \ud835\udc5d\n\ud835\udc5d \ud835\udc5d ( \u22121) \ud835\udc5e\nFor positive integers \ud835\udc5d and \ud835\udc5e , with \u2260 1 , ( ) = \ud835\udc5d \ud835\udc5e . Then,\n\ud835\udc5e \ud835\udc5e\n\ud835\udc5d \ud835\udc5e (A) \ud835\udc5e = \ud835\udc5d\n\ud835\udc5d 2\ud835\udc5e (B) \ud835\udc5e = \ud835\udc5d\n(C) \u221a\ud835\udc5e = \u221a\ud835\udc5d\n(D) \ud835\udc5d \ud835\udc5e \u221a\ud835\udc5e = \u221a\ud835\udc5d",
+      "image": "images/2024-CE-1-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.4 Which one of the given options is a possible value of x in the following sequence?\nx 3, 7, 15, , 63, 127, 255\n(A) 35\n(B) 40\n(C) 45\n(D) 31",
+      "image": "images/2024-CE-1-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 On a given day, how many times will the second-hand and the minute-hand of a\nclock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?\n(A) 51\n(B) 49\n(C) 50\n(D) 55\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-CE-1-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 In the given text, the blanks are numbered (i)\u2212(iv). Select the best match for\nall the blanks.\nFrom the ancient Athenian arena to the modern Olympic stadiums,\n(i) (ii)\nathletics the potential for a spectacle. The crowd with bated\nbreath as the Olympian artist twists his body, stretching the javelin behind him.\n(iii)\nTwelve strides in, he begins to cross-step. Six cross-steps in an abrupt\n(iv)\nstop on his left foot. As his body like a door turning on a hinge, the\njavelin is launched skyward at a precise angle.\n(A) (i) hold (ii) waits (iii) culminates (iv) pivot\n(B) (i) holds (ii) wait (iii) culminates (iv) pivot\n(C) (i) hold (ii) wait (iii) culminate (iv) pivots\n(D) (i) holds (ii) waits (iii) culminate (iv) pivots",
+      "image": "images/2024-CE-1-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Three distinct sets of indistinguishable twins are to be seated at a circular table that\nhas 8 identical chairs. Unique seating arrangements are defined by the relative\npositions of the people.\nHow many unique seating arrangements are possible such that each person is sitting\nnext to their twin?\n(A) 12\n(B) 14\n(C) 10\n(D) 28",
+      "image": "images/2024-CE-1-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 The chart given below compares the Installed Capacity (MW) of four power\ngeneration technologies, T1 , T2 , T3 , and T4 , and their Electricity Generation\n(MWh) in a time of 1000 hours (h).\nInstalled Capacity Electricity Generation\n14000 70\n13000 65\n12000 60 (MWh)\n11000 55 (MW)\n10000 50\nGeneration 9000 45\nCapacity\n8000 40\n7000 35\n6000 30\nInstalled\nElectricity 5000 25\n4000 20\n3000 15\n2000 10\n1000 5\n0 0\nT1 T2 T3 T4\nPower Generation Technology\nThe Capacity Factor of a power generation technology is:\nElectricity Generation (MWh)\nCapacity Factor =\nInstalled Capacity (MW) \u00d7 1000 (h)\nWhich one of the given technologies has the highest Capacity Factor?\nT1 (A)\n(B) T2\nT3 (C)\n(D) T4",
+      "image": "images/2024-CE-1-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 In the 4 \u00d7 4 array shown below, each cell of the first three columns has either a\ncross (X) or a number, as per the given rule.\nRule: The number in a cell represents the count of crosses around its immediate\nneighboring cells (left, right, top, bottom, diagonals).\nAs per this rule, the maximum number of crosses possible in the empty column is\n(A) 0\n(B) 1\n(C) 2\n(D) 3",
+      "image": "images/2024-CE-1-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the\nMoon-Earth-Sun angle at this half-moon phase is measured to be 89.85\u00b0, the ratio\nof the Earth-Sun and Earth-Moon distances is closest to\n(A) 328\n(B) 382\n(C) 238\n(D) 283\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-CE-1-S3/q10.png"
+    }
+  ]
+}

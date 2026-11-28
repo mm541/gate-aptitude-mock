@@ -1,0 +1,95 @@
+{
+  "id": "2025-EE-S4",
+  "year": 2025,
+  "session": 4,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "EE"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/EE2025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/EE_Keys.pdf",
+  "fingerprint": "f1ee772b25c1dc58",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 Kavya _________ go to work yesterday as she __________ feeling well.\nSelect the most appropriate option to complete the above sentence.\ndidn\u2019t; isn\u2019t (A)\nwouldn\u2019t; wasn\u2019t (B)\nwasn\u2019t; wasn\u2019t (C)\ncouldn\u2019t; wasn\u2019t (D)",
+      "image": "images/2025-EE-S4/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Good : Evil :: Genuine : _______\nSelect the most appropriate option to complete the analogy.\n(A) Counterfeit\n(B) Contraband\n(C) Counterfoil\n(D) Counterpart",
+      "image": "images/2025-EE-S4/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 The relationship between two variables \ud835\udc65 and \ud835\udc66 is given by \ud835\udc65 + \ud835\udc5d\ud835\udc66 + \ud835\udc5e = 0 and is\nshown in the figure. Find the values of \ud835\udc5d and \ud835\udc5e.\nNote: The figure shown is representative.\n12\n10\n8\n6 y\n4\n2\n0\n-4 -3 -2 -1 0 1 2 3 4\nx\n1 (A)\n\ud835\udc5d= \u2212 ; \ud835\udc5e= 2\n2\n(B) \ud835\udc5d = 2 ; \ud835\udc5e = \u22122\n1 (C)\n\ud835\udc5d= ; \ud835\udc5e= 4\n2\n(D) \ud835\udc5d= 2 ; \ud835\udc5e = 4",
+      "image": "images/2025-EE-S4/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 Each row of Column-I has three items and each item is represented by a circle in\nColumn-II. The arrangement of circles in Column-II represents the relationship\namong the items in Column-I.\nIdentify the option that has the most appropriate match between Column-I and\nColumn-II.\nNote: The figures shown are representative.\nColumn-I Column-II\n(1) Animals, Zebra, Giraffe (P)\n(2) Director, Producer, Actor (Q)\n(3) Word, Sentence, Novel (R)\n(4) Pianist, Guitarist, Instrumentalist (S)\n(A) (1) \u2013 (Q); (2) \u2013 (P); (3) \u2013 (S); (4) \u2013 (R)\n\u2013 \u2013 \u2013 \u2013 (B) (1) (Q); (2) (R); (3) (S); (4) (P)\n\u2013 \u2013 \u2013 \u2013 (C) (1) (S); (2) (P); (3) (R); (4) (Q)\n\u2013 \u2013 \u2013 \u2013 (D) (1) (R); (2) (S); (3) (Q); (4) (P)",
+      "image": "images/2025-EE-S4/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 1\n3 81 3\n( ) What is the value of ?\n27 4\n13 (A) 3\n3 96 (B)\n(C) 3 23\n69 (D) 3\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2025-EE-S4/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 Identify the option that has the most appropriate sequence such that a coherent\nparagraph is formed:\nP. It is because deer, like most of the animals that tigers normally prey on, run\nmuch faster! It simply means, another day of empty stomach for the big cats.\nQ. Tigers spend most of their life searching for food.\nR. If they trace the scent of deer, tigers follow the trail, chase the deer for a\nmile or two in the dark, and yet may not catch them.\nS. For several nights, they relentlessly prowl through the forest, hunting for a\ntrail that may lead to their prey.\n\u2192 \u2192 \u2192 (A) S P R Q\n\u2192 \u2192 \u2192 (B) R P S Q\n(C) Q \u2192 S \u2192 R \u2192 P\n\u2192 \u2192 \u2192 (D) P Q S R",
+      "image": "images/2025-EE-S4/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 In the given figure, EF and HJ are coded as 30 and 80, respectively. Which one\namong the given options is most appropriate for the entries marked (i) and (ii) ?\nEF HJ\nFG (i)\n35 (ii)\n80 30\n(A) (i) EH; (ii) 40\n(B) (i) JK; (ii) 36\n(C) (i) EG; (ii) 42\n(D) (i) PS; (ii) 14",
+      "image": "images/2025-EE-S4/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 Scores obtained by two students P and Q in seven courses are given in the table\nbelow. Based on the information given in the table, which one of the following\nstatements is INCORRECT?\nP 22 89 50 45 78 60 39\nQ 35 65 60 56 81 45 50\n(A) Average score of P is less than the average score of Q.\n(B) Median score of P is same as the median score of Q.\n(C) Difference between the maximum and minimum scores of P is greater than the\ndifference between the maximum and minimum scores of Q.\n(D) Median score and the average score of Q are same.",
+      "image": "images/2025-EE-S4/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.9 Spheres of unit diameter are centered at (\ud835\udc59, \ud835\udc5a, \ud835\udc5b) where \ud835\udc59, \ud835\udc5a, and \ud835\udc5b take every possible\ninteger values.\nThe distance between two spheres is computed from the center of one sphere to the\ncenter of the other sphere. For a given sphere, x is the distance to its nearest sphere and\n\ud835\udc66\ny is the distance to its next nearest sphere. The value of is:\n\ud835\udc65\n(A) 2\u221a2\n1 (B)\n\u221a2\n(C) \u221a2\n(D) 2",
+      "image": "images/2025-EE-S4/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 In the triangle PQR, the lengths of PT and TR are in the ratio of 3:2.\nST is parallel to QR. Two semicircles are drawn with PS and PQ as diameters, as\nshown in the figure.\nWhich one of the following statements is true about the shaded area PQS?\nNote: The figure shown is representative.\n(A) 16\nThe shaded area is times the area of the semicircle with the diameter PS.\n9\n(B) The shaded area is equal to the area of the semicircle with the diameter PS.\n14 (C)\nThe shaded area is times the area of the semicircle with the diameter PS.\n9\n14 (D)\nThe shaded area is times the area of the semicircle with the diameter PQ.\n25\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2025-EE-S4/q10.png"
+    }
+  ]
+}

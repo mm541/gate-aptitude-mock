@@ -1,0 +1,194 @@
+{
+  "id": "2017-CE-S2",
+  "year": 2017,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2017-set-2",
+  "fingerprint": "683482d5b1d09461",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The event would have been successful if you____________able to come.",
+      "options": [
+        "are",
+        "had been",
+        "have been",
+        "would have been"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "There was no doubt that their work was thorough.\nWhich of the words below is closest in meaning to the underlined word above?",
+      "options": [
+        "pretty",
+        "complete",
+        "sloppy",
+        "haphazard"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Four cards lie on table. Each card has a number printed on one side and a colour on the other. The faces visible on the cards are 2, 3, red, and blue.\nProposition: If a card has an even value on one side, then its opposite face is red.\nThe card which MUST be turned over to verify the above proposition are",
+      "options": [
+        "2, red",
+        "2,3, red",
+        "2, blue",
+        "2, red,blue"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "What is the value of [latex]x[/latex] when [latex]81\\times\\left (\\dfrac{16}{25} \\right )^{x+2}\\div\\left (\\dfrac{3}{5} \\right )^{2x+4}=144?[/latex]",
+      "options": [
+        "1",
+        "-1",
+        "-2",
+        "Can not be determined"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Two dice are thrown simultaneously. The probability that the product of the numbers appearing on the top faces of the dice is a perfect square is",
+      "options": [
+        "[latex]\\frac{1}{9}[/latex]",
+        "[latex]\\frac{2}{9}[/latex]",
+        "[latex]\\frac{1}{3}[/latex]",
+        "[latex]\\frac{4}{9}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Bhaichung was observing the pattern of people entering and leaving a car service centre. There was a single window where customers were being served. He saw that people inevitably came out of the centre in the order that they went in. However, the time they spent inside seemed to vary a lot: some people came out in a matter of minutes while for others it took much longer.\nFrom this, what can conclude?",
+      "options": [
+        "The centre operators on a first-come-first-served basis, but with variable service times, depending on specific customer needs.",
+        "Customers were served in an arbitrary order, since they took varying amounts of time for service completion in the centre.",
+        "Since some people came out within a few minutes of entering the centre, the system is likely to operate on a last-come-first-served basis.",
+        "Entering the centre early ensured that one would have shorter service times and most people attempted to do this."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "A map shows the elevations of Darjeeling, Gangtok, Kalimpong, Pelling, and Siliguri. Kalimpong is at a lower elevation than Gangtok, Pelling is at a lower elevation than Gantok. Pelling is at a higher elevation than Siliguri. Darjeeling is at a higher elevation than Gangtok.\nWhich of the following statement can be inferred from the paragraph above?\ni. Pelling is at a higher elevation than Kalimpong\nii. Kalimpong is at a lower elevation than Darjeeling\niii. Kalimpong is at a higher elevation than Siliguri\niv. Siliguri is at a lower elevation than Gangtok",
+      "options": [
+        "Only ii",
+        "Only ii and iii",
+        "Only ii and iv",
+        "Only iii and iv"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "P, Q, R, S, T , and U are seated around a circular table R is seated two places to the right of Q. P is seated three places to the left of R. S is seated opposite U. If P and U now switch seats, which of the following must necessarily be true?",
+      "options": [
+        "P is immediately to the right of R",
+        "T is immediately to the left of P",
+        "T is immediately to the left of P or P is immediately to the right of Q",
+        "U is immediately to the right of R or P is immediately to the left of T"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Budhan covers a distance of 19 km in 2 hours by cycling one fourth of the time and walking the rest. The next day he cycles (at the same speed as before) for half the time and walks the rest (at the same speed as before) and covers 26 km in 2 hours. The speed in km\\h at which Budhan walk is",
+      "options": [
+        "1",
+        "4",
+        "5",
+        "6"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The points in the graph below represent the halts of a lift for a durations of 1 minute, over a period of 1 hour.\nWhich of the following statements are correct?\ni. The elevator moves directly from any non-ground floor to another non-ground floor over the an hour period.\nii. The elevator stays on the fourth floor for the longest duration over the one hour period.",
+      "options": [
+        "Only i",
+        "Only ii",
+        "Both i and ii",
+        "Neither i nor ii"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-CE-S2/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2017-CE-S2/q10_1.jpg"
+    }
+  ]
+}

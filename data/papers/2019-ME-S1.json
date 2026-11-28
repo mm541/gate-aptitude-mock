@@ -1,0 +1,194 @@
+{
+  "id": "2019-ME-S1",
+  "year": 2019,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2019-set-1",
+  "fingerprint": "7db4f205929a9de5",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "John Thomas, an _________ writer, passed away in 2018.",
+      "options": [
+        "imminent",
+        "prominent",
+        "eminent",
+        "dominant"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "____I permitted him to leave, I wouldn't have had any problem with him being absent, ____ I?",
+      "options": [
+        "Had, wouldn't",
+        "Have, would",
+        "Had, would",
+        "Have, wouldn't"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A worker noticed that the hour hand on the factory clock had moved by 225 degrees during her stay at the factory. For how long did she stay in the factory?",
+      "options": [
+        "3.75 hours",
+        "4 hours and 15 mins",
+        "8.5 hours",
+        "7.5 hours"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The sum and product of two integers are 26 and 165 respectively. The difference between these two integers is ______",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The minister avoided any mention of the issue of women's reservation in the private sector. He was accused of ______ the issue.",
+      "options": [
+        "collaring",
+        "skirting",
+        "tying",
+        "belting"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Under a certain legal system, prisoners are allowed to make one statement. If their statements turns out to be true then they are hanged. If the statements turns to be false then they are shot. One prisoner made a statement and the judge had no option but to set him free. Which one of the following could be that statement?",
+      "options": [
+        "I did not commit the crime",
+        "I committed the crime",
+        "I will be shot",
+        "You committed the crime"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A person divided an amount of Rs. 100,000 into two parts and invested in two different schemes. In one he got 10% profit and in the other he got 12%. If the profit percentages are interchanged with these investments he would have got Rs. 120 less. Find the ratio between his investments in the two schemes.",
+      "options": [
+        "09:16",
+        "11:14",
+        "37:63",
+        "47:53:00"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Congo was named by Europeans, Congo's dictator Mobuto later changed the name of the county and the river to Zaire with the objective of Africanising names of persons and spaces. However, the name Zaire was a Portuguese alteration of Nzadi O Nzere, a local African term meaning 'River that swallows Rivers'. Zaire was the Portuguese name for the Congo river in the 16th and 17th centuries.\nWhich one of the following statements can be inferred from the paragraph above?",
+      "options": [
+        "Mobuto was not entirely successful in Africanising?the name of his country",
+        "The term?Nzadi o Nzere?was a Portuguese origin",
+        "Mobuto desire to Africanise names was prevented by the Portuguese",
+        "As a dictator Mobuto ordered the Portuguese to alter the name of the river to Zaire"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A firm hires employees at five different skill levels P, Q, R, S, T. The shares of employment at these skills levels of total employment in 2010 is given in the pie chart as shown. There were a total of 600 employees in 2010 and the total employment increased by 15% from 2010 to 2016. The total employment at skill levels P, Q and R remained unchanged during this period. If the employment at skill level S increased by 40% from 2010 to 2016, how many employees were there at skill level T in 2016?",
+      "options": [
+        "30",
+        "35",
+        "60",
+        "72"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2019-ME-S1/q9_1.webp"
+      ],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": "images/2019-ME-S1/q9_1.webp"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "M and N had four children P, Q, R and S. Of them, only P and R were married. They had children X and Y respectively. If Y is a legitimate child of W, which of the following statements is necessarily FALSE?",
+      "options": [
+        "M is the grandmother of Y",
+        "R is the father of Y",
+        "W is the wife of R",
+        "W is the wife of P"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Click here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

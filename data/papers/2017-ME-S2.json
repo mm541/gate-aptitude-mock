@@ -1,0 +1,194 @@
+{
+  "id": "2017-ME-S2",
+  "year": 2017,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2017-set-2",
+  "fingerprint": "c7381fb05cd14a2a",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The ways in which this game can be played _________ potentially infinite.",
+      "options": [
+        "is being",
+        "are",
+        "are being",
+        "forgot, exclusive"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "If you choose plan P, you will have to _________ plan Q, as these two are mutually ________.",
+      "options": [
+        "forget, inclusive",
+        "accept, exhaustive",
+        "adopt, intrusive",
+        "[latex]ab[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If [latex]a \\text{ and } b[/latex] are integers and [latex]a-b[/latex] is even, which of the following must always be even?",
+      "options": [
+        "[latex]a^2+b^2+1[/latex]",
+        "[latex]a^2+b+1[/latex]",
+        "[latex]ab-b[/latex]",
+        "[latex]ab[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A couple has 2 children. The probability that both children are boys if the older one is a boy is",
+      "options": [
+        "01-Apr",
+        "01-Mar",
+        "01-Feb",
+        "1"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "P looks at Q while Q looks at R. P is married, R is not. The number of pairs of people in which a married person is looking at an unmarried person is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Cannot be determined."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "\"If you are looking for a history of India, or for an account of the rise and fall of the British Raj, or for the reason of the cleaving of the subcontinent into two mutually antagonistic parts and the effects this mutilation will have in the respective sections, and ultimately on Asia, you will not find it in these pages; for though I have spent lifetime in the country, I lived too near the seat of events, and was too intimately associated with the actors, to get the perspective needed for the impartial recording of these matters.\"\nWhich of the following is closest in meaning to 'cleaving' ?",
+      "options": [
+        "deteriorating",
+        "arguing",
+        "departing",
+        "splitting"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "X bullocks and Y tractors take 8 days to plough a field. If we have the number of bullocks and double the number of tractors, it takes 5 days to plough the same field. How many days will it take X bullocks alone to plough the field?",
+      "options": [
+        "30",
+        "35",
+        "40",
+        "45"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "There are 4 women P, Q, R, S and 5 men V, W, X, Y, Z in a group. We are required to form pairs each consisting of one woman and one man. P is not to be paired with Z, and Y must necessarily be paired with someone. In how many ways can 4 such pairs be formed?",
+      "options": [
+        "74",
+        "76",
+        "78",
+        "80"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "All people in a certain island are either 'Knights' or 'Knaves' and each person knows every other person's identity. Knights never lie, and Knaves ALWAYS lie.\nP says \"Both of us are Knights\". Q says \"None of us are Knaves\".\nWhich one of the following can be logically inferred from the above?",
+      "options": [
+        "Both P and Q are knights.",
+        "P is a knight; Q is a Knave.",
+        "Both P and Q are Knaves.",
+        "The identities of P, Q cannot be determined."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "In the graph below, the concentration of a particular pollutant in a lake is plotted over (alternate) days of a month in winter (average temperature 10[latex]^{\\circ}C[/latex]) and a month in summer (average temperature 30[latex]^{\\circ}C[/latex]).\nConsider the following statements based on the data shown above:\ni. Over the given months, the difference between the maximum and the minimum pollutant concentrations is the same in both winter and summer\nii. There are atleast four days in the summer month such that the pollutant concentrations on those days are within 1 ppm of the pollutant concentrations on the corresponding days in the winter month.\nWhich one of the following options is correct?",
+      "options": [
+        "Only i",
+        "Only ii",
+        "Both i and ii",
+        "Neither i nor ii"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-ME-S2/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2017-ME-S2/q10_1.jpg"
+    }
+  ]
+}

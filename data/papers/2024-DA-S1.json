@@ -1,0 +1,99 @@
+{
+  "id": "2024-DA-S1",
+  "year": 2024,
+  "session": 1,
+  "branch": "DA",
+  "branch_name": "Data Science and Artificial Intelligence",
+  "same_session_branches": [
+    "AR",
+    "CY",
+    "DA",
+    "ES",
+    "PI"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/DA24S1.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/DAFinalAnswerKey.pdf",
+  "fingerprint": "89a7c9ce6ba07587",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[sick \u2192 infirm \u2192 moribund] is analogous to [silly \u2192 _______ \u2192 daft].\nWhich one of the given options is appropriate to fill the blank?\n(A) frown\n(B) fawn\n(C) vein\n(D) vain",
+      "image": "images/2024-DA-S1/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 The 15 parts of the given figure are to be painted such that no two adjacent parts\nwith shared boundaries (excluding corners) have the same color. The minimum\nnumber of colors required is\n(A) 4\n(B) 3\n(C) 5\n(D) 6",
+      "image": "images/2024-DA-S1/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.3 How many 4-digit positive integers divisible by 3 can be formed using only the\ndigits {1, 3, 4, 6, 7}, such that no digit appears more than once in a number?\n(A) 24\n(B) 48\n(C) 72\n(D) 12",
+      "image": "images/2024-DA-S1/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 The sum of the following infinite series is\n1 1 1 1 1 1 1\n2+ + + + + + + +\u22ef\n2 3 4 8 9 16 27\n(A) 11/3\n(B) 7/2\n(C) 13/4\n(D) 9/2",
+      "image": "images/2024-DA-S1/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 In an election, the share of valid votes received by the four candidates A, B, C, and\nD is represented by the pie chart shown. The total number of votes cast in the\nelection were 1,15,000, out of which 5,000 were invalid.\nShare of valid votes\nD\n15%\nA\nC 40%\n20%\nB\n25%\nBased on the data provided, the total number of valid votes received by the\ncandidates B and C is\n(A) 45,000\n(B) 49,500\n(C) 51,750\n(D) 54,000\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-DA-S1/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Thousands of years ago, some people began dairy farming. This coincided with a\nnumber of mutations in a particular gene that resulted in these people developing\nthe ability to digest dairy milk.\nBased on the given passage, which of the following can be inferred?\n(A) All human beings can digest dairy milk.\n(B) No human being can digest dairy milk.\n(C) Digestion of dairy milk is essential for human beings.\n(D) In human beings, digestion of dairy milk resulted from a mutated gene.",
+      "image": "images/2024-DA-S1/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 The probability of a boy or a girl being born is 1/2. For a family having only\nthree children, what is the probability of having two girls and one boy?\n(A) 3/8\n(B) 1/8\n(C) 1/4\n(D) 1/2",
+      "image": "images/2024-DA-S1/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they\ninvest in each of these mutual funds are given in the table.\nMutual fund A Mutual fund B Mutual fund C\nPerson 1 \u20b910,000 \u20b920,000 \u20b920,000\n\u20b920,000 \u20b915,000 \u20b915,000 Person 2\nAt the end of one year, the total amount that Person 1 gets is \u20b9500 more than\nPerson 2. The annual rate of return for the mutual funds B and C is 15% each. What\nis the annual rate of return for the mutual fund A?\n(A) 7.5%\n(B) 10%\n(C) 15%\n(D) 20%",
+      "image": "images/2024-DA-S1/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Three different views of a dice are shown in the figure below.\nThe piece of paper that can be folded to make this dice is\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2024-DA-S1/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 Visualize two identical right circular cones such that one is inverted over the other\nand they share a common circular base. If a cutting plane passes through the vertices\nof the assembled cones, what shape does the outer boundary of the\nresulting cross-section make?\n(A) A rhombus\n(B) A triangle\n(C) An ellipse\n(D) A hexagon\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-DA-S1/q10.png"
+    }
+  ]
+}

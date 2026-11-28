@@ -1,0 +1,192 @@
+{
+  "id": "2018-ME-S2",
+  "year": 2018,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2018-set-2",
+  "fingerprint": "3986ad6e47fc9293",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "\"The dress ______ her so well that they all immediately _______ her on her appearance.\"\nThe words that best fill the blanks in the above sentence are",
+      "options": [
+        "complemented, complemented",
+        "complimented, complemented",
+        "complimented, complimented",
+        "complemented, complimented"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\" The judge's standing in the legal; community, though shaken by false allegations of wrongdoing. remained ______ .\"\nThe word that best fills the blank in the above sentence is",
+      "options": [
+        "undiminished",
+        "damaged",
+        "illegal",
+        "uncertain"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Find the missing group of letters in the following series:\nBC, FCH, LMNO, ____",
+      "options": [
+        "UVWXY",
+        "TUVWX",
+        "STUVW",
+        "RSTUV"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The perimeters of a circle, a square, and an equilateral triangle are equal. Which one of the following statements is true?",
+      "options": [
+        "The circle has the largest area",
+        "The square has the largest area",
+        "The equilateral triangle?has the largest area",
+        "All the three shapes have the same area"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The value of the expression [latex] \\frac{1}{1+ \\log_u \\: vw} + \\frac{1}{1+ \\log_v \\: wu} + \\frac{1}{1+\\log_w uv} [/latex] is ______",
+      "options": [
+        "-1",
+        "0",
+        "1",
+        "3"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Forty students watched films A, B and C over a week. Each student watched either only one film or all three. Thirteen students watched film A, sixteen students watched film B and nineteen students watched film C. How many students watched all three films?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "8"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A wire would enclose an area of [latex]1936 m^2[/latex], if it is bent to a square. The wire is cut into two pieces. The longer piece is thrice as long as the shorter piece. The long and the short pieces are bent into a square and a circle, respectively. Which of the following choices is closest to the sum of the areas enclosed by the two pieces in square meters?",
+      "options": [
+        "1096",
+        "1111",
+        "1243",
+        "2486"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "A contract is to be completed in 52 days and 125 identical robots were employed, each operational for 7 hours a day. After 39 days, five-seventh of the work was completed. How many additional robots would be required to complete the work on time, if each robot is now operational for 8 hours a day?",
+      "options": [
+        "50",
+        "89",
+        "146",
+        "175"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Marks to All As per IIT Key",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "A house has a number which need to be identified. The following three statements are given that can help in identifying the house number?\ni. If the house number is a multiple of 3, then it is a number from 50 to 59.\nii. If the house number is NOT a multiple of 4, then it is a number from 60 to 69.\niii. If the house number is NOT a multiple of 6, then it is a number from 70 to 79.\nWhat is the house number?",
+      "options": [
+        "54",
+        "65",
+        "66",
+        "76"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "An unbiased coin is tossed six times in a row and four different such trials are conducted. One trial implies six tosses of the coin. If H stands for head ans T stands for tail, the following are the observations from the four trials.\n1. HTHTHT\n2. TTHHHT\n3. HTTHHT\n4. HHHT_ _\nWhich statement describing the last two coin tosses of the fourth trial has the highest probability of being correct?",
+      "options": [
+        "Two T will occur.",
+        "One H and one T will occur.",
+        "Two H will occur.",
+        "One H wll be followed by one T."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "2022-AE-S8",
+  "year": 2022,
+  "session": 8,
+  "branch": "AE",
+  "branch_name": "Aerospace Engineering",
+  "same_session_branches": [
+    "AE",
+    "GE",
+    "ME"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ae_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ae_2022.pdf",
+  "fingerprint": "79694eaac453a266",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.1 Writing too many things on the ________ while teaching could make the\nstudents get _________.\n(A) bored / board\n(B) board / bored\n(C) board / board\n(D) bored / bored\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 Which one of the following is a representation (not to scale and in bold) of all\nvalues of \ud835\udc65 satisfying the inequality 2 \u2212 5\ud835\udc65 \u2264 \u2212 on the real number\nline?\n(A)\n(B)\n(C)\n(D)\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 If \ud835\udc53(\ud835\udc65) = 2 ln \u221a\ud835\udc52 , what is the area bounded by \ud835\udc53(\ud835\udc65) for the interval [0, 2]\non the \ud835\udc65-axis?\n(A) 1\n2\n(B) 1\n(C) 2\n(D) 4\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 A person was born on the fifth Monday of February in a particular year.\nWhich one of the following statements is correct based on the above\ninformation?\n(A) The 2 nd February of that year is a Tuesday\n(B) There will be five Sundays in the month of February in that year\n(C) The 1 st February of that year is a Sunday\n(D) All Mondays of February in that year have even dates\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B OR C",
+      "text": "Q.5\nWhich one of the groups given below can be assembled to get the shape that is\nshown above using each piece only once without overlapping with each other?\n(rotation and translation operations may be used).\n(A)\n(B)\n(C)\n(D)\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 Fish belonging to species S in the deep sea have skins that are extremely black\n(ultra-black skin). This helps them not only to avoid predators but also sneakily\nattack their prey. However, having this extra layer of black pigment results in\nlower collagen on their skin, making their skin more fragile.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Having ultra-black skin is only advantageous to species S\n(B) Species S with lower collagen in their skin are at an advantage because it helps\nthem avoid predators\n(C) Having ultra-black skin has both advantages and disadvantages to species S\n(D) Having ultra-black skin is only disadvantageous to species S but advantageous\nonly to their predators\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 For the past \ud835\udc5a days, the average daily production at a company was 100 units\nper day.\nIf today\u2019s production of 180 units changes the average to 110 units per day,\nwhat is the value of \ud835\udc5a?\n(A) 18\n(B) 10\n(C) 7\n(D) 5\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 Consider the following functions for non-zero positive integers, and \ud835\udc5d \ud835\udc5e.\n; \ud835\udc53(\ud835\udc5d, \ud835\udc5e) = \ud835\udc5d \u00d7 \ud835\udc5d \u00d7 \ud835\udc5d \u00d7 \u2026 \u2026 \u2026 \u00d7 \ud835\udc5d = \ud835\udc5d \ud835\udc53(\ud835\udc5d, 1) = \ud835\udc5d\nterms\n\u2af6( )\n\u2af6\u2af6\n\ud835\udc54(\ud835\udc5d, \ud835\udc5e ) = \ud835\udc5d ; \ud835\udc54(\ud835\udc5d, 1) = \ud835\udc5d\nWhich one of the following options is correct based on the above?\n(A) \ud835\udc53(2,2) = \ud835\udc54(2,2)\n(B) \ud835\udc53(\ud835\udc54(2,2), 2) < \ud835\udc53 2, \ud835\udc54(2,2)\n(C) \ud835\udc54(2,1) \u2260 \ud835\udc53(2,1)\n(D) \ud835\udc53(3,2) > \ud835\udc54(3,2)\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Four cities P, Q, R and S are connected through one-way routes as shown in the\nfigure. The travel time between any two connected cities is one hour. The boxes\nbeside each city name describe the starting time of first train of the day and their\nfrequency of operation. For example, from city P, the first trains of the day start\nat 8 AM with a frequency of 90 minutes to each of R and S. A person does not\nspend additional time at any city other than the waiting time for the next\nconnecting train.\nIf the person starts from R at 7 AM and is required to visit S and return to R,\nwhat is the minimum time required?\n(A) 6 hours 30 minutes\n(B) 3 hours 45 minutes\n(C) 4 hours 30 minutes\n(D) 5 hours 15 minutes\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.10 Equal sized circular regions are shaded in a square sheet of paper of 1 cm side\nlength. Two cases, case M and case N, are considered as shown in the figures\nbelow. In the case M, four circles are shaded in the square sheet and in the case\nN, nine circles are shaded in the square sheet as shown.\nWhat is the ratio of the areas of unshaded regions of case M to that of case N?\ncase M case N\n(A) 2 : 3\n(B) 1 : 1\n(C) 3 : 2\n(D) 2 : 1\nGATE 2022 Aerospace Engineering (AE)",
+      "image": "images/2022-AE-S8/q10.png"
+    }
+  ]
+}

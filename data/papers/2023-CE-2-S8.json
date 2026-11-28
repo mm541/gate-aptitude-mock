@@ -1,0 +1,96 @@
+{
+  "id": "2023-CE-2-S8",
+  "year": 2023,
+  "session": 8,
+  "branch": "CE-2",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "CE-2",
+    "MN"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ce2_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CE2_ANS_GATE2023.pdf",
+  "fingerprint": "accbc5dbb8c12b6e",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 The line ran _______ the page, right through the centre, and divided the page into\ntwo.\n(A) across\n(B) of\n(C) between\n(D) about",
+      "image": "images/2023-CE-2-S8/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Kind : ________ : : Often : Seldom\n(By word meaning)\n(A) Cruel\n(B) Variety\n(C) Type\n(D) Kindred",
+      "image": "images/2023-CE-2-S8/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.3 In how many ways can cells in a 3 \u00d7 3 grid be shaded, such that each row and each\ncolumn have exactly one shaded cell? An example of one valid shading is shown.\n..\n(A) 2\n(B) 9\n(C) 3\n(D) 6",
+      "image": "images/2023-CE-2-S8/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 There are 4 red, 5 green, and 6 blue balls inside a box. If \ud835\udc41 number of balls are\npicked simultaneously, what is the smallest value of \ud835\udc41 that guarantees there will be\nat least two balls of the same colour?\nOne cannot see the colour of the balls until they are picked.\n(A) 4\n(B) 15\n(C) 5\n(D) 2",
+      "image": "images/2023-CE-2-S8/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5 Consider a circle with its centre at the origin (O), as shown. Two operations are\nallowed on the circle.\nOperation 1: Scale independently along the x and y axes.\nOperation 2: Rotation in any direction about the origin.\nWhich figure among the options can be achieved through a combination of these\ntwo operations on the given circle?\n(A)\n(B)\n(C)\n(D)\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-CE-2-S8/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Elvesland is a country that has peculiar beliefs and practices. They express almost\nall their emotions by gifting flowers. For instance, if anyone gifts a white flower to\nsomeone, then it is always taken to be a declaration of one\u2019s love for that person. In\na similar manner, the gifting of a yellow flower to someone often means that one is\nangry with that person.\nBased only on the information provided above, which one of the following sets of\nstatement(s) can be logically inferred with certainty?\none always declares one\u2019s love by gifting a white flower. (i) In Elvesland,\n(ii) In Elvesland, all emotions are declared by gifting flowers.\n(iii) In Elvesland, sometimes one expresses one\u2019s anger by gifting a flower that is\nnot yellow.\nexpresses one\u2019s love by gifting a white flower. (iv) In Elvesland, sometimes one\n(A) only (ii)\n(B) (i), (ii) and (iii)\n(C) (i), (iii) and (iv)\n(D) only (iv)",
+      "image": "images/2023-CE-2-S8/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Three husband-wife pairs are to be seated at a circular table that has six identical\nchairs. Seating arrangements are defined only by the relative position of the people.\nHow many seating arrangements are possible such that every husband sits next to\nhis wife?\n(A) 16\n(B) 4\n(C) 120\n(D) 720",
+      "image": "images/2023-CE-2-S8/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8\ncertainty?\nWhen the congregation sang together, Apenyo would also join, though her\nlittle screams were not quite audible because of the group singing. But\nwhenever there was a special number, trouble would begin; Apenyo would\ntry singing along, much to the embarrassment of her mother. After two or\nthree such mortifying Sunday evenings, the mother stopped going to church\naltogether until Apenyo became older and learnt to behave.\nAt home too, Apenyo never kept quiet; she hummed or made up silly songs\nto sing by herself, which annoyed her mother at times but most often made\nher become pensive. She was by now convinced that her daughter had\ninherited her love of singing from her father who had died unexpectedly\naway from home.\n[Excerpt from These Hills Called Home by Temsula Ao]\nThe mother was embarrassed about her daughter\u2019s singing at home. (A)\n(B) The mother\u2019s feelings about her daughter\u2019s singing at home were only of\nannoyance.\n(C) The mother was not sure if Apenyo had inherited her love of singing from her father.\n(D) When Apenyo hummed at home, her mother tended to become thoughtful.",
+      "image": "images/2023-CE-2-S8/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "x Q.9 8 =\nIf \ud835\udc65 satisfies the equation 4 256 , then \ud835\udc65 is equal to ______.\n1 (A)\n2\nlog 8 (B)\n16\n(C) 2\n3\n(D) log 8 4",
+      "image": "images/2023-CE-2-S8/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 Consider a spherical globe rotating about an axis passing through its poles. There\n\ud835\udc43, \ud835\udc44, \ud835\udc45 are three points and situated respectively on the equator, the north pole,\nand midway between the equator and the north pole in the northern hemisphere. Let\n\ud835\udc43, \ud835\udc44, \ud835\udc45 \ud835\udc63 , \ud835\udc63 , \ud835\udc63 and move with speeds and , respectively.\n\ud835\udc43 \ud835\udc44 \ud835\udc45\nWhich one of the following options is CORRECT?\n\ud835\udc63 < \ud835\udc63 < \ud835\udc63 (A)\n\ud835\udc43 \ud835\udc45 \ud835\udc44\n(B) \ud835\udc63 < \ud835\udc63 < \ud835\udc63\n\ud835\udc43 \ud835\udc44 \ud835\udc45\n(C) \ud835\udc63 > \ud835\udc63 > \ud835\udc63\n\ud835\udc43 \ud835\udc45 \ud835\udc44\n(D) \ud835\udc63 = \ud835\udc63 \u2260 \ud835\udc63\n\ud835\udc43 \ud835\udc45 \ud835\udc44\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-CE-2-S8/q10.png"
+    }
+  ]
+}

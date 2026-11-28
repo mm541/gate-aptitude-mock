@@ -1,0 +1,194 @@
+{
+  "id": "2018-ME-S1",
+  "year": 2018,
+  "session": 1,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2018-set-1",
+  "fingerprint": "2274aa8ece31501c",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\"Going by the _____ that many hands make light work, the school ____ involved all the students in the task.\"\nThe words that best fill the blanks in the above sentence are",
+      "options": [
+        "principle, principal",
+        "principal, principle",
+        "principle, principle",
+        "principal, principal"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "\"Her _____ should not be confused with miserliness; she is ever willing to assist those in need.\"\nThe word that best fills the blank in the above sentence is",
+      "options": [
+        "cleanliness",
+        "punctuality",
+        "frugality",
+        "greatness"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Seven machines take 7 minutes to make 7 identical toys. At the same rate, how many minutes would it take for 100 machine to make 100 toys?",
+      "options": [
+        "1",
+        "7",
+        "100",
+        "700"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A rectangle becomes a square when its length and breadth are reduced by [latex]10m[/latex] and [latex]5m[/latex], respectively. During this process, the rectangle loses [latex]650m^2[/latex] of area. What is the area of the original rectangle in square meters?",
+      "options": [
+        "1125",
+        "2250",
+        "2924",
+        "4500"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A number consists of two digits. The sum of the digits is 9. If 45 is subtracted from the number, its digits are interchanged. What is the number?",
+      "options": [
+        "63",
+        "72",
+        "81",
+        "90"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "For integers, [latex]a, b \\text{ and } c[/latex], what would be the minimum and maximum values respectively of [latex]a+b+c \\text{ if } \\log a + \\log b + \\log c=0[/latex]?",
+      "options": [
+        "-3 and 3",
+        "-1 and 1",
+        "-1 and 3",
+        "1 and 3"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Given that [latex]a \\text{ and }b[/latex] are integers and [latex]a+a^2b^3[/latex] is odd, which of the following statements is correct?",
+      "options": [
+        "a and b are both odd",
+        "a and b are both even",
+        "a is even and b is odd",
+        "a is odd and b is even"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "From the time the front of a train enters a platform, it takes 25 seconds for the back of the train to leave the platform, while traveling at a constant speed of 54 km/h. At the same speed, it takes 14 seconds to pass a man running at 9 km/h in the same direction as the train. What is the length of the train and that of the platform in meters, respectively?",
+      "options": [
+        "210 and 140",
+        "162.5 and 187.5",
+        "245 and 130",
+        "175 and 200"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Which of the following functions describe the graph shown in the below figure?",
+      "options": [
+        "[latex]y=\\mid \\mid x \\mid + 1 \\mid -2[/latex]",
+        "[latex]y=\\mid \\mid x \\mid - 1 \\mid -1[/latex]",
+        "[latex]y=\\mid \\mid x \\mid + 1 \\mid -1[/latex]",
+        "[latex]y=\\mid \\mid x - 1\\mid -1\\mid [/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2018-ME-S1/q9_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2018-ME-S1/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Consider the following three statements:\ni. Some roses are red.\nii. All red flowers fade quickly.\niii. some roses fade quickly.\nWhich of the following statements can be logically inferred from the above statements?",
+      "options": [
+        "If (i) is true and (ii) is false, then (iii) is false.",
+        "If (i) is true and (ii) is false, then (iii) is true.",
+        "If (i) and (ii) are true, then (iii) is true.",
+        "If (i) and (ii) are false, then (iii) is false."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

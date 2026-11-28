@@ -1,0 +1,101 @@
+{
+  "id": "2023-IN-S5",
+  "year": 2023,
+  "session": 5,
+  "branch": "IN",
+  "branch_name": "Instrumentation Engineering",
+  "same_session_branches": [
+    "GG-1",
+    "GG-2",
+    "IN",
+    "MA",
+    "PE",
+    "XE",
+    "XL"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/in_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/IN_ANS_GATE2023.pdf",
+  "fingerprint": "3050d934c1e99eba",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 The village was nestled in a green spot, _______ the ocean and the hills.\n(A) through\n(B) in\n(C) at\n(D) between",
+      "image": "images/2023-IN-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 Disagree : Protest : : Agree : _______\n(By word meaning)\n(A) Refuse\n(B) Pretext\n(C) Recommend\n(D) Refute",
+      "image": "images/2023-IN-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "A \u2018frabjous\u2019 Q.3 number is defined as a 3 digit number with all digits odd, and no two\nadjacent digits being the same. For example, 137 is a frabjous number, while 133 is\nnot. How many such frabjous numbers exist?\n(A) 125\n(B) 720\n(C) 60\n(D) 80",
+      "image": "images/2023-IN-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.4 Which one among the following statements must be TRUE about the mean and the\nmedian of the scores of all candidates appearing for GATE 2023?\n(A) The median is at least as large as the mean.\n(B) The mean is at least as large as the median.\n(C) At most half the candidates have a score that is larger than the median.\n(D) At most half the candidates have a score that is larger than the mean.",
+      "image": "images/2023-IN-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 In the given diagram, ovals are marked at different heights ( h ) of a hill. Which one\nof the following options P, Q, R, and S depicts the top view of the hill?\n(A) P\n(B) Q\n(C) R\n(D) S\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-IN-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.6 Residency is a famous housing complex with many well-established individuals\namong its residents. A recent survey conducted among the residents of the complex\nrevealed that all of those residents who are well established in their respective fields\nhappen to be academicians. The survey also revealed that most of these\nacademicians are authors of some best-selling books.\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty?\n(A) Some residents of the complex who are well established in their fields are also\nauthors of some best-selling books.\n(B) All academicians residing in the complex are well established in their fields.\n(C) Some authors of best-selling books are residents of the complex who are well\nestablished in their fields.\n(D) Some academicians residing in the complex are well established in their fields.",
+      "image": "images/2023-IN-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Ankita has to climb 5 stairs starting at the ground, while respecting the following\nrules:\n1. At any stage, Ankita can move either one or two stairs up.\n2. At any stage, Ankita cannot move to a lower step.\n\ud835\udc61\u210e Let \ud835\udc39(\ud835\udc41) denote the number of possible ways in which Ankita can reach the \ud835\udc41\nstair. For example, \ud835\udc39(1) = 1, \ud835\udc39(2) = 2, \ud835\udc39(3) = 3.\nThe value of \ud835\udc39(5) is _______.\n(A) 8\n(B) 7\n(C) 6\n(D) 5",
+      "image": "images/2023-IN-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 The information contained in DNA is used to synthesize proteins that are necessary\nfor the functioning of life. DNA is composed of four nucleotides: Adenine (A),\nThymine (T), Cytosine (C), and Guanine (G). The information contained in DNA\ncan then be thought of as a sequence of these four nucleotides: A, T, C, and G. DNA\nhas coding and non-coding regions. Coding regions\u2014where the sequence of these\nnucleotides are read in groups of three to produce individual amino\nacids\u2014constitute only about 2% of human DNA. For example, the triplet of\nnucleotides CCG codes for the amino acid glycine, while the triplet GGA codes for\nthe amino acid proline. Multiple amino acids are then assembled to form a protein.\nBased only on the information provided above, which of the following statements\ncan be logically inferred with certainty?\n(i) The majority of human DNA has no role in the synthesis of proteins.\n(ii) The function of about 98% of human DNA is not understood.\n(A) only (i)\n(B) only (ii)\n(C) both (i) and (ii)\n(D) neither (i) nor (ii)",
+      "image": "images/2023-IN-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Which one of the given figures P , Q , R and S represents the graph of the following\nfunction?\n|\ud835\udc65 |\ud835\udc65 \ud835\udc53(\ud835\udc65) = | + 2| \u2212 \u2212 1| |\n(A) P\n(B) Q\nR (C)\n(D) S",
+      "image": "images/2023-IN-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.10 An opaque cylinder (shown below) is suspended in the path of a parallel beam of\nlight, such that its shadow is cast on a screen oriented perpendicular to the direction\nof the light beam. The cylinder can be reoriented in any direction within the light\nbeam. Under these conditions, which one of the shadows P , Q , R , and S is NOT\npossible?\n(A) P\n(B) Q\n(C) R\n(D) S\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-IN-S5/q10.png"
+    }
+  ]
+}

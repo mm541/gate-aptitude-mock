@@ -1,0 +1,96 @@
+{
+  "id": "2022-EE-S2",
+  "year": 2022,
+  "session": 2,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "EE",
+    "MA"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/ee_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/ee_2022.pdf",
+  "fingerprint": "483fc6ab91c86435",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 As you grow older, an injury to your _________ may take longer to _________.\n(A) heel / heel\n(B) heal / heel\n(C) heal / heal\n(D) heel / heal",
+      "image": "images/2022-EE-S2/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 In a 500 m race, P and Q have speeds in the ratio of 3 \u2236 4. Q starts the race\nwhen P has already covered 140 m.\nWhat is the distance between P and Q (in m) when P wins the race?\n(A) 20\n(B) 40\n(C) 60\n(D) 140",
+      "image": "images/2022-EE-S2/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 Three bells P, Q, and R are rung periodically in a school. P is rung every 20\nminutes; Q is rung every 30 minutes and R is rung every 50 minutes.\nIf all the three bells are rung at 12:00 PM, when will the three bells ring\ntogether again the next time?\n(A) 5:00 PM\n(B) 5:30 PM\n(C) 6:00 PM\n(D) 6:30 PM",
+      "image": "images/2022-EE-S2/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 Given below are two statements and four conclusions drawn based on the\nstatements.\nStatement 1: Some bottles are cups.\nStatement 2: All cups are knives.\nConclusion I: Some bottles are knives.\nConclusion II: Some knives are cups.\nConclusion III: All cups are bottles.\nConclusion IV: All knives are cups.\nWhich one of the following options can be logically inferred?\n(A) Only conclusion I and conclusion II are correct\n(B) Only conclusion II and conclusion III are correct\n(C) Only conclusion II and conclusion IV are correct\n(D) Only conclusion III and conclusion IV are correct",
+      "image": "images/2022-EE-S2/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 The figure below shows the front and rear view of a disc, which is shaded with\nidentical patterns. The disc is flipped once with respect to any one of the fixed\naxes 1-1, 2-2 or 3-3 chosen uniformly at random.\nWhat is the probability that the disc DOES NOT retain the same front and rear\nviews after the flipping operation?\nFront View Rear View\n(A) 0\n1\n(B)\n3\n2\n(C)\n3\n(D) 1",
+      "image": "images/2022-EE-S2/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 Altruism is the human concern for the wellbeing of others. Altruism has been\nshown to be motivated more by social bonding, familiarity and identification of\nbelongingness to a group. The notion that altruism may be attributed to empathy\nor guilt has now been rejected.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Humans engage in altruism due to guilt but not empathy\n(B) Humans engage in altruism due to empathy but not guilt\n(C) Humans engage in altruism due to group identification but not empathy\n(D) Humans engage in altruism due to empathy but not familiarity",
+      "image": "images/2022-EE-S2/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7\nfollowing six letters: Q, R, S, T, U, and V, one on each of the faces. Any of the\nsix outcomes are equally likely.\nThe two dice are thrown once independently at random.\nWhat is the probability that the outcomes on the dice were composed only of\nany combination of the following possible outcomes: Q, U and V?\n(A) 1\n4\n(B) 3\n4\n(C) 1\n6\n(D) 5\n36",
+      "image": "images/2022-EE-S2/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 The price of an item is 10% cheaper in an online store S compared to the price\nat another online store M. Store S charges \u20b9 150 for delivery. There are no\ndelivery charges for orders from the store M. A person bought the item from the\nstore S and saved \u20b9 100.\nWhat is the price of the item at the online store S (in \u20b9) if there are no other\ncharges than what is described above?\n(A) 2500\n(B) 2250\n(C) 1750\n(D) 1500",
+      "image": "images/2022-EE-S2/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 The letters P, Q, R, S, T and U are to be placed one per vertex on a regular convex\nhexagon, but not necessarily in the same order.\nConsider the following statements:\n\uf0b7 The line segment joining R and S is longer than the line segment joining\nP and Q.\n\uf0b7 The line segment joining R and S is perpendicular to the line segment\njoining P and Q.\n\uf0b7 The line segment joining R and U is parallel to the line segment joining T\nand Q.\nBased on the above statements, which one of the following options is\nCORRECT?\n(A) The line segment joining R and T is parallel to the line segment joining Q and S\n(B) The line segment joining T and Q is parallel to the line joining P and U\n(C) The line segment joining R and P is perpendicular to the line segment joining U\nand Q\n(D) The line segment joining Q and S is perpendicular to the line segment joining R\nand P",
+      "image": "images/2022-EE-S2/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10\nAn ant is at the bottom-left corner of a grid (point P) as shown above. It aims to\nmove to the top-right corner of the grid. The ant moves only along the lines\nmarked in the grid such that the current distance to the top-right corner strictly\ndecreases.\nWhich one of the following is a part of a possible trajectory of the ant during\nthe movement?\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2022-EE-S2/q10.png"
+    }
+  ]
+}

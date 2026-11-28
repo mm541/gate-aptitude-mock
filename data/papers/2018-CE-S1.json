@@ -1,0 +1,194 @@
+{
+  "id": "2018-CE-S1",
+  "year": 2018,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2018-set-1",
+  "fingerprint": "841a4ae180295688",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\"The driver applied the ____ as soon as she approached the hotel where she wanted to take a ____\"",
+      "options": [
+        "brake, break",
+        "break, brake",
+        "brake, brake",
+        "break, break"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "\"It is no surprise that every society has had codes of behavior; however, the nature of these codes is often _____.\"\nThe word that best fills the blank in the above sentence is",
+      "options": [
+        "unpredictable",
+        "simple",
+        "expected",
+        "strict"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Hema's age is 5 years more than twice Hari's age. Suresh's age is 13 years less than Hari's age. If Suresh is 3 times as old as Hema, then how old is Hema?",
+      "options": [
+        "14",
+        "17",
+        "18",
+        "19"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal skywalk connects the floors at 70 m in both the towers. If a taut rope connects the top of tower A to the bottom tower B, at what distance (in meters) from tower A will the rope intersect the skywalk?",
+      "options": [
+        "22.22",
+        "50",
+        "57.87",
+        "77.78"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Marks to All As per IIT Key",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The temperature [latex]T[/latex] in a room varies as a function of the outside temperature [latex]T_0[/latex] and the number of persons in the room [latex]p[/latex], according to the relation [latex]T=K(\\theta p +T_0)[/latex], where [latex]\\theta [/latex] and [latex]K[/latex] are constants. What would be the value of [latex]\\theta [/latex] given the following data?\n[latex]\\begin{array}{|l|l|l|}\\hline \\text{$T_{0}$} & \\text{p} & \\text{T} \\\\\\hline \\text{25} & \\text{2}& \\text{32.4} \\\\\\hline \\text{30} & \\text{5} & \\text{42.0}\\\\\\hline \\end{array}[/latex]",
+      "options": [
+        "0.8",
+        "1",
+        "2",
+        "10"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he would have made a 10% gain. What is the loss in Rupees incurred by the fruit seller?",
+      "options": [
+        "48",
+        "52",
+        "60",
+        "108"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The price of a wire made of a super alloy material is proportional to the square of its length. The price of 10m length of the wire is Rs. 1600. What would be the total price (in Rs.) of two wires of length 4m and 6m ?",
+      "options": [
+        "768",
+        "832",
+        "1440",
+        "1600"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Which of the following function(s) is an accurate description of the graph for the range(s) indicated?\ni. [latex]y=2x+4 \\text{ for } -3 \\leq x \\leq -1[/latex]\nii. [latex]y= \\mid x-1 \\mid \\text{ for } -1 \\leq x \\leq 2[/latex]\niii. [latex]y= \\mid\\mid x \\mid -1 \\mid \\text{ for } -1 \\leq x \\leq 2 [/latex]\niv. [latex]y=1 \\text{ for } 2 \\leq x \\leq 3[/latex]",
+      "options": [
+        "i, ii and iii only",
+        "i, ii and iv only",
+        "i and iv only",
+        "ii and iv only"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2018-CE-S1/q8_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2018-CE-S1/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Consider a sequence of numbers [latex]a_1,a_2,a_3, . . . ,a_n[/latex] where [latex]a_n=\\frac{1}{n}-\\frac{1}{n}+2[/latex], for each integer [latex]n \\gt 0[/latex]. Whart is the sum of the first 50 terms?",
+      "options": [
+        "[latex]\\bigg( 1+ \\frac{1}{2} \\bigg) - \\frac{1}{50} \\\\[/latex]",
+        "[latex]\\bigg( 1+ \\frac{1}{2} \\bigg) + \\frac{1}{50} \\\\[/latex]",
+        "[latex]\\bigg( 1+ \\dfrac{1}{2} \\bigg) - \\bigg( \\dfrac{1}{51} + \\dfrac{1}{52} \\bigg) \\\\[/latex]",
+        "[latex]1 - \\bigg( \\dfrac{1}{51} + \\dfrac{1}{52} \\bigg)[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are positioned in the figure such that (AxBxC), (BxGxE) and (DxExF) are equal. Which integer among the following choices cannot be represented by the letters A, B, C, D, E, F or G?\n[latex]\\begin{array}{|l|l|l|}\\hline \\text{A} & \\text{} & \\text{D} \\\\\\hline \\text{B} & \\text{G}& \\text{E}\\\\\\hline \\text{C} & \\text{} & \\text{F}\\\\\\hline \\end{array}[/latex]",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

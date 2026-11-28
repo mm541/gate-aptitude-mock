@@ -1,0 +1,192 @@
+{
+  "id": "2019-CE-S1",
+  "year": 2019,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2019-set-1",
+  "fingerprint": "e893b325ec4d4240",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The lecture was attended by quite _______ students, so the hall was not very _______",
+      "options": [
+        "a few, quite",
+        "few, quiet",
+        "a few, quiet",
+        "few, quite"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "They have come a long way in ________ trust among the users.",
+      "options": [
+        "creating",
+        "created",
+        "creation",
+        "create"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "On a horizontal ground, the base of a straight ladder is 6 m away from the base of a vertical pole. The ladder makes an angle of 45 to the horizontal. If the ladder is resting at a point located at one-fifth of the height of the pole from the bottom, the height of the pole is ______ meters.",
+      "options": [
+        "15",
+        "25",
+        "30",
+        "35"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If E=10, J=20, O=30, and T=40, what will be P+E+S+T?",
+      "options": [
+        "51",
+        "82",
+        "120",
+        "164"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The CEO's decision to quit was as shocking to the Board as it was to ______.",
+      "options": [
+        "I",
+        "me",
+        "my",
+        "myself"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The new cotton technology, Bollgard-II, with herbicide-tolerant traits has developed into a thriving business in India. However, the commercial use of this technology is not legal in India. Notwithstanding that, reports indicate that the herbicide tolerant Bt cotton had been purchased by farmers at an average of Rs 200 more than the control price of ordinary cotton, and planted in 15% of the cotton growing area in the 2017 Kharif season.\nWhich one of the following statements can be inferred from the given passage?",
+      "options": [
+        "Farmers want to access the new technology if India benefits from it",
+        "Farmers want to access the new technology even if it is not legal",
+        "Farmers want to access the new technology for experimental purposes",
+        "Farmers want to access the new technology by paying high price"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In a sports academy of 300 peoples, 105 play only cricket, 70 play only hockey, 50 play only football, 25 play both cricket and hockey, 15 play both hockey and football and 30 play both cricket and football. The rest of them play all three sports. What is the percentage of people who play at least two sports?",
+      "options": [
+        "23.3",
+        "25",
+        "28",
+        "50"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "\"The increasing interest in tribal characters might be a mere coincidence, but the timing is of interest. None of this, though, is to say that the tribal hero has arrived in Hindi cinema, or that the new crop of characters represents the acceptance of the tribal character in the industry. The films and characters are too few to be described as a pattern.\"\nWhat does the word 'arrived' mean in the paragraph above?",
+      "options": [
+        "reached a terminus",
+        "came to a conclusion",
+        "attained a status",
+        "went to a place"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A square has side 5 cm smaller than the sides of a second square. The area of the larger square is four times the area of the smaller square. The side of the larger square is _______ cm.",
+      "options": [
+        "18.5",
+        "15.1",
+        "10",
+        "8.5"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "P, Q, R, S and T are related and belong to the same family. P is the brother of S, Q is the wife of P. R and T are the children of the siblings P and S respectively. Which one of the following statement is necessarily FALSE?",
+      "options": [
+        "S is the aunt of R",
+        "S is the aunt of T",
+        "S is the sister-in-law of Q",
+        "S is the brother of P"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

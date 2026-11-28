@@ -1,0 +1,99 @@
+{
+  "id": "2025-CE-2-S8",
+  "year": 2025,
+  "session": 8,
+  "branch": "CE-2",
+  "branch_name": "Civil Engineering",
+  "same_session_branches": [
+    "CE-2",
+    "MN",
+    "ST",
+    "XE",
+    "XL"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CE22025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CE2_Keys.pdf",
+  "fingerprint": "6d48ca284532ab5c",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 Even though I had planned to go skiing with my friends, I had to __________ at the\nlast moment because of an injury.\nSelect the most appropriate option to complete the above sentence.\n(A) back up\n(B) back of\n(C) back on\n(D) back out",
+      "image": "images/2025-CE-2-S8/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.2 The President, along with the Council of Ministers, ___________ to visit India next\nweek.\nSelect the most appropriate option to complete the above sentence.\n(A) wish\n(B) wishes\n(C) will wish\n(D) is wishing\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "An electricity utility company charges \u20b9 7 per kWh (kilo watt-hour). Q.3 If a 40-watt\ndesk light is left on for 10 hours each night for 180 days, what would be the cost of\nenergy consumption? If the desk light is on for 2 more hours each night for the 180\ndays, what would be the percentage-increase in the cost of energy consumption?\n\u20b9 (A) 604.8; 10%\n\u20b9 (B) 504; 20%\n\u20b9 (C) 604.8; 12%\n(D) \u20b9 720; 15%\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.4 In the context of the given figure, which one of the following options correctly\nrepresents the entries in the blocks labelled (i), (ii), (iii), and (iv), respectively?\nN U F (i)\n21 14 9 6\nH L (ii) O\n12 (iv) 15 (iii)\n(A) Q, M, 12, and 8\n(B) K, L, 10 and 14\n(C) I, J, 10, and 8\n(D) L, K, 12 and 8\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5 A bag contains Violet (V), Yellow (Y), Red (R), and Green (G) balls. On counting\nthem, the following results are obtained:\n(i) The sum of Yellow balls and twice the number of Violet balls is 50.\n(ii) The sum of Violet and Green balls is 50.\n(iii) The sum of Yellow and Red balls is 50.\n(iv) The sum of Violet and twice the number of Red balls is 50.\nWhich one of the following Pie charts correctly represents the balls in the bag?\n(A)\nV\n10%\nR G\n40% 20%\nY\n30%\n(B)\nG\nV 30%\n40%\nY\nR 20%\n10%\nCivil Engineering (CE2)\n(C)\nG\n20% V\n30%\nY\n10%\nR\n40%\n(D)\nG\n10% V\n20%\nY\n40% R\n30%\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.6 \u201cHis life was divided between the books, his friends, and long walks. A solitary\nman, he worked at all hours without much method, and probably courted his fatal\nillness in this way. To his own name there is not much to show; but such was his\nliberality that he was continually helping others, and fruits of his erudition are\nwidely scattered, and have gone to increase many a comparative stranger\u2019s\nreputation.\u201d\n(From E.V. Lucas\u2019s \u201cA Funeral\u201d)\nBased only on the information provided in the above passage, which one of the\nfollowing statements is true?\n(A) The solitary man described in the passage is dead.\n(B) Strangers helped create a grand reputation for the solitary man described in the\npassage.\n(C) The solitary man described in the passage found joy in scattering fruits.\n(D) The solitary man worked in a court where he fell ill.\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 For the clock shown in the figure, if\n*\nO = O Q S Z P R T, and\n*\nX = X Z P W Y O Q ,\n*\nthen which one among the given options is most appropriate for P ?\n(A) P U W R T V X\n(B) P R T O Q S U\n(C) P T V Q S U W\n(D) P S U P R T V\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\ud835\udc43\ud835\udc44\ud835\udc45\ud835\udc46\ud835\udc47 \ud835\udc43, \ud835\udc44, \ud835\udc45, \ud835\udc46, and \ud835\udc47, Q.8 Consider a five-digit number that has distinct digits and\nsatisfies the following conditions:\n\ud835\udc43<\ud835\udc44\n\ud835\udc46>\ud835\udc43>\ud835\udc47\n\ud835\udc45<\ud835\udc47\nIf integers 1 through 5 are used to construct such a number, the value of \ud835\udc43 is:\n(A) 1\n(B) 2\n(C) 3\n4 (D)",
+      "image": "images/2025-CE-2-S8/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 A business person buys potatoes of two different varieties P and Q, mixes them in\na certain ratio and sells them at \u20b9 192 per kg.\nThe cost of the variety P is \u20b9 800 for 5 kg.\nThe cost of the variety Q is \u20b9 800 for 4 kg.\nIf the person gets 8% profit, what is the P:Q ratio (by weight)?\n(A) 5:4\n(B) 3:4\n(C) 3:2\n(D) 1:1\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 Three villages P, Q, and R are located in such a way that the distance PQ = 13 km,\nQR = 14 km, and RP = 15 km, as shown in the figure. A straight road joins Q and\nR. It is proposed to connect P to this road QR by constructing another road. What\nis the minimum possible length (in km) of this connecting road?\nNote: The figure shown is representative.\nP\n13 km 15 km\nQ R\n14 km\n(A) 10.5\n(B) 11.0\n(C) 12.0\n(D) 12.5\nCivil Engineering (CE2)",
+      "image": "images/2025-CE-2-S8/q10.png"
+    }
+  ]
+}

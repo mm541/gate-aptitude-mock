@@ -1,0 +1,194 @@
+{
+  "id": "2017-CE-S1",
+  "year": 2017,
+  "session": 1,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2017-set-1",
+  "fingerprint": "826a2ab93b5c5895",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The bacteria in milk are destroyed when it __________ heated to 80 degree Celsius.",
+      "options": [
+        "would be",
+        "will be",
+        "is",
+        "was"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "_______with someone else's email account is now a very serious offence.",
+      "options": [
+        "Involving",
+        "Assisting",
+        "Tampering",
+        "Incubating"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Consider the following sentences:\nAll benches are beds. No bed is a bulb. Some bulbs are lamps.\nWhich of the following can be inferred?\ni. Some beds are lamps.\nIi. Some lamps are beds.",
+      "options": [
+        "Only i",
+        "Only ii",
+        "Both i and ii",
+        "Neither i nor ii"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If the radius of a right circular cone is increased by 50%, its volume increases by",
+      "options": [
+        "0.75",
+        "1",
+        "1.25",
+        "2.375"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The following sequence of numbers is arranged in increasing order: 1, x, x, x, y, y, 9, 16, 18. Given that the mean and median are equal, and are also equal to twice the mode, the value of y is",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The old concert hall was demolished because of fears that the foundation would be affected by the construction of the new metro line in the area. Modern technology for underground metro construction tried to mitigate the impact of pressurized air pockets created by the excavation of large amounts of soil. But even with these safeguards, it was feared the soil below the concert hall would not be stable.\nFrom this, one can infer that",
+      "options": [
+        "the foundations of old buildings create pressurized air pockets underground, which are difficult to handle during metro construction.",
+        "metro construction has to be done carefully considering its impact on the foundations of existing buildings.",
+        "old buildings in an area from an impossible hurdle to metro construction in that area.",
+        "pressurized air can be used to excavate large amounts of soil from underground areas."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Students applying for hostel rooms are allotted rooms in order of seniority. Students already staying in a room will move if they get a room in their preferred list. Preferences of lower ranked applicants are ignored during allocation.\nGiven the data below, which room will Ajit stay in ?\n[latex]\\begin{array}{|l|l|l|l|}\\hline \\textbf{Names} & \\textbf{Student seniority} & \\textbf{Current room} & \\textbf{Room preference list} \\\\\\hline \\text{Amar} & \\text{1}& \\text{P} & \\text{R,S,Q}\\\\\\hline \\text{Akbar} & \\text{2}& \\text{None} & \\text{R,S}\\\\\\hline \\text{Anthony} & \\text{3}& \\text{Q} & \\text{P}\\\\\\hline \\text{Ajit} & \\text{4}& \\text{S} & \\text{Q,P,R}\\\\\\hline \\end{array}[/latex]",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The last digit of [latex](2171)^{7}+(2172)^{9}+(2173)^{11}+(2174)^{13}[/latex] is",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Two machines M1 and M2 are able to execute any of four jobs P, Q, R and S. The machines can perform one job on one object at a time. Jobs P, Q, R and S take 30 minutes, 20 minutes, 60 minutes and 15 minutes each respectively. There are 10 objects each requiring exactly 1 job. Job P is to be performed on 2 objects. Job Q on 3 objects, Job R on 1 object and Job S on 4 objects. What is the minimum time needed to complete all the jobs?",
+      "options": [
+        "2 hours",
+        "2.5 hours",
+        "3 hours",
+        "3.5 hours"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The bar graph below shows the output of five carpenters over one month, each of whom made different items of furniture: chairs, tables, and beds.\nConsider the following statements.\ni. The number of beds made by carpenter C2 is exactly the same as the number of tables made by carpenter C3.\nii. The total number of chairs made by all carpenters is less than the total number of tables.\nWhich one of the following is true?",
+      "options": [
+        "Only i",
+        "Only ii",
+        "Both i and ii",
+        "Neither i nor ii"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-CE-S1/q10_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2017-CE-S1/q10_1.jpg"
+    }
+  ]
+}

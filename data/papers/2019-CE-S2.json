@@ -1,0 +1,192 @@
+{
+  "id": "2019-CE-S2",
+  "year": 2019,
+  "session": 2,
+  "branch": "CE",
+  "branch_name": "CE",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-ce/gate-ce-2019-set-2",
+  "fingerprint": "fae509b31d6f81ea",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Daytime temperature in Delhi can ______ [latex]40^{\\circ}C[/latex].",
+      "options": [
+        "get",
+        "stand",
+        "reach",
+        "peak"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The growth rate of ABC Motors in 2017 was the same ________ XYZ Motors in 2016.",
+      "options": [
+        "as off",
+        "as those of",
+        "as that off",
+        "as that of"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Suresh wanted to lay a new carpet in his new mansion with an area of 70 x 55 sq.mts. However an area of 550 sq. mts. had to be left out for flower pots. If the cost carpet is Rs.50 sq. mts. how much money (in Rs.) will be spent by Suresh for the carpet now?",
+      "options": [
+        "Rs.1,65,000",
+        "Rs.1,92,500",
+        "Rs.2,75,000",
+        "Rs.1,27,500"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A retaining wall with measurements 30 m x 12 m x 6 m was constructed with bricks of dimensions 8 cm x 6 cm x 6 cm. If 60% of the wall consists of bricks,the number of bricks used for the construction is _______ lakhs.",
+      "options": [
+        "30",
+        "40",
+        "45",
+        "75"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Hema Das was_____ only Indian athlete to win _______ gold for India.",
+      "options": [
+        "the , many",
+        "the, a",
+        "an, a",
+        "an , the"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Mohan, the manager, wants his four workers to work in pairs. No pair should work for more than 5 hours. Ram and John have worked together for 5 hours. Krishna and Amir have worked as a team for 2 hours. Krishna does not want to work with Ram. Whom should Mohan allot to work with John, if he wants all the workers to continue working?",
+      "options": [
+        "Amir",
+        "Krishna",
+        "Ram",
+        "None of three"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Population of state X increased by x% and the population of state Y increased by y% from 2001 to 2011. Assume that x is greater than y. Let P be the ratio of the population of state X to state Y in a given year. The percentage increase in P from 2001 to 2011 is ________",
+      "options": [
+        "[latex]\\frac{x}{y}[/latex]",
+        "[latex]x-y[/latex]",
+        "[latex]\\frac{100(x-y)}{100+x} [/latex]",
+        "[latex]\\frac{100(x-y)}{100+y} [/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The Newspaper reports that over 500 hectares of tribal land spread across 28 tribal settlements in Mohinitampuram forest division have already been \"alienated\". A top forest official said, \"First the tribals are duped out of their land holdings. Second, the families thus rendered landless are often forced to encroach further into the forests\".\nOn the basis of the information available in the paragraph,______ is /are responsible for duping the tribals.",
+      "options": [
+        "forest officials",
+        "landless families",
+        "The Newspaper",
+        "it can not be inferred who"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "An oil tank can be filled by pipe X in 5 hours and pipe Y in 4 hours, each pump working on its own. When the oil tank is full and the drainage hole is open, the oil is drained in 20 hours. If initially the tank was empty and someone started the two pups together but left the drainage hole open, how many hours will it take for the tank to be filled? (Assume that the rate of drainage is independent of the Head)",
+      "options": [
+        "1.5",
+        "2",
+        "2.5",
+        "4"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "\"popular Hindi fiction, despite - or perhaps because of - its wide reach, often does not appear in our cinema. As ideals that viewers are meant to look up to rather identify with, Hindi film protagonists usually read books of aspirational value: textbook, English books, or high-value literature.\"\nWhich one of the following CANNOT be inferred from the paragraph above?",
+      "options": [
+        "Though popular Hindi fiction has wide reach, it often does not appear in the movies",
+        "Protagonists in Hindi movies, being ideals for viewers, read only books of aspirational value",
+        "Textbooks, English books or high literature have aspirational value, but not popular Hindi fiction",
+        "People do not look up to writers of textbook, English books or high-value literature"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}

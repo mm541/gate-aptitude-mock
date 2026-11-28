@@ -1,0 +1,98 @@
+{
+  "id": "2020-EC-S4",
+  "year": 2020,
+  "session": 4,
+  "branch": "EC",
+  "branch_name": "Electronics & Communication Engineering",
+  "same_session_branches": [
+    "AE",
+    "AG",
+    "EC",
+    "GG"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2020/ec_2020.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2020/ec_2020.pdf",
+  "fingerprint": "43e1a346de1836c7",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-EC-S4/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EC-S4/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EC-S4/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EC-S4/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-EC-S4/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-EC-S4/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EC-S4/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EC-S4/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EC-S4/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EC-S4/q10.png"
+    }
+  ]
+}

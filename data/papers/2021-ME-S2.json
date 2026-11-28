@@ -1,0 +1,194 @@
+{
+  "id": "2021-ME-S2",
+  "year": 2021,
+  "session": 2,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2021-set-2",
+  "fingerprint": "c2117479601ab861",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Five persons P, Q, R, S and T are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and T cannot be seated at either end of the row. P should not be seated adjacent to S. R is to be seated at the second position from the left end of the row. The number of distinct seating arrangements possible is:",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The possible distinct arrangement are\nS R P T A, A R P T S, S R T P A\nHence, number of distinct sitting arrangement. = 3",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Consider the following sentences:\n(i) The number of candidates who appear for the GATE examination is staggering.\n(ii) A number of candidates from my class are appearing for the GATE examination.\n(iii) The number of candidates who appear for the GATE examination are staggering.\n(iv) A number of candidates from my class is appearing for the GATE examination.\nWhich of the above sentences are grammatically CORRECT?",
+      "options": [
+        "(i) and (ii)",
+        "(i) and (iii)",
+        "(ii) and (iii)",
+        "(ii) and (iv)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"The number of\" is singular and it takes singular verb. \"A number of \" is plural and\nit takes plural verb.",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "A digital watch X beeps every 30 seconds while watch Y beeps every 32 seconds. They beeped together at 10 AM.\nThe immediate next time that they will beep together is ____",
+      "options": [
+        "10.08 AM",
+        "10.42 AM",
+        "11.00 AM",
+        "10.00 PM"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "LCM of (30 and 32) is 480\n480 seconds = 8 minutes\nHence, time will be 10.08 pm",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]\\oplus \\div \\odot =2;\\;\\oplus \\div \\triangle =3;\\;\\odot +\\triangle =5;\\;\\triangle \\times \\otimes =10[/latex],\nThen, the value of [latex]( \\otimes - \\oplus)^2[/latex] is",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "16"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\begin{aligned} \\frac{\\oplus}{\\odot}&=2, \\frac{\\oplus}{\\Delta}=3 \\\\ \\therefore \\qquad\\frac{\\Delta}{\\odot}&=\\frac{2}{3} &\\ldots(1)\\\\ \\odot+\\Delta&=5 &\\ldots(2)\\\\ \\text{From (1) and (2)}\\\\ \\Delta&=2, \\odot=3\\\\ \\text{and}\\\\ \\oplus &=6,2 \\times \\otimes=10 \\\\ \\otimes &=5 \\\\ \\Rightarrow \\quad(\\otimes-\\oplus)^{2}&=(5-6)^{2} =1 \\end{aligned}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The front door of Mr. X's house faces East. Mr. X leaves the house, walking 50 m straight from the back door that is situated directly opposite to the front door. He then turns to his right, walks for another 50 m and stops. The direction of the point Mr. X is now located at with respect to the starting point is ____",
+      "options": [
+        "South-East",
+        "North-East",
+        "West",
+        "North-West"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Given below are two statements 1 and 2, and two conclusions I and II.\nStatement 1: All entrepreneurs are wealthy.\nStatement 2: All wealthy are risk seekers.\nConclusion I: All risk seekers are wealthy.\nConclusion II: Only some entrepreneurs are risk seekers.\nBased on the above statements and conclusions, which one of the following options is CORRECT?",
+      "options": [
+        "Only conclusion I is correct",
+        "Only conclusion II is correct",
+        "Neither conclusion I nor II is correct",
+        "Both conclusions I and II are correct"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Possible cases are:\nConclusion-I is incorrect becaue some risk seeker are wealthy.\nConclusion-II is also incorrect because all the entrepreneurs are risk seeker as well\nas wealthy",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A box contains 15 blue balls and 45 black balls. If 2 balls are selected randomly, without replacement, the probability of an outcome in which the first selected is a blue ball and the second selected is a black ball, is ____",
+      "options": [
+        "[latex]\\frac{3}{16}[/latex]",
+        "[latex]\\frac{45}{236}[/latex]",
+        "[latex]\\frac{1}{4}[/latex]",
+        "[latex]\\frac{3}{4}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The probability of first ball is blue and second ball is black is given as,\n[latex]P=\\frac{15}{60} \\times \\frac{45}{59}=\\frac{45}{236}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The ratio of the area of the inscribed circle to the area of the circumscribed circle of an equilateral triangle is",
+      "options": [
+        "[latex]\\frac{1}{8}[/latex]",
+        "[latex]\\frac{1}{6}[/latex]",
+        "[latex]\\frac{1}{4}[/latex]",
+        "[latex]\\frac{1}{2}[/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-ME-S2/q8_1.jpg"
+      ],
+      "solution": "[latex]\\begin{aligned} \\sin 30^{\\circ} &=\\frac{r}{R} \\\\ \\text { Area ratio } &=\\frac{\\pi r^{2}}{\\pi R^{2}}=\\sin ^{2} 30=\\frac{1}{4} \\end{aligned}[/latex]",
+      "image": "images/2021-ME-S2/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Consider a square sheet of side 1 unit. The sheet is first folded along the main diagonal. This is followed by a fold along its line of symmetry. The resulting folded shape is again folded along its line of symmetry. The area of each face of the final folded shape, in square units, equal to _____",
+      "options": [
+        "[latex]\\frac{1}{4}[/latex]",
+        "[latex]\\frac{1}{8}[/latex]",
+        "[latex]\\frac{1}{16}[/latex]",
+        "[latex]\\frac{1}{32}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Area[latex]=\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2}=\\frac{1}{8}[/latex]",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "The world is going through the worst pandemic in the past hundred years. The air travel industry is facing a crisis, as the resulting quarantine requirement for travelers led to weak demand.\nIn relation to the first sentence above, what does the second sentence do?",
+      "options": [
+        "Restates an idea from the first sentence.",
+        "Second sentence entirely contradicts the first sentence.",
+        "The two statements are unrelated.",
+        "States an effect of the first sentence."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "First option is wrong because second sentence does not contradict the first sentence. Third option is wrong because two sentences are related. Fourth option is wrong because the second sentence does not repeat the first one.\nHence second option is correct which shows the result of the cause.",
+      "image": ""
+    }
+  ]
+}

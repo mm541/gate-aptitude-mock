@@ -1,0 +1,105 @@
+{
+  "id": "2023-AE-S6",
+  "year": 2023,
+  "session": 6,
+  "branch": "AE",
+  "branch_name": "Aerospace Engineering",
+  "same_session_branches": [
+    "AE",
+    "AG",
+    "BT",
+    "CH",
+    "EY",
+    "GE",
+    "MT",
+    "NM",
+    "PH",
+    "PI",
+    "TF"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/ae_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/AE_ANS_GATE2023.pdf",
+  "fingerprint": "c9edf3fb8a55ac21",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "\u201cYou are delaying the completion of the task. Send _______ contributions at the Q.1\nearliest.\u201d\n(A) you are\n(B) your\nyou\u2019re (C)\n(D) yore",
+      "image": "images/2023-AE-S6/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 References : ______ : : Guidelines : Implement\n(By word meaning)\n(A) Sight\n(B) Site\n(C) Cite\n(D) Plagiarise",
+      "image": "images/2023-AE-S6/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.3 In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\n7\nP S\n5 90\u00b0\n4\n90\u00b0 V\nQ\nT R\n20 (A)\n7\n28 (B)\n5\n9 (C)\n2\n(D) 35\n4",
+      "image": "images/2023-AE-S6/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.4 In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty?\n(A) Every Fields medalist has won a medal in an International Mathematics Olympiad.\n(B) Everyone who has dropped out of college has won the Fields medal.\n(C) All Fields medalists are part-time poets.\n(D) Some Fields medalists have dropped out of college.",
+      "image": "images/2023-AE-S6/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\nP N\nM\nQ\n(A) 3\n(B) 4\n(C) 5\n(D) 6\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-AE-S6/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement \u201cSome human beings are not cruel creatures\u201d is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty?\n(i) All human beings are cruel creatures.\n(ii) Some human beings are cruel creatures.\n(iii) Some creatures that are cruel are human beings.\n(iv) No human beings are cruel creatures.\n(A) only (i)\n(B) only (iii) and (iv)\n(C) only (i) and (ii)\n(D) (i), (ii) and (iii)",
+      "image": "images/2023-AE-S6/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?\n(A) 400\n(B) 600\n(C) 800\n(D) 200",
+      "image": "images/2023-AE-S6/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 Lanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty?\nAccording to the World Bank, the root cause of Sri Lanka\u2019s economic crisis is that (A)\nit does not have enough foreign exchange.\n(B) The World Bank has stated that it will advise the Sri Lankan government about how\nto tackle the root causes of its economic crisis.\n(C) According to the World Bank, Sri Lanka does not yet have an adequate\nmacroeconomic policy framework.\n(D) The World Bank has stated that it will provide Sri Lanka with additional funds for\nessentials such as food, fuel, and medicines.",
+      "image": "images/2023-AE-S6/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc65 4 (\ud835\udc65 \u2212 1) 3 (\ud835\udc65 \u2212 2) 3 Q.9 The coefficient of in the polynomial is equal to _______.\n(A) 33\n\u0336 (B) 3\n(C) 30\n(D) 21",
+      "image": "images/2023-AE-S6/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.10 Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap.\n(A) circle\n(B) regular octagon\n(C) regular pentagon\n(D) rhombus\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2023-AE-S6/q10.png"
+    }
+  ]
+}

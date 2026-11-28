@@ -1,0 +1,97 @@
+{
+  "id": "2022-PE-S7",
+  "year": 2022,
+  "session": 7,
+  "branch": "PE",
+  "branch_name": "Petroleum Engineering",
+  "same_session_branches": [
+    "AR",
+    "ME",
+    "PE"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/pe_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/pe_2022.pdf",
+  "fingerprint": "5f6d6ee1de1adc11",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 After playing _________ hours of tennis, I am feeling _________ tired to walk\nback.\n(A) too / too\n(B) too / two\n(C) two / two\n(D) two / too",
+      "image": "images/2022-PE-S7/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 The average of the monthly salaries of M, N and S is \u20b9 4000. The average of the\nmonthly salaries of N, S and P is \u20b9 5000. The monthly salary of P is \u20b9 6000.\nWhat is the monthly salary of M as a percentage of the monthly salary of P?\n(A) 50%\n(B) 75%\n(C) 100%\n(D) 125%\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.3 A person travelled 80 km in 6 hours. If the person travelled the first part with a\nuniform speed of 10 kmph and the remaining part with a uniform speed of 18\nkmph.\nWhat percentage of the total distance is travelled at a uniform speed\nof 10 kmph?\n(A) 28.25\n(B) 37.25\n(C) 43.75\n(D) 50.00\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.4 Four girls P, Q, R and S are studying languages in a University. P is learning\nFrench and Dutch. Q is learning Chinese and Japanese. R is learning Spanish\nand French. S is learning Dutch and Japanese.\nGiven that: French is easier than Dutch; Chinese is harder than Japanese; Dutch\nis easier than Japanese, and Spanish is easier than French.\nBased on the above information, which girl is learning the most difficult pair of\nlanguages?\n(A) P\n(B) Q\n(C) R\n(D) S\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5\nA block with a trapezoidal cross-section is placed over a block with rectangular\ncross section as shown above.\nWhich one of the following is the correct drawing of the view of the 3D object\nas viewed in the direction indicated by an arrow in the above figure?\n(A)\n(B)\n(C)\n(D)\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Humans are naturally compassionate and honest. In a study using strategically\nplaced wallets that appear \u201clost\u201d, it was found that wallets with money are more\nlikely to be returned than wallets without money. Similarly, wallets that had a key\nand money are more likely to be returned than wallets with the same amount of\nmoney alone. This suggests that the primary reason for this behavior is\ncompassion and empathy.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Wallets with a key are more likely to be returned because people do not care\nabout money\n(B) Wallets with a key are more likely to be returned because people relate to\nsuffering of others\n(C) Wallets used in experiments are more likely to be returned than wallets that are\nreally lost\n(D) Money is always more important than keys\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7\nWhat is the diameter of the largest circle that can be inscribed within the\nrhombus?\n(A) 1\n\u221a2\n(B) 1\n2\u221a2\n(C) \u221a2\n(D) 2\u221a2\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.8 An equilateral triangle, a square and a circle have equal areas.\nWhat is the ratio of the perimeters of the equilateral triangle to square to circle?\n(A) 3\u221a3 \u2236 2 \u2236 \u221a\ud835\udf0b\n(B)\n3 \u221a3 : 2 \u2236 \u221a\ud835\udf0b\n(C)\n3 \u221a3 : 4 \u2236 2\u221a\ud835\udf0b\n(D)\n3 \u221a3 : 2 \u2236 2\u221a\ud835\udf0b\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 Given below are three conclusions drawn based on the following three\nstatements.\nStatement 1: All teachers are professors.\nStatement 2: No professor is a male.\nStatement 3: Some males are engineers.\nConclusion I: No engineer is a professor.\nConclusion II: Some engineers are professors.\nConclusion III: No male is a teacher.\nWhich one of the following options can be logically inferred?\n(A) Only conclusion III is correct\n(B) Only conclusion I and conclusion II are correct\n(C) Only conclusion II and conclusion III are correct\n(D) Only conclusion I and conclusion III are correct\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.10 In a 12-hour clock that runs correctly, how many times do the second, minute,\nand hour hands of the clock coincide, in a 12-hour duration from 3 PM in a day\nto 3 AM the next day?\n(A) 11\n(B) 12\n(C) 144\n(D) 2\nGATE 2022 Petroleum Engineering (PE)",
+      "image": "images/2022-PE-S7/q10.png"
+    }
+  ]
+}

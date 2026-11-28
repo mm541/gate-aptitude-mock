@@ -1,0 +1,97 @@
+{
+  "id": "2020-EE-S5",
+  "year": 2020,
+  "session": 5,
+  "branch": "EE",
+  "branch_name": "Electrical Engineering",
+  "same_session_branches": [
+    "EE",
+    "EY",
+    "TF"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2020/ee_2020.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2020/ee_2020.pdf",
+  "fingerprint": "8a879a305b0aa6b4",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EE-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EE-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "",
+      "image": "images/2020-EE-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "",
+      "image": "images/2020-EE-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "",
+      "image": "images/2020-EE-S5/q10.png"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "2016-ME-S3",
+  "year": 2016,
+  "session": 3,
+  "branch": "ME",
+  "branch_name": "ME",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-me/gate-me-2016-set-3",
+  "fingerprint": "85ce612d18d080a3",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Based on the given statements, select the appropriate option with respect to grammar and usage.\nStatements\ni. The height of Mr. X is 6 feet.\nii. The height of Mr. Y is 5 feet.",
+      "options": [
+        "Mr. X is longer than Mr. Y.",
+        "Mr. X is more elongated than Mr. Y.",
+        "Mr. X is taller than Mr. Y.",
+        "Mr. X is lengthier than Mr. Y."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The students ___________ the teacher on teachers''day for twenty years of dedicated teaching.",
+      "options": [
+        "facilitated",
+        "felicitated",
+        "fantasized",
+        "facillitated"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "After India's cricket world cup victory in 1985, Shrotria who was playing both tennis and cricket till then, decided to concentrate only on cricket. And the rest is history What does the phrase in bold letters mean in this context?",
+      "options": [
+        "history will rest in peace",
+        "rest is recorded in history books",
+        "rest is well known",
+        "rest is archaic"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Given [latex](9\\text{ inches})^{1/2}=(0.25\\text{ yards})^{1/2}[/latex], which one of the following statements is TRUE?",
+      "options": [
+        "3 inches =0.5 yards",
+        "9 inches =1.5 yards",
+        "9 inches =0.25 yards",
+        "81 inches =0.0625 yards"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "S, M, E and F are working in shifts in a team to finish a project. M works with twice the efficiency of others but for half as many days as E worked. S and M have 6 hour shifts in a day, whereas E and F have 12 hours shifts. What is the ratio of contribution of M to contribution of E in the project?",
+      "options": [
+        "01:01",
+        "01:02",
+        "01:04",
+        "02:01"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The Venn diagram shows the preference of the student population for leisure activities.\nFrom the data given,the number of students who like to read books or play sports is______",
+      "options": [
+        "44",
+        "51",
+        "79",
+        "108"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2016-ME-S3/q6_1.jpg"
+      ],
+      "solution": "",
+      "image": "images/2016-ME-S3/q6_1.jpg"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Social science disciplines were in existence in an amorphous form until the colonial period when they were institutionalized. In varying degrees, they were intended to further the colonial interest. In the time of globalization and the economic rise of postcolonial countries like India, conventional ways of knowledge production have become obsolete.\nWhich of the following can be logically inferred from the above statements?\ni. Social science disciplines have become obsolete\nii. Social science disciplines had a pre-colonial origin\niii. Social science disciplines always promote colonialism\nSocial science must maintain disciplinary boundaries",
+      "options": [
+        "(ii) only",
+        "(i) and (iii) only",
+        "(ii) and (iv) only",
+        "(iii) and (iv) only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Two and a quarter hours back, when seen in the mirror, the reflection of the wall clock without number marking seemed to show 1:30. What is the actual current time shown by the clock?",
+      "options": [
+        "08:15",
+        "11:15",
+        "12:15",
+        "12:45"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "M and N starts from same location.M travels 10 km East then 10 km North-East. N travels 5 km South then 4 km South-East.What is the shortest distance (in km) between M and N at the end of their travel?",
+      "options": [
+        "18.6",
+        "22.5",
+        "20.61",
+        "25"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A wire of length 340 mm is to be cut into two parts. One of the parts is to be made into a square and the other into a rectangle where sides are in the ratio of 1:2. What is the length of the side of the square (in mm) such that the combined area of the square and the rectangle is a MINIMUM?",
+      "options": [
+        "30",
+        "40",
+        "120",
+        "180"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "",
+      "image": ""
+    }
+  ]
+}
