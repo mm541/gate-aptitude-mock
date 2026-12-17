@@ -3,7 +3,7 @@
  * Supports both Standard (natural infix) and GATE (TCS iON postfix) input modes.
  */
 
-import { formatCalcNumber, GateCalculatorEngine } from "./calc-engine.js";
+import { formatCalcNumber, GateCalculatorEngine } from "./engine.js";
 
 const CALC_MODE_KEY = "gate_ga_calc_mode_v1";
 

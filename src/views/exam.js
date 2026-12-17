@@ -1,0 +1,487 @@
+/**
+ * Exam and Review view: question display, MCQ/NAT input, palette, scorecard, and solution box.
+ */
+
+import { escapeHtml, formatTime, gradeQuestion, isMtaAnswer, renderRichText, scorePaper } from "../grader.js";
+import { calcIconSvg, themeIconSvg } from "../ui/icons.js";
+
+function getPaletteStatusClass(state, q) {
+  const qno = q.qno;
+  if (state.view === "review") {
+    const g = gradeQuestion(q, state.responses[qno]);
+    if (g.status === "correct") return "rev-correct";
+    if (g.status === "wrong") return "rev-wrong";
+    return "rev-skip";
+  }
+  const hasAns = String(state.responses[qno] ?? "").trim() !== "";
+  const isMarked = state.marked.has(qno);
+  const isVisited = state.visited.has(qno);
+  if (hasAns && isMarked) return "answered-marked";
+  if (isMarked) return "marked";
+  if (hasAns) return "answered";
+  if (isVisited) return "not-answered";
+  return "";
+}
+
+function renderQuestionInput(state, q, isReview, grade) {
+  const qno = q.qno;
+  const userAns = state.responses[qno] ?? "";
+  const qtype = (q.type || "MCQ").toUpperCase();
+  const hasRichOptions = Array.isArray(q.options) && q.options.length > 0;
+  const acceptedList = String(q.answer || "")
+    .toUpperCase()
+    .split(/\s*(?:OR|;|,|\/)\s*/)
+    .filter(Boolean);
+
+  if (qtype === "NAT") {
+    return `
+      <div class="nat-box">
+        <label for="nat-input" style="display:block;font-size:0.8rem;color:var(--muted);font-weight:700;margin-bottom:0.4rem;">
+          NUMERICAL ANSWER (NAT)
+        </label>
+        <input id="nat-input" class="nat-input" type="text" value="${escapeHtml(userAns)}"
+          placeholder="Type or use keypad…" ${isReview ? "readonly" : ""} />
+        ${
+          isReview
+            ? ""
+            : `<div class="nat-keypad">
+                ${["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-", "⌫", "Clear"]
+                  .map((k) => `<button type="button" class="nat-key" data-nat="${k}">${k}</button>`)
+                  .join("")}
+              </div>`
+        }
+      </div>
+    `;
+  }
+
+  const letters = ["A", "B", "C", "D"];
+  if (!hasRichOptions) {
+    return `
+      <div style="font-size:0.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.04em;margin-top:0.45rem;">
+        Select Option
+      </div>
+      <div class="options-grid-compact">
+        ${letters
+          .map((L) => {
+            const isSel = String(userAns).toUpperCase() === L;
+            let cls = isSel ? "selected" : "";
+            if (isReview) {
+              if (acceptedList.includes(L) || isMtaAnswer(q.answer)) cls = "correct";
+              else if (isSel && grade.status === "wrong") cls = "wrong";
+            }
+            return `<button type="button" class="opt-btn compact ${cls}" data-opt="${L}" ${isReview ? "disabled" : ""}>
+              <span class="opt-letter">${L}</span> Option ${L}
+            </button>`;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  return `
+    <div class="options-list">
+      ${letters
+        .map((L, idx) => {
+          const optText = q.options[idx] ?? "";
+          const optImgs = (q.option_images && q.option_images[idx]) || [];
+          const isSel = String(userAns).toUpperCase() === L;
+          let cls = isSel ? "selected" : "";
+          if (isReview) {
+            if (acceptedList.includes(L) || isMtaAnswer(q.answer)) cls = "correct";
+            else if (isSel && grade.status === "wrong") cls = "wrong";
+          }
+          return `
+            <button type="button" class="opt-btn ${cls}" data-opt="${L}" ${isReview ? "disabled" : ""}>
+              <span class="opt-letter">${L}</span>
+              <div class="opt-content">
+                ${renderRichText(optText)}
+                ${optImgs.map((src) => `<img src="./data/${escapeHtml(src)}" alt="Option ${L}" />`).join("")}
+              </div>
+            </button>
+          `;
+        })
+        .join("")}
+    </div>
+  `;
+}
+
+export function renderExamOrReview(appEl, state, actions) {
+  const paper = state.activePaper;
+  const questions = paper.questions;
+  const q = questions[state.currentIdx];
+  const isReview = state.view === "review";
+  const negMark = q.type === "NAT" ? "0" : q.marks === 2 ? "−0.67" : "−0.33";
+  const grade = isReview ? gradeQuestion(q, state.responses[q.qno]) : null;
+  const origPaperId = q.origPaperId || paper.id;
+  const origQno = q.origQno || q.qno;
+  const isBookmarked = Boolean(state.progress.bookmarks[`${origPaperId}:${origQno}`]);
+  const summary = isReview ? scorePaper(paper, state.responses) : null;
+  const nextUnsolved = isReview ? actions.getNextRecommendedPaper(paper.id) : null;
+
+  const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
+  const timerText = formatTime(isReview ? state.elapsedSec : isTimed ? state.timeLeftSec : state.elapsedSec);
+
+  const searchQuery = encodeURIComponent(
+    `site:gateoverflow.in GATE ${q.origYear || paper.year} ${q.origBranch || paper.branch} General Aptitude Q${origQno}`
+  );
+
+  let cntAns = 0, cntNotAns = 0, cntMarked = 0, cntNotVis = 0;
+  let cntRevCorr = 0, cntRevWrong = 0, cntRevSkip = 0;
+  for (const item of questions) {
+    const cls = getPaletteStatusClass(state, item);
+    if (isReview) {
+      if (cls === "rev-correct") cntRevCorr++;
+      else if (cls === "rev-wrong") cntRevWrong++;
+      else cntRevSkip++;
+    } else {
+      if (cls === "answered") cntAns++;
+      else if (cls === "not-answered") cntNotAns++;
+      else if (cls === "marked" || cls === "answered-marked") cntMarked++;
+      else cntNotVis++;
+    }
+  }
+
+  const scorePct = summary ? Math.max(0, Math.min(100, Math.round((summary.totalScore / summary.maxMarks) * 100))) : 0;
+  const avgPerQ = questions.length ? Math.round(state.elapsedSec / questions.length) : 0;
+
+  appEl.innerHTML = `
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="btn-back" class="btn btn-ghost-dark btn-sm" type="button">← Papers</button>
+        <span class="paper-pill">${escapeHtml(paper.id)} • ${questions.length} Qs</span>
+      </div>
+      <div class="topbar-right">
+        <div id="exam-timer-wrap" class="timer-wrap ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : !isReview && isTimed && state.timeLeftSec <= 180 ? "warning" : ""}">
+          <span style="font-size:0.72rem;color:#94a3b8;font-weight:700;">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
+          <span id="exam-timer" class="timer-badge">${timerText}</span>
+        </div>
+        ${
+          !isReview
+            ? `<button id="btn-pause" class="btn btn-ghost-dark btn-sm" type="button">${state.paused ? "Resume" : "Pause"}</button>`
+            : ""
+        }
+        <button id="btn-calc" class="btn btn-ghost-dark btn-sm" type="button">${calcIconSvg()} Calculator</button>
+        <button id="btn-theme" class="btn btn-ghost-dark btn-sm btn-icon" type="button" title="Toggle theme">${themeIconSvg(state.theme)}</button>
+        ${
+          isReview
+            ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
+            : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
+        }
+      </div>
+    </header>
+
+    ${
+      isReview && summary
+        ? `
+      <div class="score-banner">
+        <div class="score-top">
+          <div class="score-ring-wrap">
+            <div class="score-ring" style="--pct:${scorePct}">
+              <div class="score-ring-inner">${scorePct}%</div>
+            </div>
+            <div>
+              <div style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);font-weight:700;">Review Summary</div>
+              <div style="font-size:1.15rem;font-weight:800;">${escapeHtml(paper.id)} — ${escapeHtml(paper.branch_name || paper.branch)}</div>
+            </div>
+          </div>
+          <div class="score-metrics">
+            <div class="score-metric"><strong>${summary.totalScore} / ${summary.maxMarks}</strong><span>Score</span></div>
+            <div class="score-metric"><strong style="color:var(--success)">${summary.correct}</strong><span>Correct</span></div>
+            <div class="score-metric"><strong style="color:var(--danger)">${summary.wrong}</strong><span>Wrong</span></div>
+            <div class="score-metric"><strong>${summary.unattempted}</strong><span>Skipped</span></div>
+            <div class="score-metric"><strong>${formatTime(avgPerQ)}</strong><span>Avg / Q</span></div>
+          </div>
+          ${
+            nextUnsolved
+              ? `<button id="btn-next-paper" class="btn btn-success btn-sm" type="button">Next: ${escapeHtml(nextUnsolved.id)} →</button>`
+              : ""
+          }
+        </div>
+        <div class="breakdown-strip">
+          ${questions
+            .map((item, idx) => {
+              const g = gradeQuestion(item, state.responses[item.qno]);
+              const icon = g.status === "correct" ? "✓" : g.status === "wrong" ? "✕" : "–";
+              const t = state.qTimes[item.qno] || 0;
+              return `
+              <button type="button" class="bd-chip ${g.status} ${idx === state.currentIdx ? "active" : ""}" data-jump="${idx}">
+                <strong class="mono">Q${idx + 1}</strong>
+                <span>${icon}</span>
+                <span class="mono" style="color:var(--muted)">${formatTime(t)}</span>
+              </button>`;
+            })
+            .join("")}
+        </div>
+      </div>
+    `
+        : ""
+    }
+
+    <div class="exam-layout">
+      <section class="q-panel">
+        <div class="q-progress-strip">
+          <div style="width:${((state.currentIdx + 1) / questions.length) * 100}%"></div>
+        </div>
+
+        <div class="q-header">
+          <div class="q-header-left">
+            <strong>Question ${state.currentIdx + 1} of ${questions.length}</strong>
+            <span class="badge badge-primary">${escapeHtml(q.type || "MCQ")}</span>
+            <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
+            ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
+            ${q.origPaperId ? `<span class="badge badge-neutral">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
+          </div>
+          <div class="q-header-right">
+            <span class="q-time-chip" title="Time spent on this question">
+              Q time: <span id="q-time-live">${formatTime(state.qTimes[q.qno] || 0)}</span>
+            </span>
+            <button id="btn-bookmark" class="bm-btn ${isBookmarked ? "active" : ""}" type="button">
+              ${isBookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            </button>
+          </div>
+        </div>
+
+        <div class="q-body">
+          ${
+            !isReview && state.paused
+              ? `
+            <div class="pause-overlay">
+              <div style="font-size:1.3rem;font-weight:800;">Test Paused</div>
+              <p style="margin:0;color:#cbd5e1;max-width:340px;">The timer is paused and the question is hidden. Click below when you're ready to resume.</p>
+              <button id="btn-resume-curtain" class="btn btn-success btn-lg" type="button">Resume Test</button>
+            </div>
+          `
+              : ""
+          }
+
+          ${
+            q.image && (!q.options || q.options.length === 0)
+              ? `<div class="q-image-wrap">
+                  <img class="q-image" src="./data/${escapeHtml(q.image)}" alt="Question ${q.qno}" data-zoom="./data/${escapeHtml(q.image)}" />
+                  <div class="zoom-hint">Click image to enlarge</div>
+                </div>`
+              : `
+                <div class="q-text">${renderRichText(q.text)}</div>
+                ${(q.images || [])
+                  .map(
+                    (src) => `
+                  <div class="q-image-wrap">
+                    <img class="q-image" src="./data/${escapeHtml(src)}" alt="Question diagram" data-zoom="./data/${escapeHtml(src)}" />
+                    <div class="zoom-hint">Click image to enlarge</div>
+                  </div>`
+                  )
+                  .join("")}
+              `
+          }
+
+          ${renderQuestionInput(state, q, isReview, grade)}
+
+          ${
+            isReview && grade
+              ? `
+            <div class="review-box ${grade.status === "correct" ? "correct" : grade.status === "wrong" ? "wrong" : ""}">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+                <div>
+                  <strong>${
+                    grade.mta
+                      ? "Marks To All (MTA)"
+                      : grade.status === "correct"
+                        ? "Correct ✓"
+                        : grade.status === "wrong"
+                          ? "Incorrect ✕"
+                          : "Unattempted"
+                  }</strong>
+                  • Official Key: <strong class="mono">${escapeHtml(q.answer)}</strong>
+                  ${state.responses[q.qno] ? ` • Your Answer: <strong class="mono">${escapeHtml(state.responses[q.qno])}</strong>` : ""}
+                  • Marks: <strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
+                </div>
+                <a class="review-link" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
+                  Discuss on GATE Overflow ↗
+                </a>
+              </div>
+              ${
+                q.solution
+                  ? `<div class="solution-text"><strong>Solution:</strong><br/>${renderRichText(q.solution)}</div>`
+                  : ""
+              }
+            </div>
+          `
+              : ""
+          }
+        </div>
+
+        <div class="q-footer">
+          <div class="q-footer-group">
+            ${
+              isReview
+                ? ""
+                : `<button id="btn-mark-next" class="btn btn-review" type="button">Mark for Review & Next</button>
+                   <button id="btn-clear" class="btn" type="button">Clear</button>`
+            }
+          </div>
+          <div class="q-footer-group">
+            <button id="btn-prev" class="btn" type="button" ${state.currentIdx === 0 ? "disabled" : ""}>← Previous</button>
+            <button id="btn-next" class="btn btn-primary" type="button">
+              ${state.currentIdx === questions.length - 1 ? (isReview ? "Back to Dashboard" : "Save") : isReview ? "Next →" : "Save & Next →"}
+            </button>
+          </div>
+        </div>
+
+        <div class="shortcut-bar">
+          ${
+            !isReview
+              ? `<span><span class="kbd">A</span>–<span class="kbd">D</span> Select</span>
+                 <span><span class="kbd">M</span> Mark</span>`
+              : ""
+          }
+          <span><span class="kbd">←</span> <span class="kbd">→</span> Navigate</span>
+          <span><span class="kbd">C</span> Calculator</span>
+          <span><span class="kbd">B</span> Bookmark</span>
+        </div>
+      </section>
+
+      <aside class="palette-card">
+        <div class="palette-header">
+          <h2 class="palette-title">Question Palette</h2>
+          <span class="badge badge-neutral mono">${state.currentIdx + 1}/${questions.length}</span>
+        </div>
+        <div class="palette-grid">
+          ${questions
+            .map(
+              (item, idx) => `
+            <button type="button" class="pal-btn ${getPaletteStatusClass(state, item)} ${idx === state.currentIdx ? "current" : ""}" data-jump="${idx}">
+              ${idx + 1}
+            </button>`
+            )
+            .join("")}
+        </div>
+        <div class="legend">
+          ${
+            isReview
+              ? `
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Correct</span><span class="legend-count">${cntRevCorr}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Wrong</span><span class="legend-count">${cntRevWrong}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
+          `
+              : `
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Answered</span><span class="legend-count">${cntAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Unanswered</span><span class="legend-count">${cntNotAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--review-soft);border-color:var(--review-border);border-radius:50%;"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
+          `
+          }
+        </div>
+        ${
+          !isReview
+            ? `<div class="palette-submit-wrap">
+                <button id="btn-submit-side" class="btn btn-success" style="width:100%;" type="button">Submit Test</button>
+              </div>`
+            : ""
+        }
+      </aside>
+    </div>
+  `;
+
+  appEl.querySelector("#btn-back")?.addEventListener("click", () => {
+    if (!isReview) {
+      actions.promptLeaveExam();
+      return;
+    }
+    actions.exitReview();
+  });
+
+  appEl.querySelector("#btn-theme")?.addEventListener("click", actions.toggleTheme);
+  appEl.querySelector("#btn-calc")?.addEventListener("click", actions.toggleCalc);
+  appEl.querySelector("#btn-submit")?.addEventListener("click", actions.promptSubmitExam);
+  appEl.querySelector("#btn-submit-side")?.addEventListener("click", actions.promptSubmitExam);
+  appEl.querySelector("#btn-pause")?.addEventListener("click", () => {
+    state.paused = !state.paused;
+    actions.render();
+  });
+  appEl.querySelector("#btn-resume-curtain")?.addEventListener("click", () => {
+    state.paused = false;
+    actions.render();
+  });
+  appEl.querySelector("#btn-retake")?.addEventListener("click", () => {
+    if (state.isMistakeDrill) actions.startMistakeDrill();
+    else actions.startPaper(paper, "exam");
+  });
+  appEl.querySelector("#btn-next-paper")?.addEventListener("click", () => {
+    if (nextUnsolved) actions.startPaper(nextUnsolved, "exam");
+  });
+  appEl.querySelector("#btn-bookmark")?.addEventListener("click", () => actions.toggleBookmark(origPaperId, origQno));
+
+  appEl.querySelectorAll("[data-zoom]").forEach((img) =>
+    img.addEventListener("click", () => actions.openZoom(img.dataset.zoom))
+  );
+
+  appEl.querySelectorAll("[data-opt]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      state.responses[q.qno] = btn.dataset.opt;
+      actions.render();
+    })
+  );
+
+  const natInput = appEl.querySelector("#nat-input");
+  if (natInput && !isReview) {
+    natInput.addEventListener("input", () => {
+      state.responses[q.qno] = natInput.value;
+    });
+    appEl.querySelectorAll("[data-nat]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const k = btn.dataset.nat;
+        let cur = String(state.responses[q.qno] ?? "");
+        if (k === "Clear") cur = "";
+        else if (k === "⌫") cur = cur.slice(0, -1);
+        else if (k === "-") cur = cur.startsWith("-") ? cur.slice(1) : "-" + cur;
+        else if (k === "." && cur.includes(".")) return;
+        else cur += k;
+        state.responses[q.qno] = cur;
+        natInput.value = cur;
+      })
+    );
+  }
+
+  appEl.querySelector("#btn-clear")?.addEventListener("click", () => {
+    delete state.responses[q.qno];
+    state.marked.delete(q.qno);
+    actions.render();
+  });
+
+  appEl.querySelector("#btn-mark-next")?.addEventListener("click", () => {
+    state.marked.add(q.qno);
+    if (state.currentIdx < questions.length - 1) {
+      state.currentIdx += 1;
+      state.visited.add(questions[state.currentIdx].qno);
+    }
+    actions.render();
+  });
+
+  appEl.querySelector("#btn-prev")?.addEventListener("click", () => {
+    if (state.currentIdx > 0) {
+      state.currentIdx -= 1;
+      state.visited.add(questions[state.currentIdx].qno);
+      actions.render();
+    }
+  });
+
+  appEl.querySelector("#btn-next")?.addEventListener("click", () => {
+    if (state.currentIdx < questions.length - 1) {
+      state.currentIdx += 1;
+      state.visited.add(questions[state.currentIdx].qno);
+      actions.render();
+    } else if (isReview) {
+      actions.exitReview();
+    } else {
+      actions.render();
+    }
+  });
+
+  appEl.querySelectorAll("[data-jump]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      state.currentIdx = Number(btn.dataset.jump);
+      state.visited.add(questions[state.currentIdx].qno);
+      actions.render();
+    })
+  );
+}
