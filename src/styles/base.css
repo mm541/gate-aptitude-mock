@@ -76,8 +76,11 @@
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.68), 0 4px 16px rgba(0, 0, 0, 0.45);
   --select-option-bg: #15171d;
 
-  /* Motion, Radii & Fonts */
+  /* Motion, Layout, Radii & Fonts */
+  --page-max: 1680px;
+  --page-gutter: clamp(1rem, 2.4vw, 2.5rem);
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --dur: 150ms;
   --radius-card: 18px;
   --radius-md: 12px;
@@ -194,6 +197,81 @@ html, body {
 }
 
 /* Restrained Motion Keyframes */
+@keyframes ambientBreath {
+  0%, 100% {
+    opacity: 0.85;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(0, -10px, 0) scale(1.03);
+  }
+}
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardStagger {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideInNext {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInPrev {
+  from {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ringDraw {
+  from {
+    stroke-dashoffset: 169.646;
+  }
+  to {
+    stroke-dashoffset: var(--ring-offset, 0);
+  }
+}
+
 @keyframes dialogIn {
   from {
     opacity: 0;
@@ -208,7 +286,7 @@ html, body {
 @keyframes stageIn {
   from {
     opacity: 0;
-    transform: translateY(3px);
+    transform: translateY(4px);
   }
   to {
     opacity: 1;
@@ -287,7 +365,9 @@ html, body {
 }
 
 body {
+  position: relative;
   margin: 0;
+  min-height: 100dvh;
   font-family: var(--font-sans);
   background-color: var(--bg);
   background-image: var(--bg-ambient);
@@ -296,7 +376,31 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+  transition: background-color 200ms var(--ease-out-expo), color 200ms var(--ease-out-expo);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10% -10% auto -10%;
+  height: 55vh;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 52% 65% at 22% 10%, rgba(165, 175, 255, 0.06), transparent 72%),
+    radial-gradient(ellipse 46% 58% at 82% 6%, rgba(110, 231, 183, 0.03), transparent 70%);
+  animation: ambientBreath 18s ease-in-out infinite;
+}
+
+[data-theme="light"] body::before {
+  opacity: 0.45;
+}
+
+#app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
 
 button, input, select {
@@ -370,14 +474,15 @@ label:focus-within {
   background: var(--topbar-bg);
   color: var(--text);
   border-bottom: 1px solid var(--topbar-border);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
 }
 
 .topbar-inner {
-  max-width: 1200px;
+  width: 100%;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 0.62rem 1.25rem;
+  padding: 0.65rem var(--page-gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -414,9 +519,21 @@ label:focus-within {
 }
 
 .hud-progress-fill {
+  position: relative;
   height: 100%;
   background: linear-gradient(90deg, var(--primary-accent), var(--success));
-  transition: width 240ms var(--ease);
+  transition: width 320ms var(--ease-out-expo);
+}
+
+.hud-progress-fill::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45));
+  pointer-events: none;
 }
 
 .brand-wrap {
@@ -791,14 +908,14 @@ label:focus-within {
 }
 
 /* ==========================================================================
-   Zoom Lightbox
+   Zoom Lightbox (Smooth Open & Close Fade)
    ========================================================================== */
 .zoom-modal {
   position: fixed;
   inset: 0;
   background: var(--overlay-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   z-index: 80;
   display: flex;
   flex-direction: column;
@@ -807,6 +924,16 @@ label:focus-within {
   gap: 0.75rem;
   padding: 1.5rem;
   cursor: zoom-out;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 210ms var(--ease-out-expo), visibility 210ms var(--ease-out-expo);
+}
+
+.zoom-modal.hidden {
+  display: flex !important;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .zoom-toolbar {
@@ -846,8 +973,12 @@ label:focus-within {
   border-radius: 12px;
   padding: 10px;
   box-shadow: var(--shadow-lg);
-  transition: filter var(--dur) var(--ease);
-  animation: dialogIn 150ms var(--ease);
+  transform: scale(1);
+  transition: filter var(--dur) var(--ease), transform 220ms var(--ease-out-expo);
+}
+
+.zoom-modal.hidden img {
+  transform: scale(0.95);
 }
 
 .zoom-modal img.dark-paper {
@@ -855,19 +986,29 @@ label:focus-within {
 }
 
 /* ==========================================================================
-   Machined In-app Dialog Modal
+   Machined In-app Dialog Modal (Smooth Open & Close Fade)
    ========================================================================== */
 .dialog-overlay {
   position: fixed;
   inset: 0;
   background: var(--overlay-bg);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   z-index: 90;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 1rem;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 210ms var(--ease-out-expo), visibility 210ms var(--ease-out-expo);
+}
+
+.dialog-overlay.hidden {
+  display: flex !important;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .dialog-card {
@@ -879,7 +1020,13 @@ label:focus-within {
   border-radius: var(--radius-card);
   padding: 1.35rem 1.45rem;
   box-shadow: var(--card-specular), var(--shadow-lg);
-  animation: dialogIn 150ms var(--ease);
+  transform: scale(1) translateY(0);
+  transition: transform 220ms var(--ease-out-expo), opacity 200ms var(--ease-out-expo);
+}
+
+.dialog-overlay.hidden .dialog-card {
+  transform: scale(0.96) translateY(8px);
+  opacity: 0;
 }
 
 .dialog-title {
@@ -931,4 +1078,12 @@ label:focus-within {
   display: flex;
   justify-content: flex-end;
   gap: 0.55rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

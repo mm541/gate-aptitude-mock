@@ -21,7 +21,9 @@ import {
   zoomInIconSvg,
 } from "../ui/icons.js";
 
-let lastRenderedQKey = null;
+let lastRenderedPaperId = null;
+let lastRenderedView = null;
+let lastRenderedIdx = null;
 
 function getPaletteStatusClass(state, q) {
   const qno = q.qno;
@@ -168,9 +170,20 @@ export function renderExamOrReview(appEl, state, actions) {
   const nextUnsolved = isReview ? actions.getNextRecommendedPaper(paper.id) : null;
   const useDarkPaper = state.theme === "dark" && state.darkPaper;
 
-  const qKey = `${paper.id}:${state.view}:${state.currentIdx}`;
-  const animateStage = qKey !== lastRenderedQKey;
-  lastRenderedQKey = qKey;
+  const isViewEnter = appEl.dataset.view !== state.view || paper.id !== lastRenderedPaperId;
+  appEl.dataset.view = state.view;
+
+  let stageAnimClass = "";
+  if (isViewEnter || lastRenderedView !== state.view) {
+    stageAnimClass = "q-enter-fade";
+  } else if (state.currentIdx > lastRenderedIdx) {
+    stageAnimClass = "q-enter-next";
+  } else if (state.currentIdx < lastRenderedIdx) {
+    stageAnimClass = "q-enter-prev";
+  }
+  lastRenderedPaperId = paper.id;
+  lastRenderedView = state.view;
+  lastRenderedIdx = state.currentIdx;
 
   const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
   const timerText = formatTime(isReview ? state.elapsedSec : isTimed ? state.timeLeftSec : state.elapsedSec);
@@ -252,7 +265,7 @@ export function renderExamOrReview(appEl, state, actions) {
     ${
       isReview && summary
         ? `
-      <div class="score-banner card-sheen">
+      <div class="score-banner card-sheen ${isViewEnter ? "view-enter" : ""}">
         <div class="score-top">
           <div class="score-ring-wrap">
             <div class="score-svg-wrap">
@@ -260,7 +273,7 @@ export function renderExamOrReview(appEl, state, actions) {
                 <circle class="score-svg-track" cx="34" cy="34" r="27"></circle>
                 <circle class="score-svg-fill" cx="34" cy="34" r="27"
                   stroke-dasharray="${ringCircumference}"
-                  stroke-dashoffset="${ringOffset.toFixed(2)}"></circle>
+                  style="--ring-offset:${ringOffset.toFixed(2)};"></circle>
               </svg>
               <div class="score-svg-label">${scorePct}%</div>
             </div>
@@ -303,7 +316,7 @@ export function renderExamOrReview(appEl, state, actions) {
         : ""
     }
 
-    <div class="exam-layout">
+    <div class="exam-layout ${isReview ? "is-review" : ""}">
       <section class="q-panel card-sheen">
         <div class="q-header">
           <div class="q-header-left">
@@ -324,7 +337,7 @@ export function renderExamOrReview(appEl, state, actions) {
           </div>
         </div>
 
-        <div class="q-body ${animateStage ? "q-enter" : ""}">
+        <div class="q-body ${stageAnimClass}">
           ${
             !isReview && state.paused
               ? `
@@ -474,6 +487,11 @@ export function renderExamOrReview(appEl, state, actions) {
             <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--control-bg);border-color:var(--control-border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
           `
           }
+        </div>
+
+        <div class="palette-meta-footer">
+          <span>${escapeHtml(paper.branch_name || paper.branch || "Mixed")}</span>
+          <span class="mono">${palettePct}% ${isReview ? "correct" : "answered"}</span>
         </div>
 
         ${

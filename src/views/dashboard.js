@@ -66,6 +66,8 @@ export function renderDashboard(appEl, state, actions) {
 
   const unsolvedPool = state.catalog.filter((p) => !state.progress.attempts[p.id]);
   const isCustomTimer = !PRESET_TIMERS.includes(state.timerMinutes);
+  const isViewEnter = appEl.dataset.view !== "dashboard";
+  appEl.dataset.view = "dashboard";
 
   appEl.innerHTML = `
     <header class="topbar">
@@ -89,11 +91,11 @@ export function renderDashboard(appEl, state, actions) {
       <div class="hud-progress"><div class="hud-progress-fill" style="width:${pctDone}%"></div></div>
     </header>
 
-    <main class="container">
+    <main class="container ${isViewEnter ? "dash-enter" : ""}">
       ${
         nextPaper
           ? `
-        <section class="hero-card card-sheen">
+        <section class="hero-card card-sheen stagger-card" style="--stagger:0;">
           <div class="hero-left">
             <div class="kicker">${sparkIconSvg()} Recommended Today</div>
             <h1 class="hero-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
@@ -146,25 +148,25 @@ export function renderDashboard(appEl, state, actions) {
       }
 
       <section class="stats-grid">
-        <div class="stat-card">
+        <div class="stat-card stagger-card" style="--stagger:1;">
           <div class="kicker">${checkCircleIconSvg()} Papers Solved</div>
           <div class="stat-value mono">${solvedCount} <span class="stat-denom">/ ${totalPapers}</span></div>
           <div class="stat-meter"><div class="stat-meter-fill emerald" style="width:${pctDone}%"></div></div>
           <div class="stat-sub">${totalPapers - solvedCount} unspoiled sets remaining</div>
         </div>
-        <div class="stat-card">
+        <div class="stat-card stagger-card" style="--stagger:2;">
           <div class="kicker">${targetIconSvg()} Average Score</div>
           <div class="stat-value mono">${avgScore} <span class="stat-denom">/ 15</span></div>
           <div class="stat-meter"><div class="stat-meter-fill" style="width:${avgPct}%"></div></div>
           <div class="stat-sub">Official GATE negative marking</div>
         </div>
-        <div class="stat-card">
+        <div class="stat-card stagger-card" style="--stagger:3;">
           <div class="kicker">${activityIconSvg()} Overall Accuracy</div>
           <div class="stat-value mono">${accuracy}</div>
           <div class="stat-meter"><div class="stat-meter-fill emerald" style="width:${accPct}%"></div></div>
           <div class="stat-sub">${totalCorrect} correct of ${totalAttempted} attempted</div>
         </div>
-        <div class="stat-card">
+        <div class="stat-card stagger-card" style="--stagger:4;">
           <div class="kicker">${flameIconSvg()} Streak & Drills</div>
           <div class="stat-value mono">${streak} <span class="stat-denom">day${streak === 1 ? "" : "s"}</span></div>
           <div class="stat-sub">
@@ -177,7 +179,7 @@ export function renderDashboard(appEl, state, actions) {
         </div>
       </section>
 
-      <div class="toolbar">
+      <div class="toolbar stagger-card" style="--stagger:5;">
         <div class="seg-track" role="tablist" aria-label="Paper status filter">
           <button type="button" class="seg-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
           <button type="button" class="seg-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${totalPapers - solvedCount})</button>
@@ -226,12 +228,13 @@ export function renderDashboard(appEl, state, actions) {
           filtered.length === 0
             ? `<div class="empty-state">No papers match your current filters. Clear search or reset filters above.</div>`
             : filtered
-                .map((p) => {
+                .map((p, idx) => {
                   const att = state.progress.attempts[p.id];
                   const sourceTag = p.source === "official_pdf" ? "Official PDF" : "Archive";
                   const scorePct = att ? Math.max(0, Math.min(100, (att.totalScore / att.maxMarks) * 100)) : 0;
+                  const staggerIdx = idx < 12 ? 6 + idx : 18;
                   return `
-                  <article class="paper-card ${att ? "solved" : ""}">
+                  <article class="paper-card ${att ? "solved" : ""} stagger-card" style="--stagger:${staggerIdx};">
                     <div>
                       <div class="paper-top">
                         <div>

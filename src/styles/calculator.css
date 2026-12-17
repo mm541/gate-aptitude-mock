@@ -16,7 +16,18 @@
   z-index: 60;
   overflow: hidden;
   user-select: none;
-  animation: dialogIn 140ms var(--ease);
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  transition: opacity 200ms var(--ease-out-expo), transform 200ms var(--ease-out-expo), visibility 200ms var(--ease-out-expo);
+}
+
+.calc-modal.hidden {
+  display: block !important;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px) scale(0.97);
 }
 
 .calc-grip {

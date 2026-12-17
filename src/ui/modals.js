@@ -1,5 +1,5 @@
 /**
- * Image zoom lightbox and reusable confirmation/input dialog modals.
+ * Image zoom lightbox, toast notifications, and reusable confirmation/input dialog modals.
  */
 
 export function initModals() {
@@ -11,6 +11,7 @@ export function initModals() {
   const dialogCard = document.getElementById("dialog-card");
   const toastRack = document.getElementById("toast-rack");
   let onZoomPaperToggle = null;
+  let dialogClearTimer = null;
 
   function showToast(message) {
     if (!toastRack) return;
@@ -24,8 +25,9 @@ export function initModals() {
     toastRack.appendChild(pill);
     setTimeout(() => {
       pill.style.opacity = "0";
-      pill.style.transition = "opacity 160ms ease";
-      setTimeout(() => pill.remove(), 170);
+      pill.style.transform = "translateY(6px)";
+      pill.style.transition = "opacity 180ms ease, transform 180ms ease";
+      setTimeout(() => pill.remove(), 190);
     }, 2200);
   }
 
@@ -51,10 +53,16 @@ export function initModals() {
 
   function closeDialog() {
     dialogOverlay.classList.add("hidden");
-    dialogCard.innerHTML = "";
+    clearTimeout(dialogClearTimer);
+    dialogClearTimer = setTimeout(() => {
+      if (dialogOverlay.classList.contains("hidden")) {
+        dialogCard.innerHTML = "";
+      }
+    }, 220);
   }
 
   function showDialog({ title, bodyHtml, actions }) {
+    clearTimeout(dialogClearTimer);
     dialogCard.innerHTML = `
       <h3 class="dialog-title">${title}</h3>
       <div class="dialog-body">${bodyHtml}</div>
