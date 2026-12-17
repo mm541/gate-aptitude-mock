@@ -1,5 +1,5 @@
 /**
- * Exam and Review view: question stage, MCQ/NAT input, action dock, palette sheet, and scorecard.
+ * Exam and Review view: question stage, MCQ/NAT input, action dock, palette sheet, and SVG scorecard.
  */
 
 import { escapeHtml, formatTime, gradeQuestion, isMtaAnswer, renderRichText, scorePaper } from "../grader.js";
@@ -8,8 +8,8 @@ import {
   arrowRightIconSvg,
   bookmarkIconSvg,
   calcIconSvg,
+  checkIconSvg,
   closeIconSvg,
-  contrastIconSvg,
   eraserIconSvg,
   externalLinkIconSvg,
   flagIconSvg,
@@ -17,8 +17,11 @@ import {
   pauseIconSvg,
   playIconSvg,
   themeIconSvg,
+  xIconSvg,
   zoomInIconSvg,
 } from "../ui/icons.js";
+
+let lastRenderedQKey = null;
 
 function getPaletteStatusClass(state, q) {
   const qno = q.qno;
@@ -99,9 +102,17 @@ function renderQuestionInput(state, q, isReview, grade, useDarkPaper) {
           const optImgs = (q.option_images && q.option_images[idx]) || [];
           const isSel = String(userAns).toUpperCase() === L;
           let cls = isSel ? "selected" : "";
+          let statusTag = "";
           if (isReview) {
-            if (acceptedList.includes(L) || isMtaAnswer(q.answer)) cls = "correct";
-            else if (isSel && grade.status === "wrong") cls = "wrong";
+            if (acceptedList.includes(L) || isMtaAnswer(q.answer)) {
+              cls = "correct";
+              statusTag = `<span class="opt-status-tag correct">${checkIconSvg()} Correct</span>`;
+            } else if (isSel && grade.status === "wrong") {
+              cls = "wrong";
+              statusTag = `<span class="opt-status-tag wrong">${xIconSvg()} Your Pick</span>`;
+            }
+          } else if (isSel) {
+            statusTag = `<span class="opt-status-tag selected">${checkIconSvg()}</span>`;
           }
           return `
             <button type="button" class="opt-btn ${cls}" data-opt="${L}" ${isReview ? "disabled" : ""}>
@@ -115,6 +126,7 @@ function renderQuestionInput(state, q, isReview, grade, useDarkPaper) {
                   )
                   .join("")}
               </div>
+              ${statusTag}
             </button>
           `;
         })
@@ -130,8 +142,9 @@ function renderPaperImage(src, alt, useDarkPaper, isDarkTheme) {
         <span class="zoom-hint">${zoomInIconSvg()} Click image to enlarge</span>
         ${
           isDarkTheme
-            ? `<button type="button" class="paper-toggle-btn" data-toggle-dark-paper title="Toggle low-glare dark paper for scanned PDFs">
-                ${contrastIconSvg()} ${useDarkPaper ? "Original Paper" : "Dark Paper"}
+            ? `<button type="button" class="paper-toggle-btn" data-toggle-dark-paper title="Toggle low-glare dark paper for scanned PDFs" aria-pressed="${useDarkPaper ? "true" : "false"}">
+                <span>Dark Paper</span>
+                <span class="switch-pill ${useDarkPaper ? "on" : ""}"><span class="switch-thumb"></span></span>
               </button>`
             : ""
         }
@@ -155,6 +168,10 @@ export function renderExamOrReview(appEl, state, actions) {
   const nextUnsolved = isReview ? actions.getNextRecommendedPaper(paper.id) : null;
   const useDarkPaper = state.theme === "dark" && state.darkPaper;
 
+  const qKey = `${paper.id}:${state.view}:${state.currentIdx}`;
+  const animateStage = qKey !== lastRenderedQKey;
+  lastRenderedQKey = qKey;
+
   const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
   const timerText = formatTime(isReview ? state.elapsedSec : isTimed ? state.timeLeftSec : state.elapsedSec);
   const hudPct = questions.length ? ((state.currentIdx + 1) / questions.length) * 100 : 0;
@@ -172,15 +189,26 @@ export function renderExamOrReview(appEl, state, actions) {
       else if (cls === "rev-wrong") cntRevWrong++;
       else cntRevSkip++;
     } else {
-      if (cls === "answered") cntAns++;
+      if (cls === "answered" || cls === "answered-marked") cntAns++;
       else if (cls === "not-answered") cntNotAns++;
-      else if (cls === "marked" || cls === "answered-marked") cntMarked++;
-      else cntNotVis++;
+      if (cls === "marked" || cls === "answered-marked") cntMarked++;
+      else if (cls === "") cntNotVis++;
     }
   }
 
+  const palettePct = questions.length
+    ? Math.round(((isReview ? cntRevCorr : cntAns) / questions.length) * 100)
+    : 0;
+
   const scorePct = summary ? Math.max(0, Math.min(100, Math.round((summary.totalScore / summary.maxMarks) * 100))) : 0;
+  const ringCircumference = 169.646; // 2 * pi * 27
+  const ringOffset = ringCircumference * (1 - scorePct / 100);
   const avgPerQ = questions.length ? Math.round(state.elapsedSec / questions.length) : 0;
+  const revAttempted = summary ? summary.correct + summary.wrong : 0;
+  const revAccuracy = revAttempted ? `${Math.round((summary.correct / revAttempted) * 100)}%` : "—";
+
+  const curAnswered = String(state.responses[q.qno] ?? "").trim() !== "";
+  const curMarked = state.marked.has(q.qno);
 
   appEl.innerHTML = `
     <header class="topbar">
@@ -192,7 +220,7 @@ export function renderExamOrReview(appEl, state, actions) {
 
         <div class="topbar-center">
           <span class="paper-pill mono">
-            ${isReview ? `Review · ${summary.totalScore} / ${summary.maxMarks}` : `Q ${state.currentIdx + 1} / ${questions.length}`}
+            ${isReview ? `Review · ${summary.totalScore} / ${summary.maxMarks}` : `Q ${state.currentIdx + 1} / ${questions.length} · ${cntAns} Answered`}
           </span>
         </div>
 
@@ -224,11 +252,17 @@ export function renderExamOrReview(appEl, state, actions) {
     ${
       isReview && summary
         ? `
-      <div class="score-banner">
+      <div class="score-banner card-sheen">
         <div class="score-top">
           <div class="score-ring-wrap">
-            <div class="score-ring" style="--pct:${scorePct}">
-              <div class="score-ring-inner">${scorePct}%</div>
+            <div class="score-svg-wrap">
+              <svg class="score-svg" viewBox="0 0 68 68" aria-hidden="true">
+                <circle class="score-svg-track" cx="34" cy="34" r="27"></circle>
+                <circle class="score-svg-fill" cx="34" cy="34" r="27"
+                  stroke-dasharray="${ringCircumference}"
+                  stroke-dashoffset="${ringOffset.toFixed(2)}"></circle>
+              </svg>
+              <div class="score-svg-label">${scorePct}%</div>
             </div>
             <div>
               <div class="kicker">Review Summary</div>
@@ -240,6 +274,7 @@ export function renderExamOrReview(appEl, state, actions) {
             <div class="score-metric"><strong style="color:var(--success)">${summary.correct}</strong><span>Correct</span></div>
             <div class="score-metric"><strong style="color:var(--danger)">${summary.wrong}</strong><span>Wrong</span></div>
             <div class="score-metric"><strong>${summary.unattempted}</strong><span>Skipped</span></div>
+            <div class="score-metric"><strong>${revAccuracy}</strong><span>Accuracy</span></div>
             <div class="score-metric"><strong>${formatTime(avgPerQ)}</strong><span>Avg / Q</span></div>
           </div>
           ${
@@ -269,7 +304,7 @@ export function renderExamOrReview(appEl, state, actions) {
     }
 
     <div class="exam-layout">
-      <section class="q-panel">
+      <section class="q-panel card-sheen">
         <div class="q-header">
           <div class="q-header-left">
             <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--muted);font-weight:500;">of ${questions.length}</span></span>
@@ -277,6 +312,7 @@ export function renderExamOrReview(appEl, state, actions) {
             <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
             ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
             ${q.origPaperId ? `<span class="badge badge-neutral mono">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
+            ${!isReview && curMarked ? `<span class="badge badge-warn">Marked</span>` : !isReview && curAnswered ? `<span class="badge badge-success">Answered</span>` : ""}
           </div>
           <div class="q-header-right">
             <span class="q-time-chip" title="Time spent on this question">
@@ -288,7 +324,7 @@ export function renderExamOrReview(appEl, state, actions) {
           </div>
         </div>
 
-        <div class="q-body">
+        <div class="q-body ${animateStage ? "q-enter" : ""}">
           ${
             !isReview && state.paused
               ? `
@@ -399,13 +435,17 @@ export function renderExamOrReview(appEl, state, actions) {
       </section>
 
       <div id="palette-backdrop" class="palette-backdrop ${state.mobilePaletteOpen ? "open" : ""}"></div>
-      <aside class="palette-card ${state.mobilePaletteOpen ? "open" : ""}">
+      <aside class="palette-card card-sheen ${state.mobilePaletteOpen ? "open" : ""}">
+        <div class="sheet-handle" aria-hidden="true"></div>
         <div class="palette-header">
           <div class="kicker">${gridIconSvg()} Question Palette</div>
           <div class="palette-header-right">
             <span class="badge badge-neutral mono">${state.currentIdx + 1}/${questions.length}</span>
             <button id="btn-close-palette" class="btn btn-circle palette-close-btn" type="button" aria-label="Close question palette">${closeIconSvg()}</button>
           </div>
+        </div>
+        <div class="palette-progress" title="${palettePct}% ${isReview ? "correct" : "answered"}">
+          <div class="palette-progress-fill" style="width:${palettePct}%"></div>
         </div>
 
         <div class="palette-grid">

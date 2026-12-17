@@ -9,7 +9,25 @@ export function initModals() {
   const zoomPaperToggle = document.getElementById("zoom-paper-toggle");
   const dialogOverlay = document.getElementById("dialog-overlay");
   const dialogCard = document.getElementById("dialog-card");
+  const toastRack = document.getElementById("toast-rack");
   let onZoomPaperToggle = null;
+
+  function showToast(message) {
+    if (!toastRack) return;
+    const pill = document.createElement("div");
+    pill.className = "toast-pill";
+    const dot = document.createElement("span");
+    dot.className = "toast-dot";
+    const txt = document.createElement("span");
+    txt.textContent = message;
+    pill.append(dot, txt);
+    toastRack.appendChild(pill);
+    setTimeout(() => {
+      pill.style.opacity = "0";
+      pill.style.transition = "opacity 160ms ease";
+      setTimeout(() => pill.remove(), 170);
+    }, 2200);
+  }
 
   function syncZoomPaper(useDarkPaper, canToggle = false, isDarkPaperPref = true) {
     zoomImg.classList.toggle("dark-paper", Boolean(useDarkPaper));
@@ -75,6 +93,7 @@ export function initModals() {
     syncZoomPaper,
     showDialog,
     closeDialog,
+    showToast,
     isZoomOpen: () => !zoomModal.classList.contains("hidden"),
     isDialogOpen: () => !dialogOverlay.classList.contains("hidden"),
     getDialogCard: () => dialogCard,

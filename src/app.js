@@ -356,6 +356,7 @@ function importProgress(file) {
       state.progress = progress;
       saveProgress(state.progress);
       render();
+      modals?.showToast("Progress backup imported");
     },
     () => {
       modals.showDialog({
@@ -432,7 +433,10 @@ function render() {
     renderDashboard(appEl, state, {
       toggleCalc: () => calcCtrl.toggle(),
       toggleTheme,
-      exportProgress: () => exportProgressFile(state.progress),
+      exportProgress: () => {
+        exportProgressFile(state.progress);
+        modals?.showToast("Progress backup exported");
+      },
       importProgress,
       onTimerChange: (mins) => {
         state.timerMinutes = mins;

@@ -1,5 +1,5 @@
 /**
- * Dashboard view: daily recommendation, stats, segmented filters, and paper grid.
+ * Dashboard view: daily recommendation, bento metrics, segmented filters, and paper grid.
  */
 
 import { escapeHtml, formatTime } from "../grader.js";
@@ -12,6 +12,7 @@ import {
   chevronUpDownIconSvg,
   downloadIconSvg,
   flameIconSvg,
+  rotateCcwIconSvg,
   searchIconSvg,
   shuffleIconSvg,
   sparkIconSvg,
@@ -28,12 +29,15 @@ export function renderDashboard(appEl, state, actions) {
   const solvedCount = attempts.length;
   const totalPapers = state.catalog.length;
   const pctDone = totalPapers ? Math.round((solvedCount / totalPapers) * 100) : 0;
-  const avgScore = solvedCount
-    ? (attempts.reduce((acc, a) => acc + a.totalScore, 0) / solvedCount).toFixed(2)
-    : "—";
+  const avgScoreNum = solvedCount
+    ? attempts.reduce((acc, a) => acc + a.totalScore, 0) / solvedCount
+    : null;
+  const avgScore = avgScoreNum !== null ? avgScoreNum.toFixed(2) : "—";
+  const avgPct = avgScoreNum !== null ? Math.max(0, Math.min(100, Math.round((avgScoreNum / 15) * 100))) : 0;
   const totalCorrect = attempts.reduce((acc, a) => acc + a.correct, 0);
   const totalAttempted = attempts.reduce((acc, a) => acc + a.correct + a.wrong, 0);
-  const accuracy = totalAttempted ? `${Math.round((totalCorrect / totalAttempted) * 100)}%` : "—";
+  const accPct = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : 0;
+  const accuracy = totalAttempted ? `${accPct}%` : "—";
   const streak = computeStreak(state.progress.solvedDates);
   const drillCount = actions.getBookmarkedAndMistakeRefs().length;
   const nextPaper = actions.getNextRecommendedPaper();
@@ -41,6 +45,12 @@ export function renderDashboard(appEl, state, actions) {
   const branches = [...new Set(state.catalog.map((p) => normalizeBranchGroup(p.branch)))].sort();
 
   const qLower = state.searchQuery.trim().toLowerCase();
+  const hasActiveFilters =
+    state.filterStatus !== "all" ||
+    state.filterYear !== "all" ||
+    state.filterBranch !== "all" ||
+    qLower.length > 0;
+
   const filtered = state.catalog.filter((p) => {
     const isSolved = Boolean(state.progress.attempts[p.id]);
     if (state.filterStatus === "solved" && !isSolved) return false;
@@ -83,11 +93,16 @@ export function renderDashboard(appEl, state, actions) {
       ${
         nextPaper
           ? `
-        <section class="hero-card">
+        <section class="hero-card card-sheen">
           <div class="hero-left">
-            <div class="kicker">${sparkIconSvg()} Recommended Today · 10 Qs · 15 Marks</div>
+            <div class="kicker">${sparkIconSvg()} Recommended Today</div>
             <h1 class="hero-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
-            <p class="hero-sub">Zero CSE overlap. Authentic GATE scoring (+1/−0.33 and +2/−0.67) paired with a dual-mode scientific calculator.</p>
+            <div class="hero-meta-row">
+              <span class="badge badge-neutral mono">${nextPaper.year}</span>
+              <span class="badge badge-neutral mono">${nextPaper.question_count} Questions · 15 Marks</span>
+              <span class="badge badge-primary">${nextPaper.source === "official_pdf" ? "Official PDF" : "Archive"}</span>
+            </div>
+            <p class="hero-sub">Zero CSE overlap. Authentic GATE negative marking (+1/−0.33 and +2/−0.67) with a dual-mode scientific calculator.</p>
             <div class="hero-progress-wrap">
               <div class="hero-progress-meta">
                 <span>Archive Completion</span>
@@ -134,16 +149,19 @@ export function renderDashboard(appEl, state, actions) {
         <div class="stat-card">
           <div class="kicker">${checkCircleIconSvg()} Papers Solved</div>
           <div class="stat-value mono">${solvedCount} <span class="stat-denom">/ ${totalPapers}</span></div>
+          <div class="stat-meter"><div class="stat-meter-fill emerald" style="width:${pctDone}%"></div></div>
           <div class="stat-sub">${totalPapers - solvedCount} unspoiled sets remaining</div>
         </div>
         <div class="stat-card">
           <div class="kicker">${targetIconSvg()} Average Score</div>
           <div class="stat-value mono">${avgScore} <span class="stat-denom">/ 15</span></div>
+          <div class="stat-meter"><div class="stat-meter-fill" style="width:${avgPct}%"></div></div>
           <div class="stat-sub">Official GATE negative marking</div>
         </div>
         <div class="stat-card">
           <div class="kicker">${activityIconSvg()} Overall Accuracy</div>
           <div class="stat-value mono">${accuracy}</div>
+          <div class="stat-meter"><div class="stat-meter-fill emerald" style="width:${accPct}%"></div></div>
           <div class="stat-sub">${totalCorrect} correct of ${totalAttempted} attempted</div>
         </div>
         <div class="stat-card">
@@ -194,10 +212,19 @@ export function renderDashboard(appEl, state, actions) {
         </div>
       </div>
 
+      ${
+        hasActiveFilters
+          ? `<div class="filter-status-bar">
+              <span class="mono">Showing ${filtered.length} of ${totalPapers} sets</span>
+              <button id="btn-reset-filters" class="btn btn-sm btn-ghost-dark" type="button">${rotateCcwIconSvg()} Reset Filters</button>
+            </div>`
+          : ""
+      }
+
       <section class="papers-grid">
         ${
           filtered.length === 0
-            ? `<div class="empty-state">No papers match your current filters. Clear search or switch back to "All".</div>`
+            ? `<div class="empty-state">No papers match your current filters. Clear search or reset filters above.</div>`
             : filtered
                 .map((p) => {
                   const att = state.progress.attempts[p.id];
@@ -274,6 +301,13 @@ export function renderDashboard(appEl, state, actions) {
     actions.startPaper(pick, "exam");
   });
   appEl.querySelector("#btn-drill")?.addEventListener("click", actions.startMistakeDrill);
+  appEl.querySelector("#btn-reset-filters")?.addEventListener("click", () => {
+    state.filterStatus = "all";
+    state.filterYear = "all";
+    state.filterBranch = "all";
+    state.searchQuery = "";
+    actions.render();
+  });
   appEl.querySelectorAll("[data-status]").forEach((btn) =>
     btn.addEventListener("click", () => {
       state.filterStatus = btn.dataset.status;

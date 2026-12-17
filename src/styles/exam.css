@@ -40,12 +40,17 @@
 
 .q-header {
   padding: 0.88rem 1.35rem;
+  background: rgba(0, 0, 0, 0.14);
   border-bottom: 1px solid var(--divider);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.65rem;
+}
+
+[data-theme="light"] .q-header {
+  background: rgba(15, 23, 42, 0.025);
 }
 
 .q-header-left,
@@ -58,9 +63,9 @@
 
 .q-number-title {
   font-weight: 700;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   color: var(--text);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
 }
 
 .q-time-chip {
@@ -108,8 +113,12 @@
 }
 
 .q-body {
-  padding: 1.45rem 1.5rem;
+  padding: 1.5rem 1.55rem;
   position: relative;
+}
+
+.q-body.q-enter {
+  animation: stageIn 150ms var(--ease);
 }
 
 @media (max-width: 600px) {
@@ -122,7 +131,32 @@
   font-size: 1.035rem;
   line-height: 1.72;
   color: var(--text);
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.25rem;
+}
+
+.q-text code,
+.solution-text code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--well-bg);
+  border: 1px solid var(--well-border);
+  padding: 0.08rem 0.35rem;
+  border-radius: 5px;
+}
+
+.q-text table,
+.solution-text table {
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.92rem;
+}
+
+.q-text th,
+.q-text td,
+.solution-text th,
+.solution-text td {
+  border: 1px solid var(--card-border);
+  padding: 0.42rem 0.7rem;
 }
 
 .katex-display {
@@ -137,7 +171,7 @@
   border: 1px solid var(--card-border);
   border-radius: 14px;
   padding: 0.75rem 0.85rem 0.9rem;
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.25rem;
   transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
 
@@ -153,7 +187,7 @@
   justify-content: space-between;
   gap: 0.6rem;
   margin-bottom: 0.55rem;
-  padding-bottom: 0.45rem;
+  padding-bottom: 0.48rem;
   border-bottom: 1px solid rgba(15, 23, 42, 0.08);
 }
 
@@ -177,11 +211,11 @@
 .paper-toggle-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.48rem;
   border: 1px solid rgba(15, 23, 42, 0.14);
   background: #f1f5f9;
   color: #334155;
-  padding: 0.2rem 0.55rem;
+  padding: 0.2rem 0.34rem 0.2rem 0.62rem;
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 600;
@@ -214,13 +248,13 @@
 }
 
 /* ==========================================================================
-   MCQ Option Cards & Machined Keycap Badges
+   MCQ Option Cards & Sculpted Machined Keycaps
    ========================================================================== */
 .options-list {
   display: flex;
   flex-direction: column;
-  gap: 0.62rem;
-  margin-top: 0.8rem;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
   max-width: 72ch;
 }
 
@@ -238,10 +272,10 @@
 .opt-btn {
   display: flex;
   align-items: flex-start;
-  gap: 0.82rem;
+  gap: 0.85rem;
   text-align: left;
   width: 100%;
-  padding: 0.85rem 1rem;
+  padding: 0.88rem 1.02rem;
   border: 1px solid var(--control-border);
   border-radius: 12px;
   background: var(--control-bg);
@@ -256,7 +290,7 @@
   justify-content: center;
   font-weight: 600;
   font-size: 0.88rem;
-  padding: 0.78rem 0.85rem;
+  padding: 0.8rem 0.85rem;
 }
 
 .opt-btn:hover:not(:disabled) {
@@ -292,7 +326,7 @@
   border-radius: 8px;
   background: var(--well-bg);
   border: 1px solid var(--well-border);
-  box-shadow: var(--well-shadow);
+  box-shadow: var(--well-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.05);
   color: var(--text-secondary);
   font-family: var(--font-mono);
   font-weight: 700;
@@ -329,7 +363,7 @@
   flex: 1;
   min-width: 0;
   padding-top: 2px;
-  line-height: 1.6;
+  line-height: 1.62;
 }
 
 .opt-content img {
@@ -345,6 +379,36 @@
 .opt-content img.dark-paper {
   background: #101217;
   filter: invert(0.91) hue-rotate(180deg) contrast(1.04);
+}
+
+.opt-status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.16rem 0.48rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.opt-status-tag.selected {
+  background: rgba(165, 175, 255, 0.16);
+  border: 1px solid var(--primary-border);
+  color: var(--primary-text);
+}
+
+.opt-status-tag.correct {
+  background: var(--success-soft);
+  border: 1px solid var(--success-border);
+  color: var(--success);
+}
+
+.opt-status-tag.wrong {
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  color: var(--danger);
 }
 
 /* ==========================================================================
@@ -408,10 +472,10 @@
 }
 
 /* ==========================================================================
-   Action Dock & Shortcuts Footer
+   Action Dock & Sculpted Keyboard Shortcut Hints
    ========================================================================== */
 .q-footer {
-  padding: 0.9rem 1.35rem;
+  padding: 0.95rem 1.35rem;
   border-top: 1px solid var(--divider);
   display: flex;
   flex-wrap: wrap;
@@ -423,7 +487,7 @@
 .dock-tiles {
   display: flex;
   align-items: center;
-  gap: 0.48rem;
+  gap: 0.5rem;
   flex-wrap: wrap;
 }
 
@@ -432,10 +496,10 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.24rem;
-  min-width: 72px;
-  padding: 0.44rem 0.68rem;
-  border-radius: 10px;
+  gap: 0.26rem;
+  min-width: 78px;
+  padding: 0.48rem 0.72rem;
+  border-radius: 11px;
   border: 1px solid var(--control-border);
   background: var(--control-bg);
   box-shadow: var(--control-specular), var(--control-shadow);
@@ -457,12 +521,7 @@
   transform: translateY(0.5px) scale(0.98);
 }
 
-.dock-tile.mark {
-  border-color: var(--warn-border);
-  background: var(--warn-soft);
-  color: var(--warn);
-}
-
+.dock-tile.mark,
 .dock-tile.active {
   border-color: var(--warn-border);
   background: var(--warn-soft);
@@ -484,15 +543,16 @@
   color: var(--muted);
   display: flex;
   flex-wrap: wrap;
-  gap: 0.9rem;
+  gap: 0.95rem;
 }
 
 .kbd {
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  padding: 0.08rem 0.36rem;
+  padding: 0.08rem 0.38rem;
   border: 1px solid var(--control-border);
+  border-bottom-width: 2px;
   border-radius: 5px;
   background: var(--card-solid);
   color: var(--text-secondary);
@@ -530,9 +590,14 @@
   border: 1px solid var(--card-border);
   box-shadow: var(--card-specular), var(--card-shadow);
   border-radius: var(--radius-card);
-  padding: 1.1rem;
+  padding: 1.15rem;
   position: sticky;
   top: 72px;
+  overflow: hidden;
+}
+
+.sheet-handle {
+  display: none;
 }
 
 .palette-header {
@@ -540,7 +605,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.6rem;
 }
 
 .palette-header-right {
@@ -551,6 +616,22 @@
 
 .palette-close-btn {
   display: none;
+}
+
+.palette-progress {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--well-bg);
+  border: 1px solid var(--well-border);
+  overflow: hidden;
+  margin-bottom: 0.85rem;
+}
+
+.palette-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--primary-accent), var(--success));
+  transition: width 220ms var(--ease);
 }
 
 @media (max-width: 960px) {
@@ -578,6 +659,14 @@
   }
   .palette-card.open {
     transform: translateY(0);
+  }
+  .sheet-handle {
+    display: block;
+    width: 38px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--control-border-hover);
+    margin: -0.25rem auto 0.75rem;
   }
   .palette-close-btn {
     display: inline-flex;
@@ -643,14 +732,19 @@
   box-shadow: none;
 }
 
+.pal-btn.marked::after,
 .pal-btn.answered-marked::after {
   content: "";
   position: absolute;
   top: 4px;
   right: 4px;
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
+  background: var(--warn);
+}
+
+.pal-btn.answered-marked::after {
   background: var(--success);
 }
 
@@ -727,17 +821,18 @@
 }
 
 /* ==========================================================================
-   Results & Review Summary Bento Banner
+   Results & Review Summary Bento Banner (SVG Ring + Metric Tiles)
    ========================================================================== */
 .score-banner {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   box-shadow: var(--card-specular), var(--card-shadow);
   border-radius: var(--radius-card);
-  padding: 1.15rem 1.35rem;
+  padding: 1.2rem 1.35rem;
   margin: 1.15rem auto 0;
   max-width: 1160px;
   width: calc(100% - 2.5rem);
+  overflow: hidden;
 }
 
 @media (max-width: 960px) {
@@ -761,22 +856,36 @@
   gap: 0.95rem;
 }
 
-.score-ring {
-  width: 62px;
-  height: 62px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.score-svg-wrap {
+  position: relative;
+  width: 66px;
+  height: 66px;
   flex-shrink: 0;
-  background: conic-gradient(var(--primary-accent) calc(var(--pct, 0) * 1%), var(--well-bg) 0);
 }
 
-.score-ring-inner {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background: var(--card-solid);
+.score-svg {
+  width: 66px;
+  height: 66px;
+  transform: rotate(-90deg);
+}
+
+.score-svg-track {
+  fill: none;
+  stroke: var(--well-bg);
+  stroke-width: 5.5;
+}
+
+.score-svg-fill {
+  fill: none;
+  stroke: var(--primary-accent);
+  stroke-width: 5.5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 450ms var(--ease);
+}
+
+.score-svg-label {
+  position: absolute;
+  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -784,6 +893,7 @@
   font-variant-numeric: tabular-nums;
   font-weight: 700;
   font-size: 0.84rem;
+  color: var(--text);
 }
 
 .score-paper-title {
@@ -796,7 +906,7 @@
 .score-metrics {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
+  gap: 0.58rem;
 }
 
 .score-metric {
@@ -804,13 +914,13 @@
   border: 1px solid var(--well-border);
   box-shadow: var(--well-shadow);
   border-radius: 10px;
-  padding: 0.48rem 0.78rem;
-  min-width: 78px;
+  padding: 0.48rem 0.76rem;
+  min-width: 74px;
 }
 
 .score-metric strong {
   display: block;
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
@@ -829,6 +939,7 @@
   overflow-x: auto;
   margin-top: 0.95rem;
   padding-top: 0.85rem;
+  padding-bottom: 0.2rem;
   border-top: 1px solid var(--divider);
 }
 

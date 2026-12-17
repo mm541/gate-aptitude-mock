@@ -107,3 +107,15 @@ export function zoomInIconSvg() {
 export function timerIconSvg() {
   return svg(`<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/>`);
 }
+
+export function checkIconSvg() {
+  return svg(`<polyline points="20 6 9 17 4 12"/>`, 13);
+}
+
+export function xIconSvg() {
+  return svg(`<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>`, 13);
+}
+
+export function rotateCcwIconSvg() {
+  return svg(`<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>`, 13);
+}

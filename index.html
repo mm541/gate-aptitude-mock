@@ -20,9 +20,10 @@
   </div>
 
   <!-- Draggable GATE TCS iON Scientific Calculator -->
-  <div id="calc-modal" class="calc-modal hidden" role="dialog" aria-label="GATE Virtual Scientific Calculator">
+  <div id="calc-modal" class="calc-modal card-sheen hidden" role="dialog" aria-label="GATE Virtual Scientific Calculator">
     <div id="calc-header" class="calc-header">
       <div class="calc-header-title">
+        <span class="calc-grip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></span>
         <span class="calc-dot"></span>
         <span>GATE Scientific Calculator</span>
       </div>
@@ -42,8 +43,11 @@
 
   <!-- Generic App Dialog Modal (Submit / Custom Timer / Confirm) -->
   <div id="dialog-overlay" class="dialog-overlay hidden" role="dialog" aria-modal="true">
-    <div id="dialog-card" class="dialog-card"></div>
+    <div id="dialog-card" class="dialog-card card-sheen"></div>
   </div>
+
+  <!-- Subtle Status Toasts -->
+  <div id="toast-rack" class="toast-rack" aria-live="polite"></div>
 
   <script type="module" src="src/app.js"></script>
 </body>
