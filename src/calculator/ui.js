@@ -44,7 +44,7 @@ export function initCalculator() {
     <div class="calc-controls-bar">
       <div class="calc-controls-left">
         <div class="calc-angle-group" role="radiogroup" aria-label="Angle unit">
-          <label class="calc-radio"><input type="radio" name="calc-angle" value="DEG" checked /> Deg</label>
+          <label class="calc-radio active"><input type="radio" name="calc-angle" value="DEG" checked /> Deg</label>
           <label class="calc-radio"><input type="radio" name="calc-angle" value="RAD" /> Rad</label>
         </div>
         <div class="calc-mode-toggle" role="group" aria-label="Calculator input mode">
@@ -178,6 +178,10 @@ export function initCalculator() {
     }
     modeBtns.forEach((b) => {
       b.classList.toggle("active", b.dataset.mode === st.inputMode);
+    });
+    body.querySelectorAll(".calc-radio").forEach((lbl) => {
+      const inp = lbl.querySelector("input");
+      lbl.classList.toggle("active", Boolean(inp?.checked));
     });
     const canExport = !st.hasError && st.numericValue !== null;
     copyBtn.disabled = !canExport;

@@ -1,9 +1,24 @@
 /**
- * Exam and Review view: question display, MCQ/NAT input, palette, scorecard, and solution box.
+ * Exam and Review view: question stage, MCQ/NAT input, action dock, palette sheet, and scorecard.
  */
 
 import { escapeHtml, formatTime, gradeQuestion, isMtaAnswer, renderRichText, scorePaper } from "../grader.js";
-import { calcIconSvg, themeIconSvg } from "../ui/icons.js";
+import {
+  arrowLeftIconSvg,
+  arrowRightIconSvg,
+  bookmarkIconSvg,
+  calcIconSvg,
+  closeIconSvg,
+  contrastIconSvg,
+  eraserIconSvg,
+  externalLinkIconSvg,
+  flagIconSvg,
+  gridIconSvg,
+  pauseIconSvg,
+  playIconSvg,
+  themeIconSvg,
+  zoomInIconSvg,
+} from "../ui/icons.js";
 
 function getPaletteStatusClass(state, q) {
   const qno = q.qno;
@@ -23,7 +38,7 @@ function getPaletteStatusClass(state, q) {
   return "";
 }
 
-function renderQuestionInput(state, q, isReview, grade) {
+function renderQuestionInput(state, q, isReview, grade, useDarkPaper) {
   const qno = q.qno;
   const userAns = state.responses[qno] ?? "";
   const qtype = (q.type || "MCQ").toUpperCase();
@@ -36,8 +51,8 @@ function renderQuestionInput(state, q, isReview, grade) {
   if (qtype === "NAT") {
     return `
       <div class="nat-box">
-        <label for="nat-input" style="display:block;font-size:0.8rem;color:var(--muted);font-weight:700;margin-bottom:0.4rem;">
-          NUMERICAL ANSWER (NAT)
+        <label for="nat-input" class="kicker" style="display:block;margin-bottom:0.45rem;">
+          Numerical Answer (NAT)
         </label>
         <input id="nat-input" class="nat-input" type="text" value="${escapeHtml(userAns)}"
           placeholder="Type or use keypad…" ${isReview ? "readonly" : ""} />
@@ -57,9 +72,7 @@ function renderQuestionInput(state, q, isReview, grade) {
   const letters = ["A", "B", "C", "D"];
   if (!hasRichOptions) {
     return `
-      <div style="font-size:0.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.04em;margin-top:0.45rem;">
-        Select Option
-      </div>
+      <div class="kicker" style="margin-top:0.5rem;">Select Option</div>
       <div class="options-grid-compact">
         ${letters
           .map((L) => {
@@ -95,12 +108,35 @@ function renderQuestionInput(state, q, isReview, grade) {
               <span class="opt-letter">${L}</span>
               <div class="opt-content">
                 ${renderRichText(optText)}
-                ${optImgs.map((src) => `<img src="./data/${escapeHtml(src)}" alt="Option ${L}" />`).join("")}
+                ${optImgs
+                  .map(
+                    (src) =>
+                      `<img class="${useDarkPaper ? "dark-paper" : ""}" src="./data/${escapeHtml(src)}" alt="Option ${L}" />`
+                  )
+                  .join("")}
               </div>
             </button>
           `;
         })
         .join("")}
+    </div>
+  `;
+}
+
+function renderPaperImage(src, alt, useDarkPaper, isDarkTheme) {
+  return `
+    <div class="q-image-wrap ${useDarkPaper ? "dark-paper" : ""}">
+      <div class="q-image-bar">
+        <span class="zoom-hint">${zoomInIconSvg()} Click image to enlarge</span>
+        ${
+          isDarkTheme
+            ? `<button type="button" class="paper-toggle-btn" data-toggle-dark-paper title="Toggle low-glare dark paper for scanned PDFs">
+                ${contrastIconSvg()} ${useDarkPaper ? "Original Paper" : "Dark Paper"}
+              </button>`
+            : ""
+        }
+      </div>
+      <img class="q-image" src="./data/${escapeHtml(src)}" alt="${escapeHtml(alt)}" data-zoom="./data/${escapeHtml(src)}" />
     </div>
   `;
 }
@@ -117,9 +153,11 @@ export function renderExamOrReview(appEl, state, actions) {
   const isBookmarked = Boolean(state.progress.bookmarks[`${origPaperId}:${origQno}`]);
   const summary = isReview ? scorePaper(paper, state.responses) : null;
   const nextUnsolved = isReview ? actions.getNextRecommendedPaper(paper.id) : null;
+  const useDarkPaper = state.theme === "dark" && state.darkPaper;
 
   const isTimed = state.timerMinutes > 0 && !state.isMistakeDrill;
   const timerText = formatTime(isReview ? state.elapsedSec : isTimed ? state.timeLeftSec : state.elapsedSec);
+  const hudPct = questions.length ? ((state.currentIdx + 1) / questions.length) * 100 : 0;
 
   const searchQuery = encodeURIComponent(
     `site:gateoverflow.in GATE ${q.origYear || paper.year} ${q.origBranch || paper.branch} General Aptitude Q${origQno}`
@@ -146,28 +184,41 @@ export function renderExamOrReview(appEl, state, actions) {
 
   appEl.innerHTML = `
     <header class="topbar">
-      <div class="topbar-left">
-        <button id="btn-back" class="btn btn-ghost-dark btn-sm" type="button">← Papers</button>
-        <span class="paper-pill">${escapeHtml(paper.id)} • ${questions.length} Qs</span>
-      </div>
-      <div class="topbar-right">
-        <div id="exam-timer-wrap" class="timer-wrap ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : !isReview && isTimed && state.timeLeftSec <= 180 ? "warning" : ""}">
-          <span style="font-size:0.72rem;color:#94a3b8;font-weight:700;">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
-          <span id="exam-timer" class="timer-badge">${timerText}</span>
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <button id="btn-back" class="btn btn-sm" type="button">${arrowLeftIconSvg()} Papers</button>
+          <span class="paper-pill mono">${escapeHtml(paper.id)} · ${questions.length} Qs</span>
         </div>
-        ${
-          !isReview
-            ? `<button id="btn-pause" class="btn btn-ghost-dark btn-sm" type="button">${state.paused ? "Resume" : "Pause"}</button>`
-            : ""
-        }
-        <button id="btn-calc" class="btn btn-ghost-dark btn-sm" type="button">${calcIconSvg()} Calculator</button>
-        <button id="btn-theme" class="btn btn-ghost-dark btn-sm btn-icon" type="button" title="Toggle theme">${themeIconSvg(state.theme)}</button>
-        ${
-          isReview
-            ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
-            : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
-        }
+
+        <div class="topbar-center">
+          <span class="paper-pill mono">
+            ${isReview ? `Review · ${summary.totalScore} / ${summary.maxMarks}` : `Q ${state.currentIdx + 1} / ${questions.length}`}
+          </span>
+        </div>
+
+        <div class="topbar-right">
+          <div id="exam-timer-wrap" class="timer-wrap ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : !isReview && isTimed && state.timeLeftSec <= 180 ? "warning" : ""}">
+            <span class="timer-label">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
+            <span id="exam-timer" class="timer-badge">${timerText}</span>
+          </div>
+          <button id="btn-mobile-palette" class="btn btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
+            ${gridIconSvg()} <span class="mono">${isReview ? `${cntRevCorr}/${questions.length}` : `${cntAns}/${questions.length}`}</span>
+          </button>
+          ${
+            !isReview
+              ? `<button id="btn-pause" class="btn btn-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
+              : ""
+          }
+          <button id="btn-calc" class="btn btn-sm" type="button">${calcIconSvg()} Calc</button>
+          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          ${
+            isReview
+              ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
+              : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
+          }
+        </div>
       </div>
+      <div class="hud-progress"><div class="hud-progress-fill" style="width:${hudPct}%"></div></div>
     </header>
 
     ${
@@ -180,8 +231,8 @@ export function renderExamOrReview(appEl, state, actions) {
               <div class="score-ring-inner">${scorePct}%</div>
             </div>
             <div>
-              <div style="font-size:0.76rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);font-weight:700;">Review Summary</div>
-              <div style="font-size:1.15rem;font-weight:800;">${escapeHtml(paper.id)} — ${escapeHtml(paper.branch_name || paper.branch)}</div>
+              <div class="kicker">Review Summary</div>
+              <div class="score-paper-title">${escapeHtml(paper.id)} — ${escapeHtml(paper.branch_name || paper.branch)}</div>
             </div>
           </div>
           <div class="score-metrics">
@@ -193,7 +244,7 @@ export function renderExamOrReview(appEl, state, actions) {
           </div>
           ${
             nextUnsolved
-              ? `<button id="btn-next-paper" class="btn btn-success btn-sm" type="button">Next: ${escapeHtml(nextUnsolved.id)} →</button>`
+              ? `<button id="btn-next-paper" class="btn btn-primary btn-sm" type="button">Next: ${escapeHtml(nextUnsolved.id)} ${arrowRightIconSvg()}</button>`
               : ""
           }
         </div>
@@ -219,24 +270,20 @@ export function renderExamOrReview(appEl, state, actions) {
 
     <div class="exam-layout">
       <section class="q-panel">
-        <div class="q-progress-strip">
-          <div style="width:${((state.currentIdx + 1) / questions.length) * 100}%"></div>
-        </div>
-
         <div class="q-header">
           <div class="q-header-left">
-            <strong>Question ${state.currentIdx + 1} of ${questions.length}</strong>
+            <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--muted);font-weight:500;">of ${questions.length}</span></span>
             <span class="badge badge-primary">${escapeHtml(q.type || "MCQ")}</span>
             <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
             ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
-            ${q.origPaperId ? `<span class="badge badge-neutral">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
+            ${q.origPaperId ? `<span class="badge badge-neutral mono">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
           </div>
           <div class="q-header-right">
             <span class="q-time-chip" title="Time spent on this question">
               Q time: <span id="q-time-live">${formatTime(state.qTimes[q.qno] || 0)}</span>
             </span>
             <button id="btn-bookmark" class="bm-btn ${isBookmarked ? "active" : ""}" type="button">
-              ${isBookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+              ${bookmarkIconSvg(isBookmarked)} ${isBookmarked ? "Bookmarked" : "Bookmark"}
             </button>
           </div>
         </div>
@@ -246,9 +293,9 @@ export function renderExamOrReview(appEl, state, actions) {
             !isReview && state.paused
               ? `
             <div class="pause-overlay">
-              <div style="font-size:1.3rem;font-weight:800;">Test Paused</div>
-              <p style="margin:0;color:#cbd5e1;max-width:340px;">The timer is paused and the question is hidden. Click below when you're ready to resume.</p>
-              <button id="btn-resume-curtain" class="btn btn-success btn-lg" type="button">Resume Test</button>
+              <div style="font-size:1.25rem;font-weight:700;letter-spacing:-0.015em;">Test Paused</div>
+              <p style="margin:0;color:var(--text-secondary);max-width:340px;font-size:0.9rem;">Timer is paused and the question is veiled. Resume whenever you are ready.</p>
+              <button id="btn-resume-curtain" class="btn btn-primary btn-lg" type="button">${playIconSvg()} Resume Test</button>
             </div>
           `
               : ""
@@ -256,25 +303,16 @@ export function renderExamOrReview(appEl, state, actions) {
 
           ${
             q.image && (!q.options || q.options.length === 0)
-              ? `<div class="q-image-wrap">
-                  <img class="q-image" src="./data/${escapeHtml(q.image)}" alt="Question ${q.qno}" data-zoom="./data/${escapeHtml(q.image)}" />
-                  <div class="zoom-hint">Click image to enlarge</div>
-                </div>`
+              ? renderPaperImage(q.image, `Question ${q.qno}`, useDarkPaper, state.theme === "dark")
               : `
                 <div class="q-text">${renderRichText(q.text)}</div>
                 ${(q.images || [])
-                  .map(
-                    (src) => `
-                  <div class="q-image-wrap">
-                    <img class="q-image" src="./data/${escapeHtml(src)}" alt="Question diagram" data-zoom="./data/${escapeHtml(src)}" />
-                    <div class="zoom-hint">Click image to enlarge</div>
-                  </div>`
-                  )
+                  .map((src) => renderPaperImage(src, "Question diagram", useDarkPaper, state.theme === "dark"))
                   .join("")}
               `
           }
 
-          ${renderQuestionInput(state, q, isReview, grade)}
+          ${renderQuestionInput(state, q, isReview, grade, useDarkPaper)}
 
           ${
             isReview && grade
@@ -291,12 +329,12 @@ export function renderExamOrReview(appEl, state, actions) {
                           ? "Incorrect ✕"
                           : "Unattempted"
                   }</strong>
-                  • Official Key: <strong class="mono">${escapeHtml(q.answer)}</strong>
-                  ${state.responses[q.qno] ? ` • Your Answer: <strong class="mono">${escapeHtml(state.responses[q.qno])}</strong>` : ""}
-                  • Marks: <strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
+                  · Key: <strong class="mono">${escapeHtml(q.answer)}</strong>
+                  ${state.responses[q.qno] ? ` · Yours: <strong class="mono">${escapeHtml(state.responses[q.qno])}</strong>` : ""}
+                  · Marks: <strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
                 </div>
                 <a class="review-link" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
-                  Discuss on GATE Overflow ↗
+                  GATE Overflow ${externalLinkIconSvg()}
                 </a>
               </div>
               ${
@@ -311,18 +349,38 @@ export function renderExamOrReview(appEl, state, actions) {
         </div>
 
         <div class="q-footer">
-          <div class="q-footer-group">
+          <div class="dock-tiles">
             ${
               isReview
-                ? ""
-                : `<button id="btn-mark-next" class="btn btn-review" type="button">Mark for Review & Next</button>
-                   <button id="btn-clear" class="btn" type="button">Clear</button>`
+                ? `<button id="btn-bookmark-dock" class="dock-tile ${isBookmarked ? "active" : ""}" type="button">
+                    ${bookmarkIconSvg(isBookmarked)}
+                    <span>${isBookmarked ? "Saved" : "Bookmark"}</span>
+                  </button>
+                  <a class="dock-tile" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
+                    ${externalLinkIconSvg()}
+                    <span>Discuss</span>
+                  </a>`
+                : `<button id="btn-clear" class="dock-tile" type="button">
+                    ${eraserIconSvg()}
+                    <span>Clear</span>
+                  </button>
+                  <button id="btn-mark-next" class="dock-tile mark" type="button">
+                    ${flagIconSvg()}
+                    <span>Mark & Next</span>
+                  </button>
+                  <button id="btn-pause-dock" class="dock-tile" type="button">
+                    ${state.paused ? playIconSvg() : pauseIconSvg()}
+                    <span>${state.paused ? "Resume" : "Pause"}</span>
+                  </button>`
             }
           </div>
-          <div class="q-footer-group">
-            <button id="btn-prev" class="btn" type="button" ${state.currentIdx === 0 ? "disabled" : ""}>← Previous</button>
+
+          <div class="q-nav-group">
+            <button id="btn-prev" class="btn" type="button" ${state.currentIdx === 0 ? "disabled" : ""}>
+              ${arrowLeftIconSvg()} Previous
+            </button>
             <button id="btn-next" class="btn btn-primary" type="button">
-              ${state.currentIdx === questions.length - 1 ? (isReview ? "Back to Dashboard" : "Save") : isReview ? "Next →" : "Save & Next →"}
+              ${state.currentIdx === questions.length - 1 ? (isReview ? "Back to Dashboard" : "Save") : isReview ? "Next" : "Save & Next"} ${arrowRightIconSvg()}
             </button>
           </div>
         </div>
@@ -340,11 +398,16 @@ export function renderExamOrReview(appEl, state, actions) {
         </div>
       </section>
 
-      <aside class="palette-card">
+      <div id="palette-backdrop" class="palette-backdrop ${state.mobilePaletteOpen ? "open" : ""}"></div>
+      <aside class="palette-card ${state.mobilePaletteOpen ? "open" : ""}">
         <div class="palette-header">
-          <h2 class="palette-title">Question Palette</h2>
-          <span class="badge badge-neutral mono">${state.currentIdx + 1}/${questions.length}</span>
+          <div class="kicker">${gridIconSvg()} Question Palette</div>
+          <div class="palette-header-right">
+            <span class="badge badge-neutral mono">${state.currentIdx + 1}/${questions.length}</span>
+            <button id="btn-close-palette" class="btn btn-circle palette-close-btn" type="button" aria-label="Close question palette">${closeIconSvg()}</button>
+          </div>
         </div>
+
         <div class="palette-grid">
           ${questions
             .map(
@@ -355,22 +418,24 @@ export function renderExamOrReview(appEl, state, actions) {
             )
             .join("")}
         </div>
+
         <div class="legend">
           ${
             isReview
               ? `
             <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Correct</span><span class="legend-count">${cntRevCorr}</span></div>
             <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Wrong</span><span class="legend-count">${cntRevWrong}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--well-bg);border-color:var(--card-border);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
           `
               : `
             <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Answered</span><span class="legend-count">${cntAns}</span></div>
             <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Unanswered</span><span class="legend-count">${cntNotAns}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--review-soft);border-color:var(--review-border);border-radius:50%;"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--surface-alt);border-color:var(--border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--warn-soft);border-color:var(--warn-border);"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--control-bg);border-color:var(--control-border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
           `
           }
         </div>
+
         ${
           !isReview
             ? `<div class="palette-submit-wrap">
@@ -393,15 +458,39 @@ export function renderExamOrReview(appEl, state, actions) {
   appEl.querySelector("#btn-theme")?.addEventListener("click", actions.toggleTheme);
   appEl.querySelector("#btn-calc")?.addEventListener("click", actions.toggleCalc);
   appEl.querySelector("#btn-submit")?.addEventListener("click", actions.promptSubmitExam);
-  appEl.querySelector("#btn-submit-side")?.addEventListener("click", actions.promptSubmitExam);
-  appEl.querySelector("#btn-pause")?.addEventListener("click", () => {
+  appEl.querySelector("#btn-submit-side")?.addEventListener("click", () => {
+    state.mobilePaletteOpen = false;
+    actions.promptSubmitExam();
+  });
+
+  const togglePause = () => {
     state.paused = !state.paused;
     actions.render();
-  });
+  };
+  appEl.querySelector("#btn-pause")?.addEventListener("click", togglePause);
+  appEl.querySelector("#btn-pause-dock")?.addEventListener("click", togglePause);
   appEl.querySelector("#btn-resume-curtain")?.addEventListener("click", () => {
     state.paused = false;
     actions.render();
   });
+
+  appEl.querySelector("#btn-mobile-palette")?.addEventListener("click", () => {
+    state.mobilePaletteOpen = !state.mobilePaletteOpen;
+    actions.render();
+  });
+  appEl.querySelector("#btn-close-palette")?.addEventListener("click", () => {
+    state.mobilePaletteOpen = false;
+    actions.render();
+  });
+  appEl.querySelector("#palette-backdrop")?.addEventListener("click", () => {
+    state.mobilePaletteOpen = false;
+    actions.render();
+  });
+
+  appEl.querySelectorAll("[data-toggle-dark-paper]").forEach((btn) =>
+    btn.addEventListener("click", actions.toggleDarkPaper)
+  );
+
   appEl.querySelector("#btn-retake")?.addEventListener("click", () => {
     if (state.isMistakeDrill) actions.startMistakeDrill();
     else actions.startPaper(paper, "exam");
@@ -410,6 +499,7 @@ export function renderExamOrReview(appEl, state, actions) {
     if (nextUnsolved) actions.startPaper(nextUnsolved, "exam");
   });
   appEl.querySelector("#btn-bookmark")?.addEventListener("click", () => actions.toggleBookmark(origPaperId, origQno));
+  appEl.querySelector("#btn-bookmark-dock")?.addEventListener("click", () => actions.toggleBookmark(origPaperId, origQno));
 
   appEl.querySelectorAll("[data-zoom]").forEach((img) =>
     img.addEventListener("click", () => actions.openZoom(img.dataset.zoom))
@@ -481,6 +571,7 @@ export function renderExamOrReview(appEl, state, actions) {
     btn.addEventListener("click", () => {
       state.currentIdx = Number(btn.dataset.jump);
       state.visited.add(questions[state.currentIdx].qno);
+      state.mobilePaletteOpen = false;
       actions.render();
     })
   );

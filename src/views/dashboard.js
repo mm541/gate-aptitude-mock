@@ -1,10 +1,27 @@
 /**
- * Dashboard view: daily recommendation, stats, filters, and paper grid.
+ * Dashboard view: daily recommendation, stats, segmented filters, and paper grid.
  */
 
 import { escapeHtml, formatTime } from "../grader.js";
 import { computeStreak, normalizeBranchGroup } from "../storage.js";
-import { calcIconSvg, themeIconSvg } from "../ui/icons.js";
+import {
+  activityIconSvg,
+  arrowRightIconSvg,
+  calcIconSvg,
+  checkCircleIconSvg,
+  chevronUpDownIconSvg,
+  downloadIconSvg,
+  flameIconSvg,
+  searchIconSvg,
+  shuffleIconSvg,
+  sparkIconSvg,
+  targetIconSvg,
+  themeIconSvg,
+  timerIconSvg,
+  uploadIconSvg,
+} from "../ui/icons.js";
+
+const PRESET_TIMERS = [10, 15, 20, 30, 0];
 
 export function renderDashboard(appEl, state, actions) {
   const attempts = Object.values(state.progress.attempts);
@@ -38,24 +55,28 @@ export function renderDashboard(appEl, state, actions) {
   });
 
   const unsolvedPool = state.catalog.filter((p) => !state.progress.attempts[p.id]);
+  const isCustomTimer = !PRESET_TIMERS.includes(state.timerMinutes);
 
   appEl.innerHTML = `
     <header class="topbar">
-      <div class="topbar-left">
-        <span class="brand-wrap">
-          <span class="brand-mark">GA</span>
-          <span>GATE Aptitude</span>
-        </span>
-        <span class="paper-pill">${totalPapers} Non-CSE Sets • ${totalPapers * 10} Qs</span>
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <span class="brand-wrap">
+            <span class="brand-mark">GA</span>
+            <span>GATE Aptitude</span>
+          </span>
+          <span class="paper-pill mono">${totalPapers} Sets · ${totalPapers * 10} Qs</span>
+        </div>
+        <div class="topbar-right">
+          <button id="btn-calc-dash" class="btn btn-sm" type="button">${calcIconSvg()} Calculator</button>
+          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          <button id="btn-export" class="btn btn-ghost-dark btn-sm" type="button" title="Export progress JSON">${downloadIconSvg()} Export</button>
+          <label class="btn btn-ghost-dark btn-sm" style="margin:0;cursor:pointer;" title="Import progress JSON">
+            ${uploadIconSvg()} Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
+          </label>
+        </div>
       </div>
-      <div class="topbar-right">
-        <button id="btn-calc-dash" class="btn btn-ghost-dark btn-sm" type="button">${calcIconSvg()} Calculator</button>
-        <button id="btn-theme" class="btn btn-ghost-dark btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
-        <button id="btn-export" class="btn btn-ghost-dark btn-sm" type="button">Export</button>
-        <label class="btn btn-ghost-dark btn-sm" style="margin:0;">
-          Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
-        </label>
-      </div>
+      <div class="hud-progress"><div class="hud-progress-fill" style="width:${pctDone}%"></div></div>
     </header>
 
     <main class="container">
@@ -64,38 +85,45 @@ export function renderDashboard(appEl, state, actions) {
           ? `
         <section class="hero-card">
           <div class="hero-left">
-            <div class="hero-eyebrow">Today's Recommended Set • 10 Qs • 15 Marks</div>
+            <div class="kicker">${sparkIconSvg()} Recommended Today · 10 Qs · 15 Marks</div>
             <h1 class="hero-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
-            <p class="hero-sub">Zero CSE overlap. Official GATE marking (+1/−0.33 and +2/−0.67) with authentic TCS iON calculator.</p>
+            <p class="hero-sub">Zero CSE overlap. Authentic GATE scoring (+1/−0.33 and +2/−0.67) paired with a dual-mode scientific calculator.</p>
             <div class="hero-progress-wrap">
               <div class="hero-progress-meta">
-                <span>Archive Progress</span>
+                <span>Archive Completion</span>
                 <span class="mono">${solvedCount} / ${totalPapers} (${pctDone}%)</span>
               </div>
               <div class="progress-track"><div class="progress-fill" style="width:${pctDone}%"></div></div>
             </div>
           </div>
+
           <div class="hero-actions">
-            <div class="hero-action-row">
-              <select id="sel-timer" class="select-dark" aria-label="Mock timer duration">
-                ${[10, 15, 20, 25, 30]
-                  .map((m) => `<option value="${m}" ${state.timerMinutes === m ? "selected" : ""}>${m} min timer</option>`)
+            <div class="hero-timer-block">
+              <div class="kicker">${timerIconSvg()} Mock Timer</div>
+              <div class="seg-track" role="group" aria-label="Mock timer duration">
+                ${[10, 15, 20, 30]
+                  .map(
+                    (m) =>
+                      `<button type="button" class="seg-btn ${state.timerMinutes === m ? "active-indigo" : ""}" data-timer-min="${m}">${m}m</button>`
+                  )
                   .join("")}
-                ${
-                  ![0, 10, 15, 20, 25, 30].includes(state.timerMinutes)
-                    ? `<option value="${state.timerMinutes}" selected>${state.timerMinutes} min (custom)</option>`
-                    : ""
-                }
-                <option value="0" ${state.timerMinutes === 0 ? "selected" : ""}>Untimed</option>
-                <option value="custom">Custom minutes…</option>
-              </select>
-              <button id="btn-start-next" class="btn btn-success btn-lg" type="button">Start Today's Paper →</button>
+                <button type="button" class="seg-btn ${state.timerMinutes === 0 ? "active-indigo" : ""}" data-timer-min="0">Untimed</button>
+                <button type="button" class="seg-btn ${isCustomTimer ? "active-indigo" : ""}" data-timer-min="custom">
+                  ${isCustomTimer ? `${state.timerMinutes}m` : "Custom"}
+                </button>
+              </div>
             </div>
-            ${
-              unsolvedPool.length > 1
-                ? `<button id="btn-random" class="btn btn-ghost-dark btn-sm" type="button">Pick Random Unsolved Set</button>`
-                : ""
-            }
+
+            <div class="hero-action-row">
+              ${
+                unsolvedPool.length > 1
+                  ? `<button id="btn-random" class="btn btn-lg" type="button">${shuffleIconSvg()} Random Unsolved</button>`
+                  : ""
+              }
+              <button id="btn-start-next" class="btn btn-primary btn-lg" type="button">
+                Start Today's Paper ${arrowRightIconSvg()}
+              </button>
+            </div>
           </div>
         </section>
       `
@@ -104,23 +132,23 @@ export function renderDashboard(appEl, state, actions) {
 
       <section class="stats-grid">
         <div class="stat-card">
-          <div class="stat-head"><span class="stat-label">Papers Solved</span></div>
-          <div class="stat-value mono">${solvedCount} <span style="font-size:0.95rem;color:var(--muted)">/ ${totalPapers}</span></div>
-          <div class="stat-sub">${totalPapers - solvedCount} unspoiled papers left</div>
+          <div class="kicker">${checkCircleIconSvg()} Papers Solved</div>
+          <div class="stat-value mono">${solvedCount} <span class="stat-denom">/ ${totalPapers}</span></div>
+          <div class="stat-sub">${totalPapers - solvedCount} unspoiled sets remaining</div>
         </div>
         <div class="stat-card">
-          <div class="stat-head"><span class="stat-label">Average Score</span></div>
-          <div class="stat-value mono">${avgScore} <span style="font-size:0.95rem;color:var(--muted)">/ 15</span></div>
+          <div class="kicker">${targetIconSvg()} Average Score</div>
+          <div class="stat-value mono">${avgScore} <span class="stat-denom">/ 15</span></div>
           <div class="stat-sub">Official GATE negative marking</div>
         </div>
         <div class="stat-card">
-          <div class="stat-head"><span class="stat-label">Overall Accuracy</span></div>
+          <div class="kicker">${activityIconSvg()} Overall Accuracy</div>
           <div class="stat-value mono">${accuracy}</div>
           <div class="stat-sub">${totalCorrect} correct of ${totalAttempted} attempted</div>
         </div>
         <div class="stat-card">
-          <div class="stat-head"><span class="stat-label">Streak & Mistake Drill</span></div>
-          <div class="stat-value mono">${streak} day${streak === 1 ? "" : "s"}</div>
+          <div class="kicker">${flameIconSvg()} Streak & Drills</div>
+          <div class="stat-value mono">${streak} <span class="stat-denom">day${streak === 1 ? "" : "s"}</span></div>
           <div class="stat-sub">
             ${
               drillCount > 0
@@ -132,50 +160,65 @@ export function renderDashboard(appEl, state, actions) {
       </section>
 
       <div class="toolbar">
-        <div class="filter-group">
-          <button class="pill ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
-          <button class="pill ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${totalPapers - solvedCount})</button>
-          <button class="pill ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">Solved (${solvedCount})</button>
+        <div class="seg-track" role="tablist" aria-label="Paper status filter">
+          <button type="button" class="seg-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
+          <button type="button" class="seg-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${totalPapers - solvedCount})</button>
+          <button type="button" class="seg-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">Solved (${solvedCount})</button>
         </div>
+
         <div class="filter-group">
-          <input id="inp-search" class="search-input" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch…" />
-          <select id="sel-branch" class="filter-select" aria-label="Filter by branch">
-            <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
-            ${branches
-              .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
-              .join("")}
-          </select>
-          <select id="sel-year" class="filter-select" aria-label="Filter by year">
-            <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
-            ${years
-              .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
-              .join("")}
-          </select>
+          <div class="field-input-wrap">
+            <span class="field-input-icon">${searchIconSvg()}</span>
+            <input id="inp-search" class="field-input with-icon search-input" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch…" />
+          </div>
+
+          <div class="select-wrap">
+            <select id="sel-branch" class="field-select" aria-label="Filter by branch">
+              <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+              ${branches
+                .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
+                .join("")}
+            </select>
+            <span class="select-chevron">${chevronUpDownIconSvg()}</span>
+          </div>
+
+          <div class="select-wrap">
+            <select id="sel-year" class="field-select" aria-label="Filter by year">
+              <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+              ${years
+                .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
+                .join("")}
+            </select>
+            <span class="select-chevron">${chevronUpDownIconSvg()}</span>
+          </div>
         </div>
       </div>
 
       <section class="papers-grid">
         ${
           filtered.length === 0
-            ? `<div class="empty-state">No papers match your current filters. Try clearing your search or selecting "All".</div>`
+            ? `<div class="empty-state">No papers match your current filters. Clear search or switch back to "All".</div>`
             : filtered
                 .map((p) => {
                   const att = state.progress.attempts[p.id];
-                  const sourceTag = p.source === "official_pdf" ? "Official PDF" : "Practice Archive";
+                  const sourceTag = p.source === "official_pdf" ? "Official PDF" : "Archive";
                   const scorePct = att ? Math.max(0, Math.min(100, (att.totalScore / att.maxMarks) * 100)) : 0;
                   return `
                   <article class="paper-card ${att ? "solved" : ""}">
                     <div>
                       <div class="paper-top">
                         <div>
-                          <div class="paper-id">${escapeHtml(p.id)}</div>
+                          <div class="paper-id-row">
+                            <span class="paper-status-dot" aria-hidden="true"></span>
+                            <span class="paper-id">${escapeHtml(p.id)}</span>
+                          </div>
                           <div class="paper-meta">${escapeHtml(p.branch_name)}</div>
-                          <div class="paper-meta">${p.year} • ${sourceTag}${att ? ` • ${formatTime(att.timeSpentSec || 0)}` : ""}</div>
+                          <div class="paper-meta-muted mono">${p.year} · ${sourceTag}${att ? ` · ${formatTime(att.timeSpentSec || 0)}` : ""}</div>
                         </div>
                         ${
                           att
                             ? `<span class="badge badge-success mono">${att.totalScore} / ${att.maxMarks}</span>`
-                            : `<span class="badge badge-neutral">10 Qs</span>`
+                            : `<span class="badge badge-neutral mono">10 Qs</span>`
                         }
                       </div>
                       ${
@@ -209,13 +252,19 @@ export function renderDashboard(appEl, state, actions) {
     const file = e.target.files?.[0];
     if (file) actions.importProgress(file);
   });
-  appEl.querySelector("#sel-timer")?.addEventListener("change", (e) => {
-    if (e.target.value === "custom") {
-      actions.promptCustomTimer();
-      return;
-    }
-    actions.onTimerChange(Number(e.target.value));
-  });
+
+  appEl.querySelectorAll("[data-timer-min]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const val = btn.dataset.timerMin;
+      if (val === "custom") {
+        actions.promptCustomTimer();
+        return;
+      }
+      actions.onTimerChange(Number(val));
+      actions.render();
+    })
+  );
+
   appEl.querySelector("#btn-start-next")?.addEventListener("click", () => {
     if (nextPaper) actions.startPaper(nextPaper, "exam");
   });

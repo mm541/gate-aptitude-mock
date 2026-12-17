@@ -6,9 +6,11 @@ import { initCalculator } from "./calculator/ui.js";
 import { escapeHtml, formatTime, scorePaper } from "./grader.js";
 import {
   exportProgressFile,
+  loadDarkPaper,
   loadProgress,
   loadTheme,
   readProgressFile,
+  saveDarkPaper,
   saveProgress,
   saveTheme,
   todayIso,
@@ -22,6 +24,8 @@ const state = {
   paperCache: new Map(),
   progress: loadProgress(),
   theme: loadTheme(),
+  darkPaper: loadDarkPaper(),
+  mobilePaletteOpen: false,
   view: "dashboard", // "dashboard" | "exam" | "review"
   filterStatus: "all", // "all" | "unsolved" | "solved"
   filterYear: "all",
@@ -49,6 +53,19 @@ function toggleTheme() {
   const next = state.theme === "dark" ? "light" : "dark";
   state.theme = next;
   saveTheme(next);
+  render();
+}
+
+function toggleDarkPaper() {
+  state.darkPaper = !state.darkPaper;
+  saveDarkPaper(state.darkPaper);
+  if (modals?.isZoomOpen()) {
+    modals.syncZoomPaper(
+      state.theme === "dark" && state.darkPaper,
+      state.theme === "dark",
+      state.darkPaper
+    );
+  }
   render();
 }
 
@@ -133,6 +150,7 @@ async function startPaper(entry, mode = "exam") {
   state.isMistakeDrill = false;
   state.currentIdx = 0;
   state.paused = false;
+  state.mobilePaletteOpen = false;
 
   if (mode === "review" && state.progress.attempts[paper.id]) {
     const att = state.progress.attempts[paper.id];
@@ -195,6 +213,7 @@ async function startMistakeDrill() {
   state.isMistakeDrill = true;
   state.currentIdx = 0;
   state.paused = false;
+  state.mobilePaletteOpen = false;
   state.responses = {};
   state.qTimes = {};
   state.visited = new Set([1]);
@@ -226,12 +245,14 @@ function finalizeSubmit() {
   }
   state.view = "review";
   state.currentIdx = 0;
+  state.mobilePaletteOpen = false;
   render();
 }
 
 function exitReview() {
   stopTimer();
   calcCtrl.hide();
+  state.mobilePaletteOpen = false;
   state.view = "dashboard";
   render();
 }
@@ -284,11 +305,11 @@ function promptCustomTimer() {
   modals.showDialog({
     title: "Set Custom Timer",
     bodyHtml: `
-      <p style="margin:0 0 0.7rem;">Enter duration in minutes (1–180) for each 10-question mock set:</p>
-      <input id="dlg-timer-input" class="nat-input" type="number" min="1" max="180" value="${state.timerMinutes || 15}" />
-      <div class="filter-group" style="margin-top:0.4rem;">
+      <p style="margin:0 0 0.75rem;">Enter duration in minutes (1–180) for each 10-question mock set:</p>
+      <input id="dlg-timer-input" class="field-input mono" style="width:100%;font-size:1rem;padding:0.55rem 0.75rem;" type="number" min="1" max="180" value="${state.timerMinutes || 15}" />
+      <div class="seg-track" style="margin-top:0.65rem;">
         ${[12, 18, 22, 35, 45]
-          .map((m) => `<button type="button" class="pill" data-quick-min="${m}">${m} min</button>`)
+          .map((m) => `<button type="button" class="seg-btn" data-quick-min="${m}">${m} min</button>`)
           .join("")}
       </div>
     `,
@@ -357,6 +378,11 @@ function setupGlobalShortcuts() {
         modals.closeDialog();
         return;
       }
+      if (state.mobilePaletteOpen) {
+        state.mobilePaletteOpen = false;
+        render();
+        return;
+      }
     }
     if (state.view === "dashboard") return;
     if (modals.isDialogOpen() || modals.isZoomOpen()) return;
@@ -423,12 +449,19 @@ function render() {
       promptLeaveExam,
       exitReview,
       toggleTheme,
+      toggleDarkPaper,
       toggleCalc: () => calcCtrl.toggle(),
       promptSubmitExam,
       startPaper,
       startMistakeDrill,
       toggleBookmark,
-      openZoom: (src) => modals.openZoom(src),
+      openZoom: (src) =>
+        modals.openZoom(src, {
+          useDarkPaper: state.theme === "dark" && state.darkPaper,
+          isDarkTheme: state.theme === "dark",
+          isDarkPaperPref: state.darkPaper,
+          onTogglePaper: toggleDarkPaper,
+        }),
       render,
       getNextRecommendedPaper,
     });

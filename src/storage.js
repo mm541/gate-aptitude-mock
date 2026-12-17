@@ -4,6 +4,7 @@
 
 const STORAGE_KEY = "gate_ga_non_cse_v1";
 const THEME_KEY = "gate_ga_theme_v1";
+const DARK_PAPER_KEY = "gate_ga_dark_paper_v1";
 
 export function todayIso() {
   const d = new Date();
@@ -40,15 +41,31 @@ export function loadTheme() {
   } catch {
     // ignore
   }
-  return typeof window !== "undefined" && window.matchMedia?.("(prefers-color-scheme: dark)").matches
-    ? "dark"
-    : "light";
+  return "dark";
 }
 
 export function saveTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   try {
     localStorage.setItem(THEME_KEY, theme);
+  } catch {
+    // ignore
+  }
+}
+
+export function loadDarkPaper() {
+  try {
+    const saved = localStorage.getItem(DARK_PAPER_KEY);
+    if (saved === "false") return false;
+  } catch {
+    // ignore
+  }
+  return true;
+}
+
+export function saveDarkPaper(enabled) {
+  try {
+    localStorage.setItem(DARK_PAPER_KEY, enabled ? "true" : "false");
   } catch {
     // ignore
   }

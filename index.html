@@ -26,14 +26,17 @@
         <span class="calc-dot"></span>
         <span>GATE Scientific Calculator</span>
       </div>
-      <button id="calc-close" class="calc-close" type="button" title="Close (Esc)">✕</button>
+      <button id="calc-close" class="calc-close" type="button" title="Close (Esc)" aria-label="Close calculator">×</button>
     </div>
     <div id="calc-body" class="calc-body"></div>
   </div>
 
   <!-- Image Zoom Lightbox -->
   <div id="zoom-modal" class="zoom-modal hidden" role="dialog" aria-label="Zoomed Question Image">
-    <button id="zoom-close" class="zoom-close" type="button" aria-label="Close zoom">✕</button>
+    <div class="zoom-toolbar">
+      <button id="zoom-paper-toggle" class="btn btn-sm hidden" type="button">Original Paper</button>
+      <button id="zoom-close" class="zoom-close" type="button" aria-label="Close zoom">×</button>
+    </div>
     <img id="zoom-img" alt="Zoomed question" />
   </div>
 
