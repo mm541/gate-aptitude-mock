@@ -6,6 +6,7 @@
 
 import { escapeHtml, formatTime } from "../grader.js";
 import { computeStreak, normalizeBranchGroup } from "../storage.js";
+import { closeGlassPicker, enhanceSelect } from "../ui/picker.js";
 import {
   calcIconSvg,
   checkCircleIconSvg,
@@ -45,6 +46,13 @@ export function renderDashboard(appEl, state, actions) {
   const nextPaper = actions.getNextRecommendedPaper();
   const years = [...new Set(state.catalog.map((p) => p.year))].sort((a, b) => b - a);
   const branches = [...new Set(state.catalog.map((p) => normalizeBranchGroup(p.branch)))].sort();
+  const branchCounts = {};
+  const yearCounts = {};
+  for (const p of state.catalog) {
+    const bg = normalizeBranchGroup(p.branch);
+    branchCounts[bg] = (branchCounts[bg] || 0) + 1;
+    yearCounts[p.year] = (yearCounts[p.year] || 0) + 1;
+  }
 
   const qLower = state.searchQuery.trim().toLowerCase();
   const hasActiveFilters =
@@ -182,18 +190,24 @@ export function renderDashboard(appEl, state, actions) {
           <div class="sb-filter-fields">
             <div class="select-wrap">
               <select id="sel-branch" class="field-select" aria-label="Filter by branch">
-                <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+                <option value="all" data-meta="${totalPapers}" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
                 ${branches
-                  .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
+                  .map(
+                    (b) =>
+                      `<option value="${b}" data-meta="${branchCounts[b] || 0}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`
+                  )
                   .join("")}
               </select>
               <span class="select-chevron">${chevronUpDownIconSvg()}</span>
             </div>
             <div class="select-wrap">
               <select id="sel-year" class="field-select" aria-label="Filter by year">
-                <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+                <option value="all" data-meta="${totalPapers}" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
                 ${years
-                  .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
+                  .map(
+                    (y) =>
+                      `<option value="${y}" data-meta="${yearCounts[y] || 0}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`
+                  )
                   .join("")}
               </select>
               <span class="select-chevron">${chevronUpDownIconSvg()}</span>
@@ -377,8 +391,12 @@ export function renderDashboard(appEl, state, actions) {
   `;
 
   const closeDrawer = () => {
+    closeGlassPicker();
     state.mobileSidebarOpen = false;
   };
+  closeGlassPicker();
+  enhanceSelect(appEl.querySelector("#sel-branch"), { title: "Filter by Branch" });
+  enhanceSelect(appEl.querySelector("#sel-year"), { title: "Filter by Year" });
 
   appEl.querySelector("#btn-sidebar-toggle")?.addEventListener("click", () => {
     state.mobileSidebarOpen = !state.mobileSidebarOpen;
