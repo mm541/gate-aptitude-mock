@@ -14,6 +14,7 @@ export function closeGlassPicker() {
   const state = activeState;
   activeState = null;
 
+  document.body.classList.remove("gpt-sheet-stacked");
   document.removeEventListener("keydown", state.onKeyDown, true);
   window.removeEventListener("resize", state.onResize);
 
@@ -155,7 +156,15 @@ export function openGlassPicker({ selectEl, triggerEl, title = "Select", onSelec
       listEl.appendChild(groupWrap);
       groupEntries.push({ wrap: groupWrap, options: grpBtns });
     } else if (tag === "OPTION") {
-      flushLooseOption(child);
+      if (child.dataset && child.dataset.sep === "after") {
+        flushLooseOption(child);
+        const div = document.createElement("div");
+        div.className = "gpt-picker-divider";
+        div.setAttribute("aria-hidden", "true");
+        looseCard.appendChild(div);
+      } else {
+        flushLooseOption(child);
+      }
     }
   }
 
@@ -246,7 +255,7 @@ export function openGlassPicker({ selectEl, triggerEl, title = "Select", onSelec
     }
 
     const rect = triggerEl.getBoundingClientRect();
-    const menuWidth = Math.min(Math.max(rect.width || 238, 220), Math.min(340, vw - 24));
+    const menuWidth = Math.min(Math.max(rect.width || 240, 260), Math.min(340, vw - 24));
     let left = rect.left + rect.width / 2 > vw / 2 ? rect.right - menuWidth : rect.left;
     left = Math.max(12, Math.min(vw - menuWidth - 12, left));
 
@@ -334,6 +343,9 @@ export function openGlassPicker({ selectEl, triggerEl, title = "Select", onSelec
   const onResize = () => positionMenu();
 
   document.body.appendChild(backdrop);
+  if ((window.innerWidth || 1024) <= 640 && document.querySelector(".os-sidebar.open")) {
+    document.body.classList.add("gpt-sheet-stacked");
+  }
   positionMenu();
   triggerEl.classList.add("open");
   triggerEl.setAttribute("aria-expanded", "true");

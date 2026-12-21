@@ -20,6 +20,7 @@ import {
   xIconSvg,
   zoomInIconSvg,
 } from "../ui/icons.js";
+import { attachSheetDrag } from "../ui/sheet-drag.js";
 
 let lastRenderedPaperId = null;
 let lastRenderedView = null;
@@ -214,6 +215,7 @@ export function renderExamOrReview(appEl, state, actions) {
     : 0;
 
   const scorePct = summary ? Math.max(0, Math.min(100, Math.round((summary.totalScore / summary.maxMarks) * 100))) : 0;
+  const ringColor = scorePct >= 60 ? "var(--lg-ok)" : scorePct >= 35 ? "var(--lg-warn)" : "var(--lg-err)";
   const ringCircumference = 169.646; // 2 * pi * 27
   const ringOffset = ringCircumference * (1 - scorePct / 100);
   const avgPerQ = questions.length ? Math.round(state.elapsedSec / questions.length) : 0;
@@ -273,7 +275,7 @@ export function renderExamOrReview(appEl, state, actions) {
                 <circle class="score-svg-track" cx="34" cy="34" r="27"></circle>
                 <circle class="score-svg-fill" cx="34" cy="34" r="27"
                   stroke-dasharray="${ringCircumference}"
-                  style="--ring-offset:${ringOffset.toFixed(2)};"></circle>
+                  style="--ring-offset:${ringOffset.toFixed(2)};--ring-color:${ringColor};"></circle>
               </svg>
               <div class="score-svg-label">${scorePct}%</div>
             </div>
@@ -326,12 +328,14 @@ export function renderExamOrReview(appEl, state, actions) {
             <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
             ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
             ${q.origPaperId ? `<span class="badge badge-neutral mono">${escapeHtml(q.origPaperId)} Q${origQno}</span>` : ""}
-            ${!isReview && curMarked ? `<span class="badge badge-warn">Marked</span>` : !isReview && curAnswered ? `<span class="badge badge-success">Answered</span>` : ""}
           </div>
           <div class="q-header-right">
-            <span class="q-time-chip" title="Time spent on this question">
-              Q time: <span id="q-time-live">${formatTime(state.qTimes[q.qno] || 0)}</span>
-            </span>
+            <div class="q-header-status-group">
+              ${!isReview && curMarked ? `<span class="badge badge-warn">Marked</span>` : !isReview && curAnswered ? `<span class="badge badge-success">Answered</span>` : ""}
+              <span class="q-time-chip" title="Time spent on this question">
+                Q time: <span id="q-time-live">${formatTime(state.qTimes[q.qno] || 0)}</span>
+              </span>
+            </div>
             <button id="btn-bookmark" class="bm-btn ${isBookmarked ? "active" : ""}" type="button">
               ${bookmarkIconSvg(isBookmarked)} ${isBookmarked ? "Bookmarked" : "Bookmark"}
             </button>
@@ -403,23 +407,23 @@ export function renderExamOrReview(appEl, state, actions) {
             ${
               isReview
                 ? `<button id="btn-bookmark-dock" class="dock-tile ${isBookmarked ? "active" : ""}" type="button">
-                    ${bookmarkIconSvg(isBookmarked)}
+                    <span class="dock-icon">${bookmarkIconSvg(isBookmarked)}</span>
                     <span>${isBookmarked ? "Saved" : "Bookmark"}</span>
                   </button>
                   <a class="dock-tile" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
-                    ${externalLinkIconSvg()}
+                    <span class="dock-icon">${externalLinkIconSvg()}</span>
                     <span>Discuss</span>
                   </a>`
                 : `<button id="btn-clear" class="dock-tile" type="button">
-                    ${eraserIconSvg()}
+                    <span class="dock-icon">${eraserIconSvg()}</span>
                     <span>Clear</span>
                   </button>
                   <button id="btn-mark-next" class="dock-tile mark" type="button">
-                    ${flagIconSvg()}
+                    <span class="dock-icon">${flagIconSvg()}</span>
                     <span>Mark & Next</span>
                   </button>
                   <button id="btn-pause-dock" class="dock-tile" type="button">
-                    ${state.paused ? playIconSvg() : pauseIconSvg()}
+                    <span class="dock-icon">${state.paused ? playIconSvg() : pauseIconSvg()}</span>
                     <span>${state.paused ? "Resume" : "Pause"}</span>
                   </button>`
             }
@@ -545,6 +549,19 @@ export function renderExamOrReview(appEl, state, actions) {
     state.mobilePaletteOpen = false;
     actions.render();
   });
+  const paletteCardEl = appEl.querySelector(".palette-card");
+  if (paletteCardEl) {
+    attachSheetDrag({
+      sheetEl: paletteCardEl,
+      handleSelector: ".sheet-handle, .palette-header",
+      maxWidth: 960,
+      threshold: 68,
+      onDismiss: () => {
+        state.mobilePaletteOpen = false;
+        actions.render();
+      },
+    });
+  }
 
   appEl.querySelectorAll("[data-toggle-dark-paper]").forEach((btn) =>
     btn.addEventListener("click", actions.toggleDarkPaper)

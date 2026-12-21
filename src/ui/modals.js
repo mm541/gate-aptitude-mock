@@ -1,3 +1,5 @@
+import { attachSheetDrag } from "./sheet-drag.js";
+
 /**
  * Image zoom lightbox, toast notifications, and reusable confirmation/input dialog modals.
  */
@@ -64,6 +66,7 @@ export function initModals() {
   function showDialog({ title, bodyHtml, actions }) {
     clearTimeout(dialogClearTimer);
     dialogCard.innerHTML = `
+      <div class="dialog-grabber" aria-hidden="true"></div>
       <h3 class="dialog-title">${title}</h3>
       <div class="dialog-body">${bodyHtml}</div>
       <div class="dialog-actions">
@@ -75,6 +78,13 @@ export function initModals() {
           .join("")}
       </div>
     `;
+    attachSheetDrag({
+      sheetEl: dialogCard,
+      handleSelector: ".dialog-grabber, .dialog-title",
+      maxWidth: 640,
+      threshold: 64,
+      onDismiss: closeDialog,
+    });
     dialogCard.querySelectorAll("[data-dlg-act]").forEach((btn) => {
       const act = actions[Number(btn.dataset.dlgAct)];
       btn.addEventListener("click", () => act.onClick());

@@ -6,8 +6,8 @@
 
 import { escapeHtml, formatTime } from "../grader.js";
 import { computeStreak, normalizeBranchGroup } from "../storage.js";
-import { closeGlassPicker, enhanceSelect } from "../ui/picker.js";
 import {
+  activityIconSvg,
   calcIconSvg,
   checkCircleIconSvg,
   chevronUpDownIconSvg,
@@ -21,11 +21,32 @@ import {
   searchIconSvg,
   shuffleIconSvg,
   sidebarIconSvg,
+  slidersIconSvg,
+  targetIconSvg,
   themeIconSvg,
   uploadIconSvg,
 } from "../ui/icons.js";
+import { closeGlassPicker, enhanceSelect } from "../ui/picker.js";
+import { attachSheetDrag } from "../ui/sheet-drag.js";
 
 const PRESET_TIMERS = [10, 15, 20, 30, 0];
+
+const BRANCH_LABELS = {
+  AE: "AE — Aerospace Engg",
+  CE: "CE — Civil Engg",
+  CH: "CH — Chemical Engg",
+  DA: "DA — Data Science & AI",
+  EC: "EC — Electronics & Comm",
+  EE: "EE — Electrical Engg",
+  IN: "IN — Instrumentation",
+  ME: "ME — Mechanical Engg",
+  PE: "PE — Petroleum Engg",
+  PH: "PH — Physics",
+  PI: "PI — Production & Ind.",
+  XE: "XE — Engg Sciences",
+};
+
+let prevStatusSegIndex = 0;
 
 export function renderDashboard(appEl, state, actions) {
   const attempts = Object.values(state.progress.attempts);
@@ -87,6 +108,9 @@ export function renderDashboard(appEl, state, actions) {
         : "All Papers";
   const statusSegIndex =
     state.filterStatus === "unsolved" ? 1 : state.filterStatus === "solved" ? 2 : 0;
+  const fromSegIndex = prevStatusSegIndex;
+  prevStatusSegIndex = statusSegIndex;
+  const prevSidebarScroll = appEl.querySelector(".os-sidebar")?.scrollTop || 0;
 
   appEl.innerHTML = `
     <header class="topbar">
@@ -190,11 +214,11 @@ export function renderDashboard(appEl, state, actions) {
           <div class="sb-filter-fields">
             <div class="select-wrap">
               <select id="sel-branch" class="field-select" aria-label="Filter by branch">
-                <option value="all" data-meta="${totalPapers}" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+                <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
                 ${branches
                   .map(
                     (b) =>
-                      `<option value="${b}" data-meta="${branchCounts[b] || 0}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`
+                      `<option value="${b}" data-meta="${branchCounts[b] || 0}" ${state.filterBranch === b ? "selected" : ""}>${escapeHtml(BRANCH_LABELS[b] || b)}</option>`
                   )
                   .join("")}
               </select>
@@ -202,7 +226,7 @@ export function renderDashboard(appEl, state, actions) {
             </div>
             <div class="select-wrap">
               <select id="sel-year" class="field-select" aria-label="Filter by year">
-                <option value="all" data-meta="${totalPapers}" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+                <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
                 ${years
                   .map(
                     (y) =>
@@ -252,9 +276,9 @@ export function renderDashboard(appEl, state, actions) {
         ${
           nextPaper
             ? `
-          <section class="upnext-bar">
+          <section class="upnext-bar rim-box">
             <div class="upnext-info">
-              <div class="kicker">Up Next · ${state.timerMinutes > 0 ? `${state.timerMinutes} min timer` : "Untimed"}</div>
+              <div class="kicker upnext-eyebrow"><span class="upnext-orb" aria-hidden="true"></span> Up Next · ${state.timerMinutes > 0 ? `${state.timerMinutes} min timer` : "Untimed"}</div>
               <h1 class="upnext-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
               <div class="upnext-meta mono">
                 <span>${nextPaper.year}</span>
@@ -279,27 +303,27 @@ export function renderDashboard(appEl, state, actions) {
             : ""
         }
 
-        <section class="stats-strip" aria-label="Practice summary">
+        <section class="stats-strip rim-box" aria-label="Practice summary">
           <div class="stat-cell">
-            <span class="stat-label">Papers Solved</span>
+            <span class="stat-label">${checkCircleIconSvg()} Papers Solved</span>
             <div class="stat-val-row">
               <span class="stat-value mono">${solvedCount} <span class="stat-denom">/ ${totalPapers}</span></span>
             </div>
           </div>
           <div class="stat-cell">
-            <span class="stat-label">Average Score</span>
+            <span class="stat-label">${targetIconSvg()} Average Score</span>
             <div class="stat-val-row">
               <span class="stat-value mono">${avgScore} <span class="stat-denom">/ 15</span></span>
             </div>
           </div>
           <div class="stat-cell">
-            <span class="stat-label">Accuracy</span>
+            <span class="stat-label">${activityIconSvg()} Accuracy</span>
             <div class="stat-val-row">
               <span class="stat-value mono">${accuracy}</span>
             </div>
           </div>
           <div class="stat-cell">
-            <span class="stat-label">Streak & Drill</span>
+            <span class="stat-label">${flameIconSvg()} Streak & Drill</span>
             <div class="stat-val-row">
               <span class="stat-value mono">${streak}<span class="stat-denom">d</span></span>
               ${
@@ -342,11 +366,10 @@ export function renderDashboard(appEl, state, actions) {
                             ${
                               att
                                 ? `<span class="badge badge-success mono">${att.totalScore}/${att.maxMarks}</span>`
-                                : ""
+                                : `<span class="badge badge-neutral mono">${p.year}</span>`
                             }
                           </div>
                           <div class="paper-branch">${escapeHtml(p.branch_name)}</div>
-                          <div class="paper-meta mono">${p.year} · ${sourceTag}${att ? ` · ${formatTime(att.timeSpentSec || 0)}` : " · 10 Qs"}</div>
                         </div>
                       </div>
                       ${
@@ -355,8 +378,13 @@ export function renderDashboard(appEl, state, actions) {
                           : ""
                       }
                       <div class="paper-bottom">
+                        ${
+                          att
+                            ? ""
+                            : `<span class="paper-foot-meta mono">${sourceTag} · 10 Qs</span>`
+                        }
                         <div class="paper-actions">
-                          <button class="btn ${att ? "" : "btn-ghost"}" data-start="${escapeHtml(p.id)}" type="button">
+                          <button class="btn ${att ? "" : "paper-start-pill"}" data-start="${escapeHtml(p.id)}" type="button">
                             ${att ? "Retake" : "Start →"}
                           </button>
                           ${
@@ -374,21 +402,33 @@ export function renderDashboard(appEl, state, actions) {
       </main>
     </div>
 
+    <div class="ios-tabbar-scrim" aria-hidden="true"></div>
     <nav class="ios-tabbar rim-box" aria-label="Quick navigation">
-      <button type="button" class="ios-tab-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">
-        ${layersIconSvg()}<span>All</span>
-      </button>
-      <button type="button" class="ios-tab-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">
-        ${circleDashedIconSvg()}<span>Unsolved</span>
-      </button>
-      <button type="button" class="ios-tab-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">
-        ${checkCircleIconSvg()}<span>Solved</span>
-      </button>
-      <button id="btn-tab-filters" type="button" class="ios-tab-btn ${state.mobileSidebarOpen ? "active" : ""}">
-        ${sidebarIconSvg()}<span>Controls</span>
+      <div class="ios-tab-seg" style="--tab-index:${fromSegIndex};">
+        <div class="ios-tab-indicator" aria-hidden="true"></div>
+        <button type="button" class="ios-tab-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">
+          ${layersIconSvg()}<span>All</span>
+        </button>
+        <button type="button" class="ios-tab-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">
+          ${circleDashedIconSvg()}<span>Unsolved</span>
+        </button>
+        <button type="button" class="ios-tab-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">
+          ${checkCircleIconSvg()}<span>Solved</span>
+        </button>
+      </div>
+      <span class="ios-tab-divider" aria-hidden="true"></span>
+      <button id="btn-tab-filters" type="button" class="ios-tab-btn ios-tab-filter ${state.mobileSidebarOpen ? "active" : ""}">
+        ${slidersIconSvg()}<span>Filters</span>
       </button>
     </nav>
   `;
+
+  const sidebarEl = appEl.querySelector(".os-sidebar");
+  if (sidebarEl && prevSidebarScroll > 0) sidebarEl.scrollTop = prevSidebarScroll;
+  const tabSegEl = appEl.querySelector(".ios-tab-seg");
+  if (tabSegEl && fromSegIndex !== statusSegIndex) {
+    requestAnimationFrame(() => tabSegEl.style.setProperty("--tab-index", String(statusSegIndex)));
+  }
 
   const closeDrawer = () => {
     closeGlassPicker();
@@ -397,6 +437,18 @@ export function renderDashboard(appEl, state, actions) {
   closeGlassPicker();
   enhanceSelect(appEl.querySelector("#sel-branch"), { title: "Filter by Branch" });
   enhanceSelect(appEl.querySelector("#sel-year"), { title: "Filter by Year" });
+  if (sidebarEl) {
+    attachSheetDrag({
+      sheetEl: sidebarEl,
+      handleSelector: ".os-sheet-grabber, .os-sidebar-head-mobile",
+      maxWidth: 900,
+      threshold: 68,
+      onDismiss: () => {
+        closeDrawer();
+        actions.render();
+      },
+    });
+  }
 
   appEl.querySelector("#btn-sidebar-toggle")?.addEventListener("click", () => {
     state.mobileSidebarOpen = !state.mobileSidebarOpen;

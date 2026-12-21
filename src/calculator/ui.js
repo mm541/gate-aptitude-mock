@@ -4,6 +4,7 @@
  */
 
 import { formatCalcNumber, GateCalculatorEngine } from "./engine.js";
+import { attachSheetDrag } from "../ui/sheet-drag.js";
 
 const CALC_MODE_KEY = "gate_ga_calc_mode_v1";
 
@@ -22,6 +23,14 @@ export function initCalculator() {
   const header = document.getElementById("calc-header");
   const closeBtn = document.getElementById("calc-close");
   const body = document.getElementById("calc-body");
+
+  attachSheetDrag({
+    sheetEl: modal,
+    handleSelector: ".calc-sheet-grabber, .calc-header",
+    maxWidth: 620,
+    threshold: 68,
+    onDismiss: () => modal.classList.add("hidden"),
+  });
 
   const engine = new GateCalculatorEngine();
   engine.setInputMode(loadCalcMode());
