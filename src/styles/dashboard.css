@@ -214,20 +214,37 @@
 .os-main.dash-enter { animation: gpt-panel-in 0.24s var(--ease-sheet); }
 .mobile-controls { display: none; }
 
-/* Elevated Hero Action Card with Optical Glass Rim */
+/* Balanced 2-Zone Bento Hero Grid (Zero Wide-Banner Dead Space) */
+.dash-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+.dash-hero-grid.no-hero {
+  grid-template-columns: 1fr;
+}
+
+/* Elevated Mission Card (Exact gpt-hero-card Proportions!) */
 .upnext-bar {
   background: var(--lg-top-sheen), var(--lg-hero-bg);
-  box-shadow: var(--lg-card-shadow);
+  box-shadow: var(--lg-card-shadow), inset 0 0 0 0.5px var(--lg-hairline);
   border-radius: 22px;
-  padding: 16px 20px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+}
+
+.upnext-top-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 8px;
   flex-wrap: wrap;
 }
-
-.upnext-info { min-width: 0; flex: 1 1 280px; }
 
 .upnext-eyebrow {
   display: inline-flex;
@@ -239,56 +256,99 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--lg-accent);
-  opacity: 0.78;
+  background: var(--lg-ok);
+  box-shadow: 0 0 8px rgba(52, 211, 153, 0.42);
+  flex-shrink: 0;
+}
+
+.upnext-pill {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+  background: var(--lg-well);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.upnext-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.upnext-id {
+  display: inline-flex;
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--lg-chip-text);
+  background: var(--lg-accent-soft);
+  box-shadow: inset 0 0 0 0.5px var(--lg-accent-border);
+  padding: 2.5px 8px;
+  border-radius: 7px;
 }
 
 .upnext-title {
-  margin: 5px 0 4px;
-  font-size: 18px;
+  margin: 2px 0 0;
+  font-size: 21px;
   font-weight: 700;
-  letter-spacing: -0.024em;
+  line-height: 1.2;
+  letter-spacing: -0.028em;
   color: var(--lg-text);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
-.upnext-meta {
-  font-size: 12px;
+.upnext-sub {
+  font-size: 12.5px;
   color: var(--lg-muted);
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
+  line-height: 1.4;
 }
 
 .upnext-actions {
   display: flex;
   align-items: center;
   gap: 8px;
-  flex-shrink: 0;
 }
 
-/* Grouped Architectural Stats Card with Optical Rim */
+.upnext-actions .btn-primary {
+  flex: 1;
+  height: 44px;
+  font-size: 13.5px;
+}
+
+.upnext-actions .btn-lg {
+  height: 44px;
+}
+
+/* 2x2 Compact Satin Bento Telemetry Grid */
 .stats-strip {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  background: var(--lg-card);
-  box-shadow: var(--lg-card-shadow);
-  border-radius: 20px;
-  overflow: hidden;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
 }
 
 .stat-cell {
-  padding: 13px 16px;
-  border-right: 1px solid var(--lg-hairline);
+  background: var(--lg-card);
+  box-shadow: var(--lg-card-shadow), inset 0 0 0 0.5px var(--lg-hairline);
+  border-radius: 18px;
+  padding: 13px 14px 12px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
 }
 
-.stat-cell:last-child { border-right: none; }
+.stat-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
 
 .stat-label {
   display: inline-flex;
@@ -299,30 +359,92 @@
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--lg-muted);
-  opacity: 0.82;
+  opacity: 0.84;
+  white-space: nowrap;
 }
 
-.stat-label svg { opacity: 0.75; flex-shrink: 0; }
+.stat-label svg { opacity: 0.78; flex-shrink: 0; width: 13px; height: 13px; }
+
+.stat-meta-pill {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+  background: var(--lg-well);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  padding: 1.5px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.stat-meta-pill.ok {
+  color: var(--lg-ok);
+  background: var(--lg-ok-soft);
+  box-shadow: inset 0 0 0 0.5px var(--lg-ok-border);
+}
 
 .stat-val-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-width: 0;
 }
 
 .stat-value {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 700;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.028em;
+  line-height: 1.1;
   color: var(--lg-text);
+  white-space: nowrap;
 }
 
 .stat-denom {
   font-size: 12px;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--lg-muted);
-  margin-left: 2px;
+  margin-left: 4px;
+}
+
+.stat-bar {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--lg-well);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.stat-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--lg-accent);
+  transition: width 360ms var(--ease-sheet);
+}
+
+.stat-bar-fill.ok { background: var(--lg-ok); }
+.stat-bar-fill.warn { background: var(--lg-warn); }
+.stat-bar-fill.err { background: var(--lg-err); }
+
+.stat-drill-btn {
+  height: 29px;
+  padding: 0 11px;
+  font-size: 11.5px;
+  flex-shrink: 0;
+}
+
+.stat-caption {
+  font-size: 10.5px;
+  color: var(--lg-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.2;
+}
+
+@media (max-width: 1120px) {
+  .dash-hero-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Section Header */
@@ -669,17 +791,17 @@
   }
 
   .mobile-controls .seg-track { display: none; }
-  .upnext-bar { padding: 15px 14px; border-radius: 22px; gap: 12px; }
-  .upnext-title { font-size: 16.5px; white-space: normal; }
+  .dash-hero-grid { gap: 10px; }
+  .upnext-bar { padding: 14px 14px; border-radius: 20px; gap: 12px; }
+  .upnext-title { font-size: 18px; }
   .upnext-actions { width: 100%; }
-  .upnext-actions .btn-primary { flex: 1; height: 46px; }
-  .upnext-actions .btn-lg { height: 46px; }
+  .upnext-actions .btn-primary { flex: 1; height: 44px; }
+  .upnext-actions .btn-lg { height: 44px; }
 
-  .stats-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); border-radius: 20px; }
-  .stat-cell { padding: 12px 13px; border-bottom: 1px solid var(--lg-hairline); }
-  .stat-cell:nth-child(2n) { border-right: none; }
-  .stat-cell:nth-last-child(-n+2) { border-bottom: none; }
-  .stat-value { font-size: 18px; }
+  .stats-strip { gap: 8px; }
+  .stat-cell { padding: 11px 12px; border-radius: 16px; gap: 6px; }
+  .stat-value { font-size: 19px; }
+  .stat-meta-pill { font-size: 9.5px; padding: 1.5px 6px; }
 
   /* Grouped iOS Settings Paper List */
   .papers-grid {

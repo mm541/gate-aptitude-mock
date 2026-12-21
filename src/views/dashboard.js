@@ -58,10 +58,16 @@ export function renderDashboard(appEl, state, actions) {
     ? attempts.reduce((acc, a) => acc + a.totalScore, 0) / solvedCount
     : null;
   const avgScore = avgScoreNum !== null ? avgScoreNum.toFixed(2) : "—";
+  const avgPct = avgScoreNum !== null ? Math.max(0, Math.min(100, Math.round((avgScoreNum / 15) * 100))) : 0;
+  const bestScoreNum = solvedCount
+    ? Math.max(...attempts.map((a) => Number(a.totalScore) || 0))
+    : null;
+  const bestScore = bestScoreNum !== null ? bestScoreNum.toFixed(2).replace(/\.00$/, "") : null;
   const totalCorrect = attempts.reduce((acc, a) => acc + a.correct, 0);
   const totalAttempted = attempts.reduce((acc, a) => acc + a.correct + a.wrong, 0);
   const accPct = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : 0;
   const accuracy = totalAttempted ? `${accPct}%` : "—";
+  const accTone = !totalAttempted ? "" : accPct >= 70 ? "ok" : accPct >= 45 ? "warn" : "err";
   const streak = computeStreak(state.progress.solvedDates);
   const drillCounts = actions.getDrillCounts();
   const nextPaper = actions.getNextRecommendedPaper();
@@ -287,67 +293,89 @@ export function renderDashboard(appEl, state, actions) {
           </div>
         </div>
 
-        ${
-          nextPaper
-            ? `
-          <section class="upnext-bar rim-box">
-            <div class="upnext-info">
-              <div class="kicker upnext-eyebrow"><span class="upnext-orb" aria-hidden="true"></span> Up Next · ${state.timerMinutes > 0 ? `${state.timerMinutes} min timer` : "Untimed"}</div>
-              <h1 class="upnext-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(formatBranchName(nextPaper.branch, nextPaper.branch_name))}</h1>
-              <div class="upnext-meta mono">
-                <span>${nextPaper.year}</span>
-                <span>·</span>
-                <span>${nextPaper.question_count} Qs / 15 Marks</span>
-                <span>·</span>
-                <span>${nextPaper.source === "official_pdf" ? "Official PDF" : "Archive"}</span>
+        <div class="dash-hero-grid ${nextPaper ? "" : "no-hero"}">
+          ${
+            nextPaper
+              ? `
+            <section class="upnext-bar">
+              <div class="upnext-top-row">
+                <div class="kicker upnext-eyebrow">
+                  <span class="upnext-orb" aria-hidden="true"></span>
+                  Up Next · ${state.timerMinutes > 0 ? `${state.timerMinutes} min timer` : "Untimed"}
+                </div>
+                <span class="upnext-pill mono">${nextPaper.source === "official_pdf" ? "Official PDF" : "Archive"} · ${nextPaper.question_count} Qs / 15</span>
               </div>
+              <div class="upnext-body">
+                <span class="upnext-id mono">${escapeHtml(nextPaper.id)}</span>
+                <h1 class="upnext-title">${escapeHtml(formatBranchName(nextPaper.branch, nextPaper.branch_name))}</h1>
+                <div class="upnext-sub">GATE ${nextPaper.year} General Aptitude · ${unsolvedCount} left in queue</div>
+              </div>
+              <div class="upnext-actions">
+                <button id="btn-start-next" class="btn btn-primary btn-lg" type="button">
+                  ${playIconSvg()} Start Mock
+                </button>
+                ${
+                  unsolvedPool.length > 1
+                    ? `<button id="btn-random" class="btn btn-lg" type="button">${shuffleIconSvg()} <span>Random</span></button>`
+                    : ""
+                }
+              </div>
+            </section>
+          `
+              : ""
+          }
+
+          <section class="stats-strip" aria-label="Practice summary">
+            <div class="stat-cell">
+              <div class="stat-head-row">
+                <span class="stat-label">${checkCircleIconSvg()} Solved</span>
+                <span class="stat-meta-pill mono">${pctDone}%</span>
+              </div>
+              <div class="stat-val-row">
+                <span class="stat-value mono">${solvedCount}<span class="stat-denom">/ ${totalPapers}</span></span>
+              </div>
+              <div class="stat-bar"><div class="stat-bar-fill ok" style="width:${pctDone}%"></div></div>
             </div>
-            <div class="upnext-actions">
-              ${
-                unsolvedPool.length > 1
-                  ? `<button id="btn-random" class="btn btn-lg" type="button">${shuffleIconSvg()} <span class="hide-xs">Random</span></button>`
-                  : ""
-              }
-              <button id="btn-start-next" class="btn btn-primary btn-lg" type="button">
-                ${playIconSvg()} Start Mock
-              </button>
+
+            <div class="stat-cell">
+              <div class="stat-head-row">
+                <span class="stat-label">${targetIconSvg()} Avg Score</span>
+                ${bestScore !== null ? `<span class="stat-meta-pill mono">Best ${bestScore}</span>` : `<span class="stat-meta-pill mono">15 max</span>`}
+              </div>
+              <div class="stat-val-row">
+                <span class="stat-value mono">${avgScore}<span class="stat-denom">/ 15</span></span>
+              </div>
+              <div class="stat-bar"><div class="stat-bar-fill" style="width:${avgPct}%"></div></div>
+            </div>
+
+            <div class="stat-cell">
+              <div class="stat-head-row">
+                <span class="stat-label">${activityIconSvg()} Accuracy</span>
+                ${totalAttempted ? `<span class="stat-meta-pill mono">${totalCorrect}/${totalAttempted}</span>` : ""}
+              </div>
+              <div class="stat-val-row">
+                <span class="stat-value mono">${accuracy}</span>
+              </div>
+              <div class="stat-bar"><div class="stat-bar-fill ${accTone}" style="width:${accPct}%"></div></div>
+            </div>
+
+            <div class="stat-cell stat-cell-drill">
+              <div class="stat-head-row">
+                <span class="stat-label">${flameIconSvg()} Streak & Drill</span>
+                ${streak > 0 ? `<span class="stat-meta-pill ok mono">Active</span>` : ""}
+              </div>
+              <div class="stat-val-row">
+                <span class="stat-value mono">${streak}<span class="stat-denom">d</span></span>
+                ${
+                  drillCounts.total > 0
+                    ? `<button id="btn-drill-inline" class="btn btn-sm stat-drill-btn" type="button">Drill (${drillCounts.total})</button>`
+                    : `<span class="stat-denom">All clear</span>`
+                }
+              </div>
+              <div class="stat-caption mono">${drillCounts.wrong} wrong · ${drillCounts.unattempted} skip${drillCounts.bookmarked ? `<span class="hide-xs"> · ${drillCounts.bookmarked} saved</span>` : ""}</div>
             </div>
           </section>
-        `
-            : ""
-        }
-
-        <section class="stats-strip rim-box" aria-label="Practice summary">
-          <div class="stat-cell">
-            <span class="stat-label">${checkCircleIconSvg()} Papers Solved</span>
-            <div class="stat-val-row">
-              <span class="stat-value mono">${solvedCount} <span class="stat-denom">/ ${totalPapers}</span></span>
-            </div>
-          </div>
-          <div class="stat-cell">
-            <span class="stat-label">${targetIconSvg()} Average Score</span>
-            <div class="stat-val-row">
-              <span class="stat-value mono">${avgScore} <span class="stat-denom">/ 15</span></span>
-            </div>
-          </div>
-          <div class="stat-cell">
-            <span class="stat-label">${activityIconSvg()} Accuracy</span>
-            <div class="stat-val-row">
-              <span class="stat-value mono">${accuracy}</span>
-            </div>
-          </div>
-          <div class="stat-cell">
-            <span class="stat-label">${flameIconSvg()} Streak & Drill</span>
-            <div class="stat-val-row">
-              <span class="stat-value mono">${streak}<span class="stat-denom">d</span></span>
-              ${
-                drillCounts.total > 0
-                  ? `<button id="btn-drill-inline" class="btn btn-sm" type="button">Drill (${drillCounts.total})</button>`
-                  : `<span class="stat-denom">No saved Qs</span>`
-              }
-            </div>
-          </div>
-        </section>
+        </div>
 
         <div class="workspace-head">
           <h2 class="workspace-title">
