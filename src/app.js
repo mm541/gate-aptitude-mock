@@ -28,6 +28,7 @@ const state = {
   theme: loadTheme(),
   darkPaper: loadDarkPaper(),
   mobilePaletteOpen: false,
+  mobileSidebarOpen: false,
   view: "dashboard", // "dashboard" | "exam" | "review"
   filterStatus: "all", // "all" | "unsolved" | "solved"
   filterYear: "all",
@@ -496,6 +497,11 @@ function setupGlobalShortcuts() {
       }
       if (state.mobilePaletteOpen) {
         state.mobilePaletteOpen = false;
+        render();
+        return;
+      }
+      if (state.mobileSidebarOpen) {
+        state.mobileSidebarOpen = false;
         render();
         return;
       }

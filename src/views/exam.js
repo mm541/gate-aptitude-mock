@@ -227,7 +227,7 @@ export function renderExamOrReview(appEl, state, actions) {
     <header class="topbar">
       <div class="topbar-inner">
         <div class="topbar-left">
-          <button id="btn-back" class="btn btn-sm" type="button" aria-label="Back to Papers">${arrowLeftIconSvg()} <span class="hide-xs">Papers</span></button>
+          <button id="btn-back" class="btn btn-ghost btn-sm" type="button" aria-label="Back to Papers">${arrowLeftIconSvg()} <span class="hide-xs">Papers</span></button>
           <span class="paper-pill mono">${escapeHtml(paper.id)} <span class="hide-sm">· ${questions.length} Qs</span></span>
         </div>
 
@@ -242,20 +242,20 @@ export function renderExamOrReview(appEl, state, actions) {
             <span class="timer-label hide-xs">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
             <span id="exam-timer" class="timer-badge">${timerText}</span>
           </div>
-          <button id="btn-mobile-palette" class="btn btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
+          <button id="btn-mobile-palette" class="btn btn-ghost btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
             ${gridIconSvg()} <span class="mono">${isReview ? `${cntRevCorr}/${questions.length}` : `${cntAns}/${questions.length}`}</span>
           </button>
           ${
             !isReview
-              ? `<button id="btn-pause" class="btn btn-sm hide-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
+              ? `<button id="btn-pause" class="btn btn-ghost btn-sm hide-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
               : ""
           }
-          <button id="btn-calc" class="btn btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
-          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          <button id="btn-calc" class="btn btn-ghost btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
+          <button id="btn-theme" class="btn btn-ghost btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
           ${
             isReview
               ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
-              : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
+              : `<button id="btn-submit" class="btn btn-primary btn-sm" type="button">Submit</button>`
           }
         </div>
       </div>
@@ -321,6 +321,7 @@ export function renderExamOrReview(appEl, state, actions) {
         <div class="q-header">
           <div class="q-header-left">
             <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--muted);font-weight:500;">of ${questions.length}</span></span>
+            <span class="badge badge-neutral mono q-header-paper-mob">${escapeHtml(paper.id)}</span>
             <span class="badge badge-primary">${escapeHtml(q.type || "MCQ")}</span>
             <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
             ${q.topic ? `<span class="badge badge-warn">${escapeHtml(q.topic)}</span>` : ""}
