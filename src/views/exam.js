@@ -3,6 +3,7 @@
  */
 
 import { escapeHtml, formatTime, gradeQuestion, isMtaAnswer, renderRichText, scorePaper } from "../grader.js";
+import { formatBranchName } from "../storage.js";
 import {
   arrowLeftIconSvg,
   arrowRightIconSvg,
@@ -57,17 +58,21 @@ function renderQuestionInput(state, q, isReview, grade, useDarkPaper) {
   if (qtype === "NAT") {
     return `
       <div class="nat-box">
-        <label for="nat-input" class="kicker" style="display:block;margin-bottom:0.45rem;">
-          Numerical Answer (NAT)
-        </label>
+        <div class="nat-head">
+          <label for="nat-input" class="kicker">Numerical Answer (NAT)</label>
+          <span class="nat-hint">Decimals &amp; negatives OK</span>
+        </div>
         <input id="nat-input" class="nat-input" type="text" value="${escapeHtml(userAns)}"
-          placeholder="Type or use keypad…" ${isReview ? "readonly" : ""} />
+          placeholder="0.00" ${isReview ? "readonly" : ""} />
         ${
           isReview
             ? ""
             : `<div class="nat-keypad">
                 ${["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-", "⌫", "Clear"]
-                  .map((k) => `<button type="button" class="nat-key" data-nat="${k}">${k}</button>`)
+                  .map((k) => {
+                    const cls = k === "Clear" ? "nat-key nat-clear" : k === "⌫" ? "nat-key nat-bs" : "nat-key";
+                    return `<button type="button" class="${cls}" data-nat="${k}">${k}</button>`;
+                  })
                   .join("")}
               </div>`
         }
@@ -267,7 +272,7 @@ export function renderExamOrReview(appEl, state, actions) {
     ${
       isReview && summary
         ? `
-      <div class="score-banner card-sheen ${isViewEnter ? "view-enter" : ""}">
+      <div class="score-banner ${isViewEnter ? "view-enter" : ""}">
         <div class="score-top">
           <div class="score-ring-wrap">
             <div class="score-svg-wrap">
@@ -281,7 +286,7 @@ export function renderExamOrReview(appEl, state, actions) {
             </div>
             <div>
               <div class="kicker">Review Summary</div>
-              <div class="score-paper-title">${escapeHtml(paper.id)} — ${escapeHtml(paper.branch_name || paper.branch)}</div>
+              <div class="score-paper-title">${escapeHtml(paper.id)} — ${escapeHtml(formatBranchName(paper.branch, paper.branch_name))}</div>
             </div>
           </div>
           <div class="score-metrics">
@@ -319,7 +324,7 @@ export function renderExamOrReview(appEl, state, actions) {
     }
 
     <div class="exam-layout ${isReview ? "is-review" : ""}">
-      <section class="q-panel card-sheen">
+      <section class="q-panel">
         <div class="q-header">
           <div class="q-header-left">
             <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--lg-muted);font-weight:500;">of ${questions.length}</span></span>
@@ -347,9 +352,13 @@ export function renderExamOrReview(appEl, state, actions) {
             !isReview && state.paused
               ? `
             <div class="pause-overlay">
-              <div style="font-size:1.25rem;font-weight:700;letter-spacing:-0.015em;">Test Paused</div>
-              <p style="margin:0;color:var(--lg-muted);max-width:340px;font-size:0.9rem;">Timer is paused and the question is veiled. Resume whenever you are ready.</p>
-              <button id="btn-resume-curtain" class="btn btn-primary btn-lg" type="button">${playIconSvg()} Resume Test</button>
+              <div class="pause-card rim-box">
+                <span class="pause-icon-well">${pauseIconSvg()}</span>
+                <div class="pause-title">Test Paused</div>
+                <div class="badge badge-neutral mono">${isTimed ? `Paused at ${timerText}` : `Elapsed ${timerText}`}</div>
+                <p class="pause-sub">Your timer is stopped and the question is hidden until you resume.</p>
+                <button id="btn-resume-curtain" class="btn btn-primary btn-lg" type="button">${playIconSvg()} Resume Test</button>
+              </div>
             </div>
           `
               : ""
@@ -372,28 +381,32 @@ export function renderExamOrReview(appEl, state, actions) {
             isReview && grade
               ? `
             <div class="review-box ${grade.status === "correct" ? "correct" : grade.status === "wrong" ? "wrong" : ""}">
-              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-                <div>
-                  <strong>${
-                    grade.mta
-                      ? "Marks To All (MTA)"
-                      : grade.status === "correct"
-                        ? "Correct ✓"
-                        : grade.status === "wrong"
-                          ? "Incorrect ✕"
-                          : "Unattempted"
-                  }</strong>
-                  · Key: <strong class="mono">${escapeHtml(q.answer)}</strong>
-                  ${state.responses[q.qno] ? ` · Yours: <strong class="mono">${escapeHtml(state.responses[q.qno])}</strong>` : ""}
-                  · Marks: <strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong>
+              <div class="review-head">
+                <div class="review-verdict-group">
+                  <span class="badge ${grade.status === "correct" ? "badge-success" : grade.status === "wrong" ? "badge-danger" : "badge-neutral"}">
+                    ${
+                      grade.mta
+                        ? "Marks To All"
+                        : grade.status === "correct"
+                          ? "Correct ✓"
+                          : grade.status === "wrong"
+                            ? "Incorrect ✕"
+                            : "Skipped"
+                    }
+                  </span>
+                  <div class="review-chips">
+                    <span class="review-chip"><span>Key</span><strong class="mono">${escapeHtml(q.answer)}</strong></span>
+                    ${state.responses[q.qno] ? `<span class="review-chip"><span>Yours</span><strong class="mono">${escapeHtml(state.responses[q.qno])}</strong></span>` : ""}
+                    <span class="review-chip"><span>Marks</span><strong class="mono">${grade.score > 0 ? `+${grade.score.toFixed(2).replace(/\.00$/, "")}` : grade.score.toFixed(2).replace(/\.00$/, "")}</strong></span>
+                  </div>
                 </div>
-                <a class="review-link" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
+                <a class="btn btn-sm review-link-btn" href="https://www.google.com/search?q=${searchQuery}" target="_blank" rel="noopener noreferrer">
                   GATE Overflow ${externalLinkIconSvg()}
                 </a>
               </div>
               ${
                 q.solution
-                  ? `<div class="solution-text"><strong>Solution:</strong><br/>${renderRichText(q.solution)}</div>`
+                  ? `<div class="solution-text"><div class="kicker" style="display:flex;margin-bottom:6px;">Solution</div>${renderRichText(q.solution)}</div>`
                   : ""
               }
             </div>
@@ -495,7 +508,7 @@ export function renderExamOrReview(appEl, state, actions) {
         </div>
 
         <div class="palette-meta-footer">
-          <span>${escapeHtml(paper.branch_name || paper.branch || "Mixed")}</span>
+          <span>${escapeHtml(formatBranchName(paper.branch, paper.branch_name))}</span>
           <span class="mono">${palettePct}% ${isReview ? "correct" : "answered"}</span>
         </div>
 

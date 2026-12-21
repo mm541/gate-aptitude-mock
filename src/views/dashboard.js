@@ -5,7 +5,7 @@
  */
 
 import { escapeHtml, formatTime } from "../grader.js";
-import { computeStreak, normalizeBranchGroup } from "../storage.js";
+import { computeStreak, formatBranchName, normalizeBranchGroup } from "../storage.js";
 import {
   activityIconSvg,
   calcIconSvg,
@@ -76,6 +76,10 @@ export function renderDashboard(appEl, state, actions) {
   }
 
   const qLower = state.searchQuery.trim().toLowerCase();
+  const hasDrawerFilter =
+    state.filterYear !== "all" ||
+    state.filterBranch !== "all" ||
+    state.timerMinutes !== 15;
   const hasActiveFilters =
     state.filterStatus !== "all" ||
     state.filterYear !== "all" ||
@@ -129,6 +133,11 @@ export function renderDashboard(appEl, state, actions) {
           <div class="field-input-wrap toolbar-search">
             <span class="field-input-icon">${searchIconSvg()}</span>
             <input id="inp-search" class="field-input with-icon" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search papers, branches, or years…" aria-label="Search papers" />
+            ${
+              state.searchQuery
+                ? `<button type="button" class="search-clear-btn" data-clear-search aria-label="Clear search">${closeIconSvg()}</button>`
+                : `<span class="search-kbd" aria-hidden="true">/</span>`
+            }
           </div>
         </div>
 
@@ -264,6 +273,11 @@ export function renderDashboard(appEl, state, actions) {
           <div class="field-input-wrap">
             <span class="field-input-icon">${searchIconSvg()}</span>
             <input id="inp-search-mob" class="field-input with-icon" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch / year…" aria-label="Search papers" />
+            ${
+              state.searchQuery
+                ? `<button type="button" class="search-clear-btn" data-clear-search aria-label="Clear search">${closeIconSvg()}</button>`
+                : ""
+            }
           </div>
           <div class="seg-track" style="--seg-count:3;--seg-index:${statusSegIndex};" role="tablist" aria-label="Filter status">
             <div class="seg-indicator" aria-hidden="true"></div>
@@ -279,7 +293,7 @@ export function renderDashboard(appEl, state, actions) {
           <section class="upnext-bar rim-box">
             <div class="upnext-info">
               <div class="kicker upnext-eyebrow"><span class="upnext-orb" aria-hidden="true"></span> Up Next · ${state.timerMinutes > 0 ? `${state.timerMinutes} min timer` : "Untimed"}</div>
-              <h1 class="upnext-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(nextPaper.branch_name)}</h1>
+              <h1 class="upnext-title">${escapeHtml(nextPaper.id)} — ${escapeHtml(formatBranchName(nextPaper.branch, nextPaper.branch_name))}</h1>
               <div class="upnext-meta mono">
                 <span>${nextPaper.year}</span>
                 <span>·</span>
@@ -350,11 +364,17 @@ export function renderDashboard(appEl, state, actions) {
         <section class="papers-grid" aria-label="Papers list">
           ${
             filtered.length === 0
-              ? `<div class="empty-state">No papers match your current filters. Clear search or reset filters.</div>`
+              ? `<div class="empty-state">
+                  <span class="empty-icon-well">${searchIconSvg()}</span>
+                  <div class="empty-title">No matching papers</div>
+                  <div class="empty-sub">Try another branch, year, or keyword — or reset your active filters.</div>
+                  <button id="btn-empty-reset" class="btn btn-sm" type="button">${rotateCcwIconSvg()} Clear Filters</button>
+                </div>`
               : filtered
                   .map((p) => {
                     const att = state.progress.attempts[p.id];
                     const sourceTag = p.source === "official_pdf" ? "PDF" : "Archive";
+                    const branchLabel = formatBranchName(p.branch, p.branch_name);
                     const scorePct = att ? Math.max(0, Math.min(100, (att.totalScore / att.maxMarks) * 100)) : 0;
                     return `
                     <article class="paper-card ${att ? "solved" : ""}" data-card-open="${escapeHtml(p.id)}" data-card-mode="${att ? "review" : "exam"}">
@@ -369,7 +389,7 @@ export function renderDashboard(appEl, state, actions) {
                                 : `<span class="badge badge-neutral mono">${p.year}</span>`
                             }
                           </div>
-                          <div class="paper-branch">${escapeHtml(p.branch_name)}</div>
+                          <div class="paper-branch">${escapeHtml(branchLabel)}</div>
                         </div>
                       </div>
                       ${
@@ -418,7 +438,7 @@ export function renderDashboard(appEl, state, actions) {
       </div>
       <span class="ios-tab-divider" aria-hidden="true"></span>
       <button id="btn-tab-filters" type="button" class="ios-tab-btn ios-tab-filter ${state.mobileSidebarOpen ? "active" : ""}">
-        ${slidersIconSvg()}<span>Filters</span>
+        ${slidersIconSvg()}<span>Filters</span>${hasDrawerFilter ? `<span class="tab-filter-dot" aria-hidden="true"></span>` : ""}
       </button>
     </nav>
   `;
@@ -516,13 +536,23 @@ export function renderDashboard(appEl, state, actions) {
   appEl.querySelector("#btn-drill")?.addEventListener("click", openDrill);
   appEl.querySelector("#btn-drill-inline")?.addEventListener("click", openDrill);
 
-  appEl.querySelector("#btn-reset-filters")?.addEventListener("click", () => {
+  const resetFilters = () => {
     state.filterStatus = "all";
     state.filterYear = "all";
     state.filterBranch = "all";
     state.searchQuery = "";
     actions.render();
-  });
+  };
+  appEl.querySelector("#btn-reset-filters")?.addEventListener("click", resetFilters);
+  appEl.querySelector("#btn-empty-reset")?.addEventListener("click", resetFilters);
+  appEl.querySelectorAll("[data-clear-search]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      state.searchQuery = "";
+      actions.render();
+      const targetId = window.innerWidth <= 900 ? "inp-search-mob" : "inp-search";
+      document.getElementById(targetId)?.focus();
+    })
+  );
 
   appEl.querySelectorAll("[data-status]").forEach((btn) =>
     btn.addEventListener("click", () => {

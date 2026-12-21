@@ -103,9 +103,9 @@
 /* Recessed LCD Readout Well */
 .calc-lcd {
   background: var(--lg-well);
-  box-shadow: var(--lg-well-shadow);
+  box-shadow: var(--lg-well-shadow), inset 0 0 0 0.5px var(--lg-hairline);
   border-radius: 18px;
-  padding: 11px 14px;
+  padding: 9px 13px 10px;
   margin-bottom: 10px;
 }
 
@@ -115,7 +115,17 @@
   justify-content: space-between;
   gap: 8px;
   min-height: 16px;
-  margin-bottom: 2px;
+  margin-bottom: 4px;
+}
+
+.calc-status-meta {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--lg-muted);
+  opacity: 0.72;
+  white-space: nowrap;
 }
 
 .calc-mem-badge {
@@ -155,8 +165,9 @@
   outline: none;
   color: var(--lg-text);
   font-family: var(--font-mono);
-  font-size: 25px;
+  font-size: 27px;
   font-weight: 600;
+  letter-spacing: -0.02em;
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
@@ -294,6 +305,11 @@
 }
 
 .calc-help-btn:hover { background: var(--lg-control-hover); color: var(--lg-text); }
+.calc-help-btn.active {
+  background: var(--lg-lens-bg);
+  color: var(--lg-text);
+  box-shadow: var(--lg-lens-shadow), inset 0 0 0 0.5px var(--lg-accent-border);
+}
 
 .calc-help-tip {
   background: var(--lg-well);
@@ -303,15 +319,17 @@
   margin-bottom: 10px;
   font-size: 11.5px;
   color: var(--lg-muted);
-  line-height: 1.48;
+  line-height: 1.5;
 }
 
 .calc-help-tip code {
-  background: var(--lg-card);
-  padding: 1px 5px;
+  background: var(--lg-control);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  padding: 0.5px 5px;
   border-radius: 5px;
   color: var(--lg-text);
   font-family: var(--font-mono);
+  font-size: 10.5px;
 }
 
 /* Tactile Satin Key Matrix (Exact gpt-chip Material) */
@@ -377,6 +395,15 @@
 }
 
 .ckey.op:hover { background: var(--lg-primary-hover); }
+
+[data-theme="light"] .ckey.op {
+  background: linear-gradient(180deg, #E8EAF0 0%, #D9DCE5 100%);
+  color: var(--lg-text);
+  box-shadow: 0 2px 6px rgba(15, 18, 26, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 0 0 0.5px rgba(15, 18, 26, 0.10);
+}
+[data-theme="light"] .ckey.op:hover {
+  background: linear-gradient(180deg, #DFE2EA 0%, #CFD3DE 100%);
+}
 
 .ckey.eq {
   background: var(--lg-ok-soft);

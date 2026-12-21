@@ -34,6 +34,30 @@ export function normalizeBranchGroup(branch) {
   return String(branch || "").replace(/[- ]?\d+$/, "");
 }
 
+const BRANCH_FULL_NAMES = {
+  AE: "Aerospace Engineering",
+  CE: "Civil Engineering",
+  CH: "Chemical Engineering",
+  DA: "Data Science & AI",
+  EC: "Electronics & Communication",
+  EE: "Electrical Engineering",
+  IN: "Instrumentation Engineering",
+  ME: "Mechanical Engineering",
+  PE: "Petroleum Engineering",
+  PH: "Physics",
+  PI: "Production & Industrial",
+  XE: "Engineering Sciences",
+};
+
+export function formatBranchName(branch, branchName = "") {
+  const raw = String(branchName || "").trim();
+  const group = normalizeBranchGroup(branch);
+  if (raw && raw.toUpperCase() !== String(branch || "").toUpperCase() && raw.toUpperCase() !== group.toUpperCase()) {
+    return raw;
+  }
+  return BRANCH_FULL_NAMES[group] || raw || group || "Mixed";
+}
+
 /**
  * Collect unique drill question references ({ paperId, qno }) from saved progress
  * without modifying any stored attempt records.

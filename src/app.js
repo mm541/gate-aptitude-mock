@@ -418,14 +418,23 @@ function promptLeaveExam() {
 }
 
 function promptCustomTimer() {
+  const initial = state.timerMinutes || 15;
+  const quickMins = [12, 18, 22, 35, 45];
   modals.showDialog({
     title: "Set Custom Timer",
     bodyHtml: `
-      <p style="margin:0 0 0.75rem;">Enter duration in minutes (1–180) for each 10-question mock set:</p>
-      <input id="dlg-timer-input" class="field-input mono" style="width:100%;font-size:1rem;padding:0.55rem 0.75rem;" type="number" min="1" max="180" value="${state.timerMinutes || 15}" />
-      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:0.75rem;">
-        ${[12, 18, 22, 35, 45]
-          .map((m) => `<button type="button" class="sb-timer-btn" data-quick-min="${m}">${m}m</button>`)
+      <p style="margin:0 0 0.85rem;">Choose a duration (1–180 min) for each 10-question mock set.</p>
+      <div class="stepper-well">
+        <button type="button" id="dlg-timer-dec" class="stepper-btn" aria-label="Decrease minutes">−</button>
+        <div class="stepper-input-wrap">
+          <input id="dlg-timer-input" class="stepper-input" type="number" min="1" max="180" value="${initial}" aria-label="Timer minutes" />
+          <span class="stepper-unit">min</span>
+        </div>
+        <button type="button" id="dlg-timer-inc" class="stepper-btn" aria-label="Increase minutes">+</button>
+      </div>
+      <div class="timer-preset-row">
+        ${quickMins
+          .map((m) => `<button type="button" class="sb-timer-btn ${initial === m ? "active" : ""}" data-quick-min="${m}">${m}m</button>`)
           .join("")}
       </div>
     `,
@@ -445,13 +454,37 @@ function promptCustomTimer() {
       },
     ],
   });
-  modals.getDialogCard().querySelectorAll("[data-quick-min]").forEach((btn) =>
+  const card = modals.getDialogCard();
+  const inp = card.querySelector("#dlg-timer-input");
+  const syncQuick = () => {
+    const cur = Number(inp?.value);
+    card.querySelectorAll("[data-quick-min]").forEach((btn) => {
+      btn.classList.toggle("active", Number(btn.dataset.quickMin) === cur);
+    });
+  };
+  const stepBy = (delta) => {
+    if (!inp) return;
+    const next = Math.max(1, Math.min(180, (Number(inp.value) || initial) + delta));
+    inp.value = String(next);
+    syncQuick();
+  };
+  card.querySelector("#dlg-timer-dec")?.addEventListener("click", () => stepBy(-1));
+  card.querySelector("#dlg-timer-inc")?.addEventListener("click", () => stepBy(1));
+  inp?.addEventListener("input", syncQuick);
+  inp?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      card.querySelector('[data-dlg-act="1"]')?.click();
+    }
+  });
+  card.querySelectorAll("[data-quick-min]").forEach((btn) =>
     btn.addEventListener("click", () => {
-      const inp = document.getElementById("dlg-timer-input");
       if (inp) inp.value = btn.dataset.quickMin;
+      syncQuick();
     })
   );
-  document.getElementById("dlg-timer-input")?.focus();
+  inp?.focus();
+  inp?.select?.();
 }
 
 function toggleBookmark(paperId, qno) {
@@ -505,8 +538,26 @@ function setupGlobalShortcuts() {
         render();
         return;
       }
+      const activeSearch = document.activeElement;
+      if (activeSearch && (activeSearch.id === "inp-search" || activeSearch.id === "inp-search-mob")) {
+        activeSearch.blur();
+        return;
+      }
     }
-    if (state.view === "dashboard") return;
+    if (state.view === "dashboard") {
+      if (modals.isDialogOpen() || modals.isZoomOpen() || calcCtrl?.isOpen()) return;
+      const tag = document.activeElement?.tagName;
+      if (e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        const searchId = window.innerWidth <= 900 ? "inp-search-mob" : "inp-search";
+        const inp = document.getElementById(searchId);
+        if (inp) {
+          e.preventDefault();
+          inp.focus();
+          inp.select?.();
+        }
+      }
+      return;
+    }
     if (modals.isDialogOpen() || modals.isZoomOpen()) return;
     if (calcCtrl?.isOpen()) return;
     const tag = document.activeElement?.tagName;

@@ -109,8 +109,8 @@
   --lg-err-soft: rgba(220, 38, 38, 0.10);
   --lg-err-border: rgba(220, 38, 38, 0.26);
   --lg-shadow-pill: 0 8px 24px rgba(15, 18, 26, 0.14), 0 1px 4px rgba(15, 18, 26, 0.08), 0 0 0 0.5px rgba(15, 18, 26, 0.10);
-  --lg-shadow-drawer: 0 24px 64px rgba(15, 18, 26, 0.16), 0 6px 18px rgba(15, 18, 26, 0.08);
-  --lg-backdrop: rgba(15, 18, 26, 0.34);
+  --lg-shadow-drawer: 0 26px 68px rgba(15, 18, 26, 0.20), 0 8px 22px rgba(15, 18, 26, 0.10), 0 0 0 0.5px rgba(15, 18, 26, 0.08);
+  --lg-backdrop: rgba(15, 18, 26, 0.40);
 }
 
 *, *::before, *::after {
@@ -383,6 +383,78 @@ a:focus-visible,
   height: 34px;
   border-radius: 999px;
   font-size: 13px;
+  padding-right: 34px;
+}
+
+/* Remove ugly native browser search clear & number spinners */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.search-kbd {
+  position: absolute;
+  right: 10px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+  background: var(--lg-control);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  border-radius: 6px;
+  padding: 1px 6px;
+  line-height: 1.45;
+  pointer-events: none;
+  transition: opacity 0.14s ease;
+}
+
+.field-input-wrap:focus-within .search-kbd {
+  opacity: 0;
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 7px;
+  appearance: none;
+  border: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--lg-control);
+  box-shadow: var(--lg-control-shadow);
+  color: var(--lg-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+.search-clear-btn:hover {
+  background: var(--lg-control-hover);
+  color: var(--lg-text);
+}
+
+.search-clear-btn:active {
+  transform: scale(0.92);
+}
+
+.search-clear-btn svg {
+  width: 11px;
+  height: 11px;
 }
 
 /* Timer Pill */
@@ -651,7 +723,11 @@ a:focus-visible,
 .field-input::placeholder { color: var(--lg-muted); opacity: 0.72; }
 .field-input:focus {
   border-color: var(--lg-accent-border);
-  box-shadow: var(--lg-well-shadow), 0 0 0 3px var(--lg-accent-glow);
+  box-shadow: var(--lg-well-shadow), 0 0 0 2.5px var(--lg-accent-glow);
+}
+
+.field-input:focus-visible {
+  box-shadow: var(--lg-well-shadow), 0 0 0 2.5px var(--lg-accent-glow);
 }
 
 .select-wrap {
@@ -1385,6 +1461,79 @@ button:active .switch-pill.on .switch-thumb,
 }
 
 .dialog-actions .btn { flex: 1; }
+
+/* Custom Timer Stepper Well */
+.stepper-well {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 16px;
+  background: var(--lg-well);
+  box-shadow: var(--lg-well-shadow);
+}
+
+.stepper-btn {
+  appearance: none;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--lg-control);
+  box-shadow: var(--lg-control-shadow);
+  color: var(--lg-text);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.14s ease, transform 0.12s ease;
+}
+
+.stepper-btn:hover { background: var(--lg-control-hover); }
+.stepper-btn:active { transform: scale(0.93); }
+
+.stepper-input-wrap {
+  flex: 1;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.stepper-input {
+  width: 72px;
+  background: transparent;
+  border: 0;
+  outline: none;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--lg-text);
+  padding: 2px 0;
+}
+
+.stepper-input:focus-visible { box-shadow: none; }
+
+.stepper-unit {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+}
+
+.timer-preset-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+}
 
 /* Drill Picker Grouped Card (Exact gpt-group-card.flush!) */
 .drill-picker-list {

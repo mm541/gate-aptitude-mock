@@ -18,7 +18,7 @@
   padding: 14px 12px 16px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
   position: sticky;
   top: calc(var(--topbar-h) + 1px);
   height: calc(100dvh - var(--topbar-h) - 1px);
@@ -506,13 +506,46 @@
 
 .empty-state {
   grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   text-align: center;
-  padding: 44px 18px;
+  padding: 52px 20px;
   color: var(--lg-muted);
   background: var(--lg-card);
   box-shadow: var(--lg-card-shadow), inset 0 0 0 0.5px var(--lg-hairline);
-  border-radius: 18px;
-  font-size: 13.5px;
+  border-radius: 20px;
+}
+
+.empty-icon-well {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: var(--lg-well);
+  box-shadow: var(--lg-well-shadow);
+  color: var(--lg-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-icon-well svg { width: 18px; height: 18px; }
+
+.empty-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: -0.018em;
+  color: var(--lg-text);
+}
+
+.empty-sub {
+  font-size: 12.5px;
+  color: var(--lg-muted);
+  max-width: 300px;
+  line-height: 1.45;
+  margin-top: -4px;
 }
 
 /* ==========================================================================
@@ -562,8 +595,8 @@
 
   /* Native iOS stacked-sheet recess when branch/year sheet opens above! */
   body.gpt-sheet-stacked .os-sidebar.open {
-    transform: scale(0.955) translateY(-10px);
-    opacity: 0.72;
+    transform: scale(0.945) translateY(-14px);
+    opacity: 0.54;
   }
 
   .os-sidebar .sb-item { height: 34px; }
@@ -606,6 +639,7 @@
     width: 100%;
     height: 40px;
     border-radius: 999px;
+    padding-right: 36px;
   }
 }
 
@@ -757,5 +791,16 @@
   .ios-tab-btn.ios-tab-filter.active {
     background: var(--lg-lens-bg);
     box-shadow: var(--lg-lens-shadow);
+  }
+
+  .tab-filter-dot {
+    position: absolute;
+    top: 5px;
+    right: 16px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--lg-ok);
+    box-shadow: 0 0 0 1.5px var(--lg-pill-bg);
   }
 }

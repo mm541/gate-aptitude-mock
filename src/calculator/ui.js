@@ -39,6 +39,7 @@ export function initCalculator() {
   body.innerHTML = `
     <div class="calc-lcd">
       <div class="calc-lcd-top">
+        <span id="calc-status-meta" class="calc-status-meta">STANDARD · DEG</span>
         <span id="calc-mem-badge" class="calc-mem-badge hidden">M</span>
         <div id="calc-tape" class="calc-tape" title="Expression"></div>
       </div>
@@ -155,6 +156,7 @@ export function initCalculator() {
   `;
 
   const tapeEl = body.querySelector("#calc-tape");
+  const statusMetaEl = body.querySelector("#calc-status-meta");
   const dispEl = body.querySelector("#calc-disp");
   const hintEl = body.querySelector("#calc-hint");
   const memBadge = body.querySelector("#calc-mem-badge");
@@ -173,6 +175,9 @@ export function initCalculator() {
 
   function syncUi() {
     const st = engine.getState();
+    if (statusMetaEl) {
+      statusMetaEl.textContent = `${st.inputMode} · ${st.angleMode}`;
+    }
     tapeEl.textContent = st.tape;
     dispEl.value = st.display;
     dispEl.classList.toggle("error", st.hasError);
@@ -225,6 +230,7 @@ export function initCalculator() {
   helpBtn.addEventListener("click", () => {
     showHelp = !showHelp;
     helpTip.classList.toggle("hidden", !showHelp);
+    helpBtn.classList.toggle("active", showHelp);
     helpBtn.blur();
   });
 
