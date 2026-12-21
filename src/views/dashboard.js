@@ -10,7 +10,6 @@ import {
   activityIconSvg,
   calcIconSvg,
   checkCircleIconSvg,
-  chevronUpDownIconSvg,
   circleDashedIconSvg,
   closeIconSvg,
   downloadIconSvg,
@@ -227,8 +226,8 @@ export function renderDashboard(appEl, state, actions) {
         <div class="sb-section">
           <div class="sb-label">Filter</div>
           <div class="sb-filter-fields">
-            <div class="select-wrap">
-              <select id="sel-branch" class="field-select" aria-label="Filter by branch">
+            <div class="gpt-select-wrap">
+              <select id="sel-branch" class="gpt-select-native" aria-label="Filter by branch">
                 <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
                 ${branches
                   .map(
@@ -237,10 +236,9 @@ export function renderDashboard(appEl, state, actions) {
                   )
                   .join("")}
               </select>
-              <span class="select-chevron">${chevronUpDownIconSvg()}</span>
             </div>
-            <div class="select-wrap">
-              <select id="sel-year" class="field-select" aria-label="Filter by year">
+            <div class="gpt-select-wrap">
+              <select id="sel-year" class="gpt-select-native" aria-label="Filter by year">
                 <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
                 ${years
                   .map(
@@ -249,7 +247,6 @@ export function renderDashboard(appEl, state, actions) {
                   )
                   .join("")}
               </select>
-              <span class="select-chevron">${chevronUpDownIconSvg()}</span>
             </div>
           </div>
         </div>

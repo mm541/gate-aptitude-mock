@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Custom Satin-Obsidian Dropdown & iOS Bottom-Sheet Picker
+   Ported directly from gemini-page-translator/src/ui/styles/controls.css.js
+   ========================================================================== */
+
+.gpt-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.gpt-select-native {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  pointer-events: none;
+}
+
+.gpt-select-trigger {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--lg-control);
+  box-shadow: var(--lg-control-shadow);
+  color: var(--lg-text);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  min-height: 36px;
+  padding: 6px 12px 6px 14px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  outline: none;
+  text-align: left;
+  min-width: 0;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease, transform 0.14s ease;
+}
+
+.gpt-select-trigger:hover { background: var(--lg-control-hover); }
+.gpt-select-trigger:active { transform: scale(0.985); }
+
+.gpt-select-trigger.open,
+.gpt-select-trigger:focus-visible {
+  border-color: var(--lg-accent-border);
+  box-shadow: 0 0 0 3px var(--lg-accent-glow);
+}
+
+.gpt-select-value {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gpt-select-chevron {
+  color: var(--lg-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: color 0.16s ease;
+}
+
+.gpt-select-trigger:hover .gpt-select-chevron,
+.gpt-select-trigger.open .gpt-select-chevron {
+  color: var(--lg-accent);
+}
+
+.gpt-picker-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: auto;
+  background: transparent;
+}
+
+.gpt-picker-menu {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--lg-top-sheen), var(--lg-surface-elevated);
+  border-radius: 18px;
+  box-shadow: var(--lg-shadow-drawer);
+  color: var(--lg-text);
+  animation: gpt-pop-in 0.2s var(--ease-sheet);
+  transform-origin: top center;
+}
+
+.gpt-picker-menu.flip-up { transform-origin: bottom center; }
+.gpt-picker-menu.dragging { transition: none; }
+
+.gpt-picker-menu::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--lg-rim-grad);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.gpt-picker-grabber,
+.gpt-picker-head {
+  display: none;
+}
+
+.gpt-picker-search-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 8px 2px;
+  padding: 0 10px;
+  min-height: 34px;
+  border-radius: 10px;
+  background: var(--lg-well);
+  box-shadow: var(--lg-well-shadow);
+  color: var(--lg-muted);
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+}
+
+.gpt-picker-search-wrap:focus-within {
+  border-color: var(--lg-accent-border);
+  box-shadow: 0 0 0 2.5px var(--lg-accent-glow);
+  color: var(--lg-text);
+}
+
+.gpt-picker-search {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--lg-text);
+  font: inherit;
+  font-size: 13px;
+  width: 100%;
+  outline: none;
+  padding: 5px 0;
+  min-width: 0;
+}
+
+.gpt-picker-search:focus-visible {
+  box-shadow: none;
+}
+
+.gpt-picker-search::placeholder { color: var(--lg-muted); opacity: 0.78; }
+
+.gpt-picker-empty {
+  padding: 16px 12px;
+  font-size: 12.5px;
+  color: var(--lg-muted);
+  text-align: center;
+}
+
+.gpt-picker-list {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8px, #000 calc(100% - 14px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 8px, #000 calc(100% - 14px), transparent 100%);
+  padding: 8px 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--lg-hairline) transparent;
+}
+
+.gpt-picker-divider {
+  height: 1px;
+  background: var(--lg-hairline);
+  margin: 4px 8px;
+  flex-shrink: 0;
+}
+
+.gpt-picker-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.gpt-picker-group + .gpt-picker-group:not([hidden]) {
+  border-top: 1px solid var(--lg-hairline);
+  padding-top: 6px;
+}
+
+.gpt-picker-group-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lg-muted);
+  padding: 2px 8px;
+}
+
+.gpt-picker-group-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.gpt-picker-option {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--lg-text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 10px;
+  min-height: 35px;
+  border-radius: 9px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+.gpt-picker-option:hover,
+.gpt-picker-option.focused {
+  background: var(--lg-control-hover);
+}
+
+.gpt-picker-option:active { transform: scale(0.985); }
+
+.gpt-picker-option.selected {
+  background: var(--lg-accent-soft);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 0 0 0.5px var(--lg-accent-border);
+  color: var(--lg-text);
+  font-weight: 600;
+}
+
+.gpt-picker-opt-label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gpt-picker-opt-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.gpt-picker-opt-meta {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+  background: var(--lg-well);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.gpt-picker-option.selected .gpt-picker-opt-meta {
+  color: var(--lg-accent);
+  background: var(--lg-accent-soft);
+  box-shadow: inset 0 0 0 0.5px var(--lg-accent-border);
+}
+
+.gpt-picker-opt-check {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  color: var(--lg-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: opacity 0.14s ease, transform 0.16s var(--ease-spring);
+  flex-shrink: 0;
+}
+
+.gpt-picker-option.selected .gpt-picker-opt-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media (max-width: 640px) {
+  .gpt-picker-backdrop {
+    background: var(--lg-backdrop);
+    display: flex;
+    align-items: flex-end;
+    justify-content: stretch;
+  }
+  .gpt-picker-menu {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    max-height: 76dvh !important;
+    border-radius: 26px 26px 0 0;
+    padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    animation: gpt-sheet-in 0.26s var(--ease-sheet);
+    transform-origin: bottom center;
+  }
+  .gpt-picker-menu::before { padding: 1px 1px 0 1px; }
+  .gpt-picker-grabber {
+    display: block;
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--lg-muted);
+    opacity: 0.42;
+    margin: 10px auto 2px;
+    flex-shrink: 0;
+    touch-action: none;
+    cursor: grab;
+  }
+  .gpt-picker-head {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 16px 10px;
+    border-bottom: 1px solid var(--lg-hairline);
+    flex-shrink: 0;
+    touch-action: none;
+  }
+  .gpt-picker-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--lg-text);
+  }
+  .gpt-picker-close {
+    appearance: none;
+    border: 0;
+    background: var(--lg-control);
+    box-shadow: var(--lg-control-shadow);
+    color: var(--lg-muted);
+    width: 31px;
+    height: 31px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .gpt-picker-search-wrap {
+    margin: 10px 12px 2px;
+    min-height: 38px;
+    border-radius: 12px;
+  }
+  .gpt-picker-list {
+    padding: 10px 12px 14px;
+    gap: 10px;
+  }
+  .gpt-picker-group-card {
+    background: var(--lg-card);
+    box-shadow: var(--lg-card-shadow);
+    border-radius: 16px;
+    padding: 4px;
+    gap: 2px;
+  }
+  .gpt-picker-option {
+    min-height: 44px;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 14.5px;
+  }
+}
