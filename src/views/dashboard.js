@@ -440,12 +440,12 @@ export function renderDashboard(appEl, state, actions) {
                             : `<span class="paper-foot-meta mono">${sourceTag} · 10 Qs</span>`
                         }
                         <div class="paper-actions">
-                          <button class="btn ${att ? "" : "paper-start-pill"}" data-start="${escapeHtml(p.id)}" type="button">
+                          <button class="btn ${att ? "btn-outline" : "paper-start-pill"}" data-start="${escapeHtml(p.id)}" type="button">
                             ${att ? "Retake" : "Start →"}
                           </button>
                           ${
                             att
-                              ? `<button class="btn btn-primary" data-review="${escapeHtml(p.id)}" type="button">Review</button>`
+                              ? `<button class="btn btn-soft" data-review="${escapeHtml(p.id)}" type="button">Review</button>`
                               : ""
                           }
                         </div>

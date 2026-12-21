@@ -263,8 +263,8 @@ export function renderExamOrReview(appEl, state, actions) {
           </div>
           ${
             isReview
-              ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
-              : `<button id="btn-submit" class="btn btn-primary btn-sm" type="button">Submit</button>`
+              ? `<button id="btn-retake" class="btn btn-sm" type="button">Retake</button>`
+              : `<button id="btn-submit" class="btn btn-success btn-sm" type="button">Submit</button>`
           }
         </div>
       </div>

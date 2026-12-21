@@ -138,48 +138,55 @@
 .sb-item.active .sb-count { color: rgba(255, 255, 255, 0.80); }
 [data-theme="light"] .sb-item.active .sb-count { color: var(--lg-muted); }
 
-/* 3x2 Exact gpt-chip Model Grid for Mock Timer */
+/* 3x2 Recessed Segmented Tray for Mock Timer */
 .sb-timer-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px;
+  gap: 3px;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--lg-well);
+  box-shadow: var(--lg-well-shadow);
 }
 
 .sb-timer-btn {
   appearance: none;
   border: 0;
-  background: var(--lg-control);
-  box-shadow: var(--lg-control-shadow);
-  color: var(--lg-chip-text);
-  min-height: 39px;
-  padding: 7px 6px;
-  border-radius: 12px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--lg-muted);
+  min-height: 36px;
+  padding: 6px 6px;
+  border-radius: 10px;
   font: inherit;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 500;
   cursor: pointer;
   transition: background 0.16s ease, color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
 }
 
 .sb-timer-btn:hover:not(.active) {
-  background: var(--lg-control-hover);
+  background: rgba(255, 255, 255, 0.06);
   color: var(--lg-text);
-  transform: translateY(-0.5px);
+}
+
+[data-theme="light"] .sb-timer-btn:hover:not(.active) {
+  background: rgba(15, 18, 26, 0.05);
 }
 
 .sb-timer-btn:active { transform: scale(0.96); }
 
 .sb-timer-btn.active {
-  background: var(--lg-accent-bg);
-  color: #FFFFFF;
+  background: var(--lg-lens-bg);
+  color: var(--lg-text);
   font-weight: 600;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 0 0 0.5px var(--lg-accent-border);
+  box-shadow: var(--lg-lens-shadow);
 }
 
 [data-theme="light"] .sb-timer-btn.active {
   background: var(--lg-lens-bg);
   color: var(--lg-text);
-  box-shadow: 0 2px 8px rgba(15, 18, 26, 0.10), inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(15, 18, 26, 0.16);
+  box-shadow: var(--lg-lens-shadow);
 }
 
 .sb-filter-fields {
@@ -672,34 +679,24 @@
 .paper-card.solved .paper-actions .btn { flex: 1; justify-content: center; }
 
 .paper-actions .btn {
-  height: 35px;
-  font-size: 13px;
+  height: 34px;
+  font-size: 12.5px;
   padding: 0 14px;
 }
 
 .paper-start-pill {
-  height: 33px;
+  height: 32px;
   padding: 0 13px;
   font-size: 12.5px;
-  background: var(--lg-well);
-  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--lg-outline-border);
   color: var(--lg-chip-text);
 }
 
 .paper-card:hover .paper-start-pill {
-  background: var(--lg-control-hover);
-  box-shadow: var(--lg-control-shadow);
-  color: var(--lg-text);
-}
-
-[data-theme="light"] .paper-card.solved .btn-primary {
-  background: var(--lg-control);
-  color: var(--lg-text);
-  box-shadow: var(--lg-control-shadow), inset 0 0 0 0.75px rgba(15, 18, 26, 0.12);
-}
-
-[data-theme="light"] .paper-card.solved .btn-primary:hover:not(:disabled) {
-  background: var(--lg-control-hover);
+  background: var(--lg-primary-bg);
+  box-shadow: var(--lg-primary-shadow);
+  color: var(--lg-primary-fg);
 }
 
 .empty-state {
