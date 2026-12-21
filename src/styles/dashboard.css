@@ -9,7 +9,7 @@
   grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
   flex: 1;
   min-height: calc(100dvh - var(--topbar-h));
-  transition: grid-template-columns 0.24s var(--ease-sheet);
+  transition: grid-template-columns 0.28s var(--ease-sheet);
 }
 
 /* Left Satin Obsidian Sidebar */
@@ -20,6 +20,7 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
+  width: var(--sidebar-w);
   position: sticky;
   top: calc(var(--topbar-h) + 1px);
   height: calc(100dvh - var(--topbar-h) - 1px);
@@ -28,7 +29,7 @@
   scrollbar-width: thin;
   -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 14px), transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 14px), transparent 100%);
-  transition: opacity 0.18s ease, transform 0.24s var(--ease-sheet), padding 0.24s var(--ease-sheet), border-color 0.18s ease;
+  transition: opacity 0.22s ease, transform 0.28s var(--ease-sheet), visibility 0s linear 0s;
 }
 
 @media (min-width: 901px) {
@@ -37,12 +38,10 @@
   }
   .os-shell.sidebar-collapsed .os-sidebar {
     opacity: 0;
-    transform: translateX(-16px);
-    padding-left: 0;
-    padding-right: 0;
-    border-right-color: transparent;
+    transform: translateX(-20px);
     pointer-events: none;
     visibility: hidden;
+    transition: opacity 0.18s ease, transform 0.24s cubic-bezier(0.4, 0, 1, 1), visibility 0s linear 0.24s;
   }
   #btn-sidebar-toggle.is-collapsed {
     background: var(--lg-control);
@@ -493,6 +492,10 @@
   gap: 8px;
 }
 
+.papers-grid.papers-fade {
+  animation: gpt-soft-in 0.22s var(--ease-sheet);
+}
+
 /* Uniform Satin Paper Cards Grid */
 .papers-grid {
   display: grid;
@@ -708,9 +711,14 @@
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    transition: opacity 0.2s ease, visibility 0.2s ease;
+    transition: opacity 0.2s ease, visibility 0s linear 0.2s;
   }
-  .os-sidebar-backdrop.open { opacity: 1; visibility: visible; pointer-events: auto; }
+  .os-sidebar-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.24s ease, visibility 0s linear 0s;
+  }
 
   .os-sidebar {
     position: fixed;
@@ -733,10 +741,13 @@
     mask-image: none;
     transform: translateY(105%);
     transform-origin: bottom center;
-    transition: transform 0.3s var(--ease-sheet), opacity 0.24s ease;
+    transition: transform 0.22s cubic-bezier(0.4, 0, 1, 1), opacity 0.22s ease;
   }
   .os-sidebar::before { display: block; padding: 1px 1px 0 1px; }
-  .os-sidebar.open { transform: translateY(0); }
+  .os-sidebar.open {
+    transform: translateY(0);
+    transition: transform 0.32s var(--ease-sheet), opacity 0.24s ease;
+  }
 
   /* Native iOS stacked-sheet recess when branch/year sheet opens above! */
   body.gpt-sheet-stacked .os-sidebar.open {

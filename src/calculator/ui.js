@@ -68,10 +68,12 @@ export function initCalculator() {
       </div>
     </div>
 
-    <div id="calc-help-tip" class="calc-help-tip hidden">
-      <div><strong>Standard mode (Infix):</strong> Type expressions naturally — e.g. <code>sin(30)</code>, <code>√(16)</code>, <code>2(3+4)</code>.</div>
-      <div style="margin-top:0.25rem;"><strong>GATE mode (TCS iON Postfix):</strong> Enter a number <em>first</em>, then press a unary key — e.g. <code>30 → sin</code> = <code>0.5</code>, <code>2 + 30 sin =</code> → <code>2.5</code>.</div>
-      <div style="margin-top:0.25rem;"><strong>Binary keys:</strong> <code>x logᵧx y</code> = log<sub>y</sub>(x), <code>x ʸ√x y</code> = x<sup>1/y</sup>, <code>Exp</code> = ×10<sup>n</sup>, <code>mod</code> = remainder. Keyboard input works when open.</div>
+    <div id="calc-help-wrap" class="calc-help-wrap" aria-hidden="true">
+      <div id="calc-help-tip" class="calc-help-tip">
+        <div><strong>Standard mode (Infix):</strong> Type expressions naturally — e.g. <code>sin(30)</code>, <code>√(16)</code>, <code>2(3+4)</code>.</div>
+        <div style="margin-top:0.25rem;"><strong>GATE mode (TCS iON Postfix):</strong> Enter a number <em>first</em>, then press a unary key — e.g. <code>30 → sin</code> = <code>0.5</code>, <code>2 + 30 sin =</code> → <code>2.5</code>.</div>
+        <div style="margin-top:0.25rem;"><strong>Binary keys:</strong> <code>x logᵧx y</code> = log<sub>y</sub>(x), <code>x ʸ√x y</code> = x<sup>1/y</sup>, <code>Exp</code> = ×10<sup>n</sup>, <code>mod</code> = remainder. Keyboard input works when open.</div>
+      </div>
     </div>
 
     <div class="calc-pad">
@@ -164,7 +166,7 @@ export function initCalculator() {
   const copyBtn = body.querySelector("#calc-copy");
   const natBtn = body.querySelector("#calc-nat");
   const helpBtn = body.querySelector("#calc-help-btn");
-  const helpTip = body.querySelector("#calc-help-tip");
+  const helpWrap = body.querySelector("#calc-help-wrap");
   const modeBtns = body.querySelectorAll(".calc-mode-btn");
 
   function getActiveNatInput() {
@@ -229,7 +231,8 @@ export function initCalculator() {
 
   helpBtn.addEventListener("click", () => {
     showHelp = !showHelp;
-    helpTip.classList.toggle("hidden", !showHelp);
+    helpWrap?.classList.toggle("open", showHelp);
+    helpWrap?.setAttribute("aria-hidden", String(!showHelp));
     helpBtn.classList.toggle("active", showHelp);
     helpBtn.blur();
   });

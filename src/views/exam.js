@@ -349,13 +349,13 @@ export function renderExamOrReview(appEl, state, actions) {
 
         <div class="q-body ${stageAnimClass}">
           ${
-            !isReview && state.paused
+            !isReview
               ? `
-            <div class="pause-overlay">
+            <div id="pause-overlay" class="pause-overlay ${state.paused ? "open" : ""}" aria-hidden="${!state.paused}">
               <div class="pause-card rim-box">
                 <span class="pause-icon-well">${pauseIconSvg()}</span>
                 <div class="pause-title">Test Paused</div>
-                <div class="badge badge-neutral mono">${isTimed ? `Paused at ${timerText}` : `Elapsed ${timerText}`}</div>
+                <div id="pause-time-badge" class="badge badge-neutral mono">${isTimed ? `Paused at ${timerText}` : `Elapsed ${timerText}`}</div>
                 <p class="pause-sub">Your timer is stopped and the question is hidden until you resume.</p>
                 <button id="btn-resume-curtain" class="btn btn-primary btn-lg" type="button">${playIconSvg()} Resume Test</button>
               </div>
@@ -539,40 +539,54 @@ export function renderExamOrReview(appEl, state, actions) {
     actions.promptSubmitExam();
   });
 
-  const togglePause = () => {
-    state.paused = !state.paused;
-    actions.render();
+  const pauseOverlayEl = appEl.querySelector("#pause-overlay");
+  const pauseTimeBadgeEl = appEl.querySelector("#pause-time-badge");
+  const pauseTopBtn = appEl.querySelector("#btn-pause");
+  const pauseDockBtn = appEl.querySelector("#btn-pause-dock");
+  const setPaused = (next) => {
+    state.paused = Boolean(next);
+    pauseOverlayEl?.classList.toggle("open", state.paused);
+    pauseOverlayEl?.setAttribute("aria-hidden", String(!state.paused));
+    if (state.paused && pauseTimeBadgeEl) {
+      const liveText = formatTime(isTimed ? state.timeLeftSec : state.elapsedSec);
+      pauseTimeBadgeEl.textContent = isTimed ? `Paused at ${liveText}` : `Elapsed ${liveText}`;
+    }
+    if (pauseTopBtn) {
+      pauseTopBtn.innerHTML = state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`;
+    }
+    if (pauseDockBtn) {
+      pauseDockBtn.innerHTML = `<span class="dock-icon">${state.paused ? playIconSvg() : pauseIconSvg()}</span><span>${state.paused ? "Resume" : "Pause"}</span>`;
+    }
   };
-  appEl.querySelector("#btn-pause")?.addEventListener("click", togglePause);
-  appEl.querySelector("#btn-pause-dock")?.addEventListener("click", togglePause);
-  appEl.querySelector("#btn-resume-curtain")?.addEventListener("click", () => {
-    state.paused = false;
-    actions.render();
-  });
+  const togglePause = () => setPaused(!state.paused);
+  pauseTopBtn?.addEventListener("click", togglePause);
+  pauseDockBtn?.addEventListener("click", togglePause);
+  appEl.querySelector("#btn-resume-curtain")?.addEventListener("click", () => setPaused(false));
 
+  const paletteCardEl = appEl.querySelector(".palette-card");
+  const paletteBackdropEl = appEl.querySelector("#palette-backdrop");
+  const setMobilePaletteOpen = (open) => {
+    state.mobilePaletteOpen = Boolean(open);
+    paletteCardEl?.classList.toggle("open", state.mobilePaletteOpen);
+    paletteBackdropEl?.classList.toggle("open", state.mobilePaletteOpen);
+    appEl.querySelector("#btn-mobile-palette")?.setAttribute("aria-expanded", String(state.mobilePaletteOpen));
+  };
   appEl.querySelector("#btn-mobile-palette")?.addEventListener("click", () => {
-    state.mobilePaletteOpen = !state.mobilePaletteOpen;
-    actions.render();
+    setMobilePaletteOpen(!state.mobilePaletteOpen);
   });
   appEl.querySelector("#btn-close-palette")?.addEventListener("click", () => {
-    state.mobilePaletteOpen = false;
-    actions.render();
+    setMobilePaletteOpen(false);
   });
-  appEl.querySelector("#palette-backdrop")?.addEventListener("click", () => {
-    state.mobilePaletteOpen = false;
-    actions.render();
+  paletteBackdropEl?.addEventListener("click", () => {
+    setMobilePaletteOpen(false);
   });
-  const paletteCardEl = appEl.querySelector(".palette-card");
   if (paletteCardEl) {
     attachSheetDrag({
       sheetEl: paletteCardEl,
       handleSelector: ".sheet-handle, .palette-header",
       maxWidth: 960,
       threshold: 68,
-      onDismiss: () => {
-        state.mobilePaletteOpen = false;
-        actions.render();
-      },
+      onDismiss: () => setMobilePaletteOpen(false),
     });
   }
 

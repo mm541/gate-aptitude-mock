@@ -26,10 +26,8 @@ export function initModals() {
     pill.append(dot, txt);
     toastRack.appendChild(pill);
     setTimeout(() => {
-      pill.style.opacity = "0";
-      pill.style.transform = "translateY(6px)";
-      pill.style.transition = "opacity 180ms ease, transform 180ms ease";
-      setTimeout(() => pill.remove(), 190);
+      pill.classList.add("leaving");
+      setTimeout(() => pill.remove(), 220);
     }, 2200);
   }
 

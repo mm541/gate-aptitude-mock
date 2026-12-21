@@ -11,6 +11,7 @@
   grid-template-columns: minmax(0, 1fr) 338px;
   min-height: calc(100dvh - var(--topbar-h) - 2px);
   background: transparent;
+  animation: gpt-panel-in 0.24s var(--ease-sheet);
 }
 
 .exam-layout.is-review { min-height: auto; }
@@ -570,7 +571,7 @@
   color: var(--lg-chip-text);
 }
 
-/* Pause Curtain */
+/* Pause Curtain — Smooth Fade & Scale Veil */
 .pause-overlay {
   position: absolute;
   inset: 0;
@@ -582,7 +583,17 @@
   color: var(--lg-text);
   text-align: center;
   padding: 24px;
-  animation: gpt-panel-in 0.2s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, visibility 0s linear 0.2s;
+}
+
+.pause-overlay.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.24s ease, visibility 0s linear 0s;
 }
 
 .pause-card {
@@ -596,6 +607,13 @@
   flex-direction: column;
   align-items: center;
   gap: 10px;
+  transform: translateY(10px) scale(0.96);
+  transition: transform 0.22s cubic-bezier(0.4, 0, 1, 1);
+}
+
+.pause-overlay.open .pause-card {
+  transform: translateY(0) scale(1);
+  transition: transform 0.28s var(--ease-sheet);
 }
 
 .pause-icon-well {
@@ -681,9 +699,14 @@
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-    transition: opacity 0.18s ease, visibility 0.18s ease;
+    transition: opacity 0.2s ease, visibility 0s linear 0.2s;
   }
-  .palette-backdrop.open { opacity: 1; visibility: visible; pointer-events: auto; }
+  .palette-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.24s ease, visibility 0s linear 0s;
+  }
   .palette-card {
     position: fixed;
     left: 0;
@@ -700,10 +723,13 @@
     padding: 8px 16px calc(20px + env(safe-area-inset-bottom));
     overscroll-behavior: contain;
     transform: translateY(105%);
-    transition: transform 0.28s var(--ease-sheet);
+    transition: transform 0.22s cubic-bezier(0.4, 0, 1, 1);
   }
   .palette-card::before { display: block; padding: 1px 1px 0 1px; }
-  .palette-card.open { transform: translateY(0); }
+  .palette-card.open {
+    transform: translateY(0);
+    transition: transform 0.32s var(--ease-sheet);
+  }
   .sheet-handle {
     display: block;
     width: 36px;

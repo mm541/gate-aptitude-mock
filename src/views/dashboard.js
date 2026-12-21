@@ -46,6 +46,7 @@ const BRANCH_LABELS = {
 };
 
 let prevStatusSegIndex = 0;
+let lastFilterKey = null;
 
 export function renderDashboard(appEl, state, actions) {
   const attempts = Object.values(state.progress.attempts);
@@ -119,6 +120,9 @@ export function renderDashboard(appEl, state, actions) {
     state.filterStatus === "unsolved" ? 1 : state.filterStatus === "solved" ? 2 : 0;
   const fromSegIndex = prevStatusSegIndex;
   prevStatusSegIndex = statusSegIndex;
+  const filterKey = `${state.filterStatus}|${state.filterBranch}|${state.filterYear}`;
+  const isFilterSwitch = !isViewEnter && lastFilterKey !== null && lastFilterKey !== filterKey;
+  lastFilterKey = filterKey;
   const prevSidebarScroll = appEl.querySelector(".os-sidebar")?.scrollTop || 0;
 
   appEl.innerHTML = `
@@ -386,7 +390,7 @@ export function renderDashboard(appEl, state, actions) {
           }
         </div>
 
-        <section class="papers-grid" aria-label="Papers list">
+        <section class="papers-grid ${isFilterSwitch ? "papers-fade" : ""}" aria-label="Papers list">
           ${
             filtered.length === 0
               ? `<div class="empty-state">
@@ -469,17 +473,31 @@ export function renderDashboard(appEl, state, actions) {
   `;
 
   const sidebarEl = appEl.querySelector(".os-sidebar");
+  const sidebarBackdropEl = appEl.querySelector("#os-sidebar-backdrop");
+  const tabFiltersBtn = appEl.querySelector("#btn-tab-filters");
   if (sidebarEl && prevSidebarScroll > 0) sidebarEl.scrollTop = prevSidebarScroll;
   const tabSegEl = appEl.querySelector(".ios-tab-seg");
   if (tabSegEl && fromSegIndex !== statusSegIndex) {
-    requestAnimationFrame(() => tabSegEl.style.setProperty("--tab-index", String(statusSegIndex)));
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => tabSegEl.style.setProperty("--tab-index", String(statusSegIndex)))
+    );
   }
 
-  const closeDrawer = () => {
-    closeGlassPicker();
-    state.mobileSidebarOpen = false;
+  const setMobileDrawerOpen = (open) => {
+    state.mobileSidebarOpen = Boolean(open);
+    if (!state.mobileSidebarOpen) closeGlassPicker();
+    sidebarEl?.classList.toggle("open", state.mobileSidebarOpen);
+    sidebarBackdropEl?.classList.toggle("open", state.mobileSidebarOpen);
+    tabFiltersBtn?.classList.toggle("active", state.mobileSidebarOpen);
+    if (window.innerWidth <= 900) {
+      appEl.querySelector("#btn-sidebar-toggle")?.setAttribute("aria-expanded", String(state.mobileSidebarOpen));
+    }
   };
-  closeGlassPicker();
+  const closeDrawer = ({ immediatePicker = false } = {}) => {
+    if (immediatePicker) closeGlassPicker({ immediate: true });
+    setMobileDrawerOpen(false);
+  };
+  closeGlassPicker({ immediate: true });
   enhanceSelect(appEl.querySelector("#sel-branch"), { title: "Filter by Branch" });
   enhanceSelect(appEl.querySelector("#sel-year"), { title: "Filter by Year" });
   if (sidebarEl) {
@@ -488,10 +506,7 @@ export function renderDashboard(appEl, state, actions) {
       handleSelector: ".os-sheet-grabber, .os-sidebar-head-mobile",
       maxWidth: 900,
       threshold: 68,
-      onDismiss: () => {
-        closeDrawer();
-        actions.render();
-      },
+      onDismiss: () => setMobileDrawerOpen(false),
     });
   }
 
@@ -510,20 +525,16 @@ export function renderDashboard(appEl, state, actions) {
       e.currentTarget.setAttribute("aria-expanded", String(!state.sidebarCollapsed));
       return;
     }
-    state.mobileSidebarOpen = !state.mobileSidebarOpen;
-    actions.render();
+    setMobileDrawerOpen(!state.mobileSidebarOpen);
   });
   appEl.querySelector("#btn-tab-filters")?.addEventListener("click", () => {
-    state.mobileSidebarOpen = !state.mobileSidebarOpen;
-    actions.render();
+    setMobileDrawerOpen(!state.mobileSidebarOpen);
   });
   appEl.querySelector("#btn-sidebar-close")?.addEventListener("click", () => {
-    closeDrawer();
-    actions.render();
+    setMobileDrawerOpen(false);
   });
-  appEl.querySelector("#os-sidebar-backdrop")?.addEventListener("click", () => {
-    closeDrawer();
-    actions.render();
+  sidebarBackdropEl?.addEventListener("click", () => {
+    setMobileDrawerOpen(false);
   });
 
   appEl.querySelector("#btn-calc-dash")?.addEventListener("click", actions.toggleCalc);

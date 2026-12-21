@@ -20,7 +20,7 @@
   opacity: 1;
   visibility: visible;
   transform: translateY(0) scale(1);
-  transition: opacity 0.18s ease, transform 0.22s var(--ease-sheet), visibility 0.18s ease;
+  transition: opacity 0.22s ease, transform 0.28s var(--ease-sheet), visibility 0s linear 0s;
 }
 
 .calc-modal.hidden {
@@ -28,7 +28,8 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateY(10px) scale(0.97);
+  transform: translateY(12px) scale(0.95);
+  transition: opacity 0.16s ease, transform 0.2s cubic-bezier(0.4, 0, 1, 1), visibility 0s linear 0.2s;
 }
 
 .calc-grip {
@@ -311,15 +312,36 @@
   box-shadow: var(--lg-lens-shadow), inset 0 0 0 0.5px var(--lg-accent-border);
 }
 
+.calc-help-wrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  margin-bottom: 0;
+  transition: grid-template-rows 0.26s var(--ease-sheet), opacity 0.2s ease, margin-bottom 0.26s var(--ease-sheet);
+}
+
+.calc-help-wrap.open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-bottom: 10px;
+}
+
 .calc-help-tip {
+  overflow: hidden;
   background: var(--lg-well);
   box-shadow: var(--lg-well-shadow);
   border-radius: 14px;
-  padding: 9px 11px;
-  margin-bottom: 10px;
+  padding: 0 11px;
   font-size: 11.5px;
   color: var(--lg-muted);
   line-height: 1.5;
+  transform: translateY(-4px);
+  transition: padding 0.26s var(--ease-sheet), transform 0.26s var(--ease-sheet);
+}
+
+.calc-help-wrap.open .calc-help-tip {
+  padding: 9px 11px;
+  transform: translateY(0);
 }
 
 .calc-help-tip code {
@@ -440,7 +462,11 @@
     padding-bottom: max(10px, env(safe-area-inset-bottom));
   }
   .calc-modal::before { padding: 1px 1px 0 1px; }
-  .calc-modal.hidden { display: flex !important; transform: translateY(28px); }
+  .calc-modal.hidden {
+    display: flex !important;
+    transform: translateY(104%);
+    transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.4, 0, 1, 1), visibility 0s linear 0.22s;
+  }
   .calc-sheet-grabber {
     display: block;
     width: 36px;

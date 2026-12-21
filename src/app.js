@@ -537,12 +537,17 @@ function setupGlobalShortcuts() {
       }
       if (state.mobilePaletteOpen) {
         state.mobilePaletteOpen = false;
-        render();
+        appEl.querySelector(".palette-card")?.classList.remove("open");
+        appEl.querySelector("#palette-backdrop")?.classList.remove("open");
+        appEl.querySelector("#btn-mobile-palette")?.setAttribute("aria-expanded", "false");
         return;
       }
       if (state.mobileSidebarOpen) {
         state.mobileSidebarOpen = false;
-        render();
+        appEl.querySelector(".os-sidebar")?.classList.remove("open");
+        appEl.querySelector("#os-sidebar-backdrop")?.classList.remove("open");
+        appEl.querySelector("#btn-tab-filters")?.classList.remove("active");
+        appEl.querySelector("#btn-sidebar-toggle")?.setAttribute("aria-expanded", "false");
         return;
       }
       const activeSearch = document.activeElement;

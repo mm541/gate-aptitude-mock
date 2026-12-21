@@ -84,6 +84,18 @@
   z-index: 80;
   pointer-events: auto;
   background: transparent;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.gpt-picker-backdrop.open {
+  opacity: 1;
+}
+
+.gpt-picker-backdrop.closing {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease;
 }
 
 .gpt-picker-menu {
@@ -95,12 +107,31 @@
   border-radius: 18px;
   box-shadow: var(--lg-shadow-drawer);
   color: var(--lg-text);
-  animation: gpt-pop-in 0.2s var(--ease-sheet);
   transform-origin: top center;
+  opacity: 0;
+  transform: scale(0.95) translateY(-6px);
+  transition: opacity 0.22s ease, transform 0.26s var(--ease-sheet);
 }
 
-.gpt-picker-menu.flip-up { transform-origin: bottom center; }
-.gpt-picker-menu.dragging { transition: none; }
+.gpt-picker-backdrop.open .gpt-picker-menu {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.gpt-picker-backdrop.closing .gpt-picker-menu {
+  opacity: 0;
+  transform: scale(0.96) translateY(-5px);
+  transition: opacity 0.16s ease, transform 0.18s cubic-bezier(0.4, 0, 1, 1);
+}
+
+.gpt-picker-menu.flip-up {
+  transform-origin: bottom center;
+  transform: scale(0.95) translateY(6px);
+}
+.gpt-picker-backdrop.closing .gpt-picker-menu.flip-up {
+  transform: scale(0.96) translateY(5px);
+}
+.gpt-picker-menu.dragging { transition: none !important; }
 
 .gpt-picker-menu::before {
   content: "";
@@ -326,8 +357,19 @@
     max-height: 76dvh !important;
     border-radius: 26px 26px 0 0;
     padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    animation: gpt-sheet-in 0.26s var(--ease-sheet);
     transform-origin: bottom center;
+    opacity: 1;
+    transform: translateY(104%);
+    transition: transform 0.3s var(--ease-sheet);
+  }
+  .gpt-picker-backdrop.open .gpt-picker-menu {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .gpt-picker-backdrop.closing .gpt-picker-menu {
+    opacity: 1;
+    transform: translateY(104%);
+    transition: transform 0.2s cubic-bezier(0.4, 0, 1, 1);
   }
   .gpt-picker-menu::before { padding: 1px 1px 0 1px; }
   .gpt-picker-grabber {

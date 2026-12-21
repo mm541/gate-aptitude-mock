@@ -9,7 +9,7 @@ import { checkIconSvg, chevronUpDownIconSvg, closeIconSvg, searchIconSvg } from 
 
 let activeState = null;
 
-export function closeGlassPicker() {
+export function closeGlassPicker({ immediate = false } = {}) {
   if (!activeState) return false;
   const state = activeState;
   activeState = null;
@@ -22,9 +22,16 @@ export function closeGlassPicker() {
     state.triggerEl.classList.remove("open");
     state.triggerEl.setAttribute("aria-expanded", "false");
   }
-  if (state.backdrop && state.backdrop.parentNode) {
-    state.backdrop.parentNode.removeChild(state.backdrop);
+  const bd = state.backdrop;
+  if (!bd) return true;
+  if (immediate) {
+    bd.remove();
+    return true;
   }
+  bd.classList.remove("open");
+  bd.classList.add("closing");
+  bd.style.pointerEvents = "none";
+  setTimeout(() => bd.remove(), 240);
   return true;
 }
 
@@ -35,10 +42,10 @@ export function openGlassPicker({ selectEl, triggerEl, title = "Select", onSelec
     closeGlassPicker();
     return;
   }
-  closeGlassPicker();
+  closeGlassPicker({ immediate: true });
 
   const backdrop = document.createElement("div");
-  backdrop.className = "gpt-picker-backdrop open";
+  backdrop.className = "gpt-picker-backdrop";
 
   const menu = document.createElement("div");
   menu.className = "gpt-picker-menu";
@@ -343,10 +350,13 @@ export function openGlassPicker({ selectEl, triggerEl, title = "Select", onSelec
   const onResize = () => positionMenu();
 
   document.body.appendChild(backdrop);
-  if ((window.innerWidth || 1024) <= 640 && document.querySelector(".os-sidebar.open")) {
-    document.body.classList.add("gpt-sheet-stacked");
-  }
   positionMenu();
+  requestAnimationFrame(() => {
+    backdrop.classList.add("open");
+    if ((window.innerWidth || 1024) <= 640 && document.querySelector(".os-sidebar.open")) {
+      document.body.classList.add("gpt-sheet-stacked");
+    }
+  });
   triggerEl.classList.add("open");
   triggerEl.setAttribute("aria-expanded", "true");
 
