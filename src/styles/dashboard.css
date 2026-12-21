@@ -239,7 +239,7 @@
 /* Balanced 2-Zone Bento Hero Grid (Zero Wide-Banner Dead Space) */
 .dash-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 12px;
   align-items: stretch;
 }
@@ -370,6 +370,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 6px;
+  min-width: 0;
 }
 
 .stat-label {
@@ -454,13 +455,62 @@
   flex-shrink: 0;
 }
 
-.stat-caption {
-  font-size: 12px;
-  color: var(--lg-muted);
+.stat-chip-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.stat-dot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--lg-well);
+  box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
+  color: var(--lg-chip-text);
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  line-height: 1.25;
+  line-height: 1.3;
+}
+
+.stat-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--lg-muted);
+  flex-shrink: 0;
+}
+
+.stat-dot-chip.err { color: var(--lg-err); background: var(--lg-err-soft); box-shadow: inset 0 0 0 0.5px var(--lg-err-border); }
+.stat-dot-chip.err .stat-dot { background: var(--lg-err); }
+.stat-dot-chip.warn { color: var(--lg-warn); background: var(--lg-warn-soft); box-shadow: inset 0 0 0 0.5px var(--lg-warn-border); }
+.stat-dot-chip.warn .stat-dot { background: var(--lg-warn); }
+
+.drill-label-short,
+.drill-unit-short,
+.drill-cta-short {
+  display: none;
+}
+
+@media (min-width: 1121px) and (max-width: 1400px) {
+  .drill-label-full,
+  .drill-unit-full,
+  .drill-cta-full {
+    display: none;
+  }
+  .drill-label-short,
+  .drill-unit-short,
+  .drill-cta-short {
+    display: inline;
+  }
+  .stat-drill-btn {
+    padding: 0 11px;
+  }
 }
 
 @media (max-width: 1120px) {
@@ -842,8 +892,34 @@
   .stat-value { font-size: 20px; }
   .stat-denom { font-size: 11.5px; }
   .stat-meta-pill { font-size: 9.5px; padding: 1.5px 6px; }
-  .stat-caption { font-size: 10.5px; }
-  .stat-drill-btn { height: 29px; font-size: 11.5px; padding: 0 10px; }
+  .stat-drill-btn { height: 29px; font-size: 11px; padding: 0 9px; }
+  .stat-chip-row { gap: 4px; }
+  .stat-dot-chip { font-size: 10px; padding: 1.5px 6px; gap: 4px; }
+  .stat-dot { width: 5px; height: 5px; }
+  .drill-label-full,
+  .drill-unit-full,
+  .drill-cta-full,
+  .drill-saved-chip {
+    display: none;
+  }
+  .drill-label-short,
+  .drill-unit-short,
+  .drill-cta-short {
+    display: inline;
+  }
+  .stat-cell-drill .stat-label {
+    font-size: 10px;
+    gap: 4px;
+    letter-spacing: 0.04em;
+  }
+  .stat-cell-drill .stat-label svg {
+    width: 12px;
+    height: 12px;
+  }
+  .stat-cell-drill .stat-meta-pill {
+    font-size: 9px;
+    padding: 1.5px 5.5px;
+  }
 
   /* Grouped iOS Settings Paper List */
   .papers-grid {

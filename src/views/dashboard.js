@@ -151,12 +151,15 @@ export function renderDashboard(appEl, state, actions) {
         </div>
 
         <div class="topbar-right">
-          <button id="btn-calc-dash" class="btn btn-ghost btn-sm" type="button" title="Scientific Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
-          <button id="btn-theme" class="btn btn-ghost btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">${themeIconSvg(state.theme)}</button>
-          <button id="btn-export" class="btn btn-ghost btn-sm hide-sm" type="button" title="Export progress JSON">${downloadIconSvg()} Export</button>
-          <label class="btn btn-ghost btn-sm hide-sm" style="margin:0;cursor:pointer;" title="Import progress JSON">
-            ${uploadIconSvg()} Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
-          </label>
+          <div class="topbar-cluster">
+            <button id="btn-calc-dash" class="btn btn-sm" type="button" title="Scientific Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
+            <button id="btn-theme" class="btn btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle theme">${themeIconSvg(state.theme)}</button>
+            <span class="topbar-sep hide-sm" aria-hidden="true"></span>
+            <button id="btn-export" class="btn btn-sm hide-sm" type="button" title="Export progress JSON">${downloadIconSvg()} Export</button>
+            <label class="btn btn-sm hide-sm" style="margin:0;cursor:pointer;" title="Import progress JSON">
+              ${uploadIconSvg()} Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
+            </label>
+          </div>
         </div>
       </div>
       <div class="hud-progress"><div class="hud-progress-fill" style="width:${pctDone}%"></div></div>
@@ -362,18 +365,22 @@ export function renderDashboard(appEl, state, actions) {
 
             <div class="stat-cell stat-cell-drill">
               <div class="stat-head-row">
-                <span class="stat-label">${flameIconSvg()} Streak & Drill</span>
-                ${streak > 0 ? `<span class="stat-meta-pill ok mono">Active</span>` : ""}
+                <span class="stat-label">${flameIconSvg()} <span class="drill-label-full">Revision Queue</span><span class="drill-label-short">To Review</span></span>
+                <span class="stat-meta-pill ${streak > 0 ? "ok" : ""} mono">${streak}d streak</span>
               </div>
               <div class="stat-val-row">
-                <span class="stat-value mono">${streak}<span class="stat-denom">d</span></span>
+                <span class="stat-value mono">${drillCounts.total}<span class="stat-denom"><span class="drill-unit-full">${drillCounts.total === 1 ? "question" : "questions"}</span><span class="drill-unit-short">Qs</span></span></span>
                 ${
                   drillCounts.total > 0
-                    ? `<button id="btn-drill-inline" class="btn btn-sm stat-drill-btn" type="button">Drill (${drillCounts.total})</button>`
-                    : `<span class="stat-denom">All clear</span>`
+                    ? `<button id="btn-drill-inline" class="btn btn-sm stat-drill-btn" type="button"><span class="drill-cta-full">Start Drill →</span><span class="drill-cta-short">Drill →</span></button>`
+                    : `<span class="stat-meta-pill ok">All clear</span>`
                 }
               </div>
-              <div class="stat-caption mono">${drillCounts.wrong} wrong · ${drillCounts.unattempted} skip${drillCounts.bookmarked ? `<span class="hide-xs"> · ${drillCounts.bookmarked} saved</span>` : ""}</div>
+              <div class="stat-chip-row">
+                <span class="stat-dot-chip${drillCounts.wrong > 0 ? " err" : ""}"><span class="stat-dot"></span>${drillCounts.wrong} wrong</span>
+                <span class="stat-dot-chip${drillCounts.unattempted > 0 ? " warn" : ""}"><span class="stat-dot"></span>${drillCounts.unattempted} skipped</span>
+                ${drillCounts.bookmarked ? `<span class="stat-dot-chip drill-saved-chip"><span class="stat-dot"></span>${drillCounts.bookmarked} saved</span>` : ""}
+              </div>
             </div>
           </section>
         </div>

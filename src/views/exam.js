@@ -249,16 +249,18 @@ export function renderExamOrReview(appEl, state, actions) {
             <span class="timer-label hide-xs">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
             <span id="exam-timer" class="timer-badge">${timerText}</span>
           </div>
-          <button id="btn-mobile-palette" class="btn btn-ghost btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
-            ${gridIconSvg()} <span class="mono">${isReview ? `${cntRevCorr}/${questions.length}` : `${cntAns}/${questions.length}`}</span>
-          </button>
-          ${
-            !isReview
-              ? `<button id="btn-pause" class="btn btn-ghost btn-sm hide-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
-              : ""
-          }
-          <button id="btn-calc" class="btn btn-ghost btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
-          <button id="btn-theme" class="btn btn-ghost btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          <div class="topbar-cluster">
+            <button id="btn-mobile-palette" class="btn btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
+              ${gridIconSvg()} <span class="mono">${isReview ? `${cntRevCorr}/${questions.length}` : `${cntAns}/${questions.length}`}</span>
+            </button>
+            ${
+              !isReview
+                ? `<button id="btn-pause" class="btn btn-sm hide-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
+                : ""
+            }
+            <button id="btn-calc" class="btn btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
+            <button id="btn-theme" class="btn btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          </div>
           ${
             isReview
               ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
