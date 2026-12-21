@@ -284,8 +284,8 @@ export function renderExamOrReview(appEl, state, actions) {
           </div>
           <div class="score-metrics">
             <div class="score-metric"><strong>${summary.totalScore} / ${summary.maxMarks}</strong><span>Score</span></div>
-            <div class="score-metric"><strong style="color:var(--success)">${summary.correct}</strong><span>Correct</span></div>
-            <div class="score-metric"><strong style="color:var(--danger)">${summary.wrong}</strong><span>Wrong</span></div>
+            <div class="score-metric"><strong style="color:var(--lg-ok)">${summary.correct}</strong><span>Correct</span></div>
+            <div class="score-metric"><strong style="color:var(--lg-err)">${summary.wrong}</strong><span>Wrong</span></div>
             <div class="score-metric"><strong>${summary.unattempted}</strong><span>Skipped</span></div>
             <div class="score-metric"><strong>${revAccuracy}</strong><span>Accuracy</span></div>
             <div class="score-metric"><strong>${formatTime(avgPerQ)}</strong><span>Avg / Q</span></div>
@@ -306,7 +306,7 @@ export function renderExamOrReview(appEl, state, actions) {
               <button type="button" class="bd-chip ${g.status} ${idx === state.currentIdx ? "active" : ""}" data-jump="${idx}">
                 <strong class="mono">Q${idx + 1}</strong>
                 <span>${icon}</span>
-                <span class="mono" style="color:var(--muted)">${formatTime(t)}</span>
+                <span class="mono" style="color:var(--lg-muted)">${formatTime(t)}</span>
               </button>`;
             })
             .join("")}
@@ -320,7 +320,7 @@ export function renderExamOrReview(appEl, state, actions) {
       <section class="q-panel card-sheen">
         <div class="q-header">
           <div class="q-header-left">
-            <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--muted);font-weight:500;">of ${questions.length}</span></span>
+            <span class="q-number-title">Question ${state.currentIdx + 1} <span class="mono" style="color:var(--lg-muted);font-weight:500;">of ${questions.length}</span></span>
             <span class="badge badge-neutral mono q-header-paper-mob">${escapeHtml(paper.id)}</span>
             <span class="badge badge-primary">${escapeHtml(q.type || "MCQ")}</span>
             <span class="badge badge-neutral mono">+${q.marks} / ${negMark}</span>
@@ -344,7 +344,7 @@ export function renderExamOrReview(appEl, state, actions) {
               ? `
             <div class="pause-overlay">
               <div style="font-size:1.25rem;font-weight:700;letter-spacing:-0.015em;">Test Paused</div>
-              <p style="margin:0;color:var(--text-secondary);max-width:340px;font-size:0.9rem;">Timer is paused and the question is veiled. Resume whenever you are ready.</p>
+              <p style="margin:0;color:var(--lg-muted);max-width:340px;font-size:0.9rem;">Timer is paused and the question is veiled. Resume whenever you are ready.</p>
               <button id="btn-resume-curtain" class="btn btn-primary btn-lg" type="button">${playIconSvg()} Resume Test</button>
             </div>
           `
@@ -449,7 +449,7 @@ export function renderExamOrReview(appEl, state, actions) {
       </section>
 
       <div id="palette-backdrop" class="palette-backdrop ${state.mobilePaletteOpen ? "open" : ""}"></div>
-      <aside class="palette-card card-sheen ${state.mobilePaletteOpen ? "open" : ""}">
+      <aside class="palette-card rim-box ${state.mobilePaletteOpen ? "open" : ""}">
         <div class="sheet-handle" aria-hidden="true"></div>
         <div class="palette-header">
           <div class="kicker">${gridIconSvg()} Question Palette</div>
@@ -477,15 +477,15 @@ export function renderExamOrReview(appEl, state, actions) {
           ${
             isReview
               ? `
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Correct</span><span class="legend-count">${cntRevCorr}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Wrong</span><span class="legend-count">${cntRevWrong}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--well-bg);border-color:var(--card-border);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-ok-soft);border-color:var(--lg-ok-border);"></span>Correct</span><span class="legend-count">${cntRevCorr}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-err-soft);border-color:var(--lg-err-border);"></span>Wrong</span><span class="legend-count">${cntRevWrong}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-well);border-color:var(--lg-hairline);"></span>Skipped</span><span class="legend-count">${cntRevSkip}</span></div>
           `
               : `
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--success-soft);border-color:var(--success-border);"></span>Answered</span><span class="legend-count">${cntAns}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--danger-soft);border-color:var(--danger-border);"></span>Unanswered</span><span class="legend-count">${cntNotAns}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--warn-soft);border-color:var(--warn-border);"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
-            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--control-bg);border-color:var(--control-border);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-ok-soft);border-color:var(--lg-ok-border);"></span>Answered</span><span class="legend-count">${cntAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-err-soft);border-color:var(--lg-err-border);"></span>Unanswered</span><span class="legend-count">${cntNotAns}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-warn-soft);border-color:var(--lg-warn-border);"></span>Marked</span><span class="legend-count">${cntMarked}</span></div>
+            <div class="legend-item"><span class="legend-left"><span class="legend-dot" style="background:var(--lg-control);border-color:var(--lg-hairline);"></span>Not Visited</span><span class="legend-count">${cntNotVis}</span></div>
           `
           }
         </div>

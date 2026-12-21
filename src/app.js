@@ -386,9 +386,9 @@ function promptSubmitExam() {
     bodyHtml: `
       <p style="margin:0 0 0.5rem;">Review your attempt counts before locking in your answers:</p>
       <div class="dialog-summary-grid">
-        <div class="dialog-stat"><strong style="color:var(--success)">${answered}</strong><span>Answered</span></div>
-        <div class="dialog-stat"><strong style="color:var(--review)">${marked}</strong><span>Marked</span></div>
-        <div class="dialog-stat"><strong style="color:var(--muted)">${unattempted}</strong><span>Unattempted</span></div>
+        <div class="dialog-stat"><strong style="color:var(--lg-ok)">${answered}</strong><span>Answered</span></div>
+        <div class="dialog-stat"><strong style="color:var(--lg-warn)">${marked}</strong><span>Marked</span></div>
+        <div class="dialog-stat"><strong style="color:var(--lg-muted)">${unattempted}</strong><span>Unattempted</span></div>
       </div>
     `,
     actions: [
@@ -423,9 +423,9 @@ function promptCustomTimer() {
     bodyHtml: `
       <p style="margin:0 0 0.75rem;">Enter duration in minutes (1–180) for each 10-question mock set:</p>
       <input id="dlg-timer-input" class="field-input mono" style="width:100%;font-size:1rem;padding:0.55rem 0.75rem;" type="number" min="1" max="180" value="${state.timerMinutes || 15}" />
-      <div class="seg-track" style="margin-top:0.65rem;">
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:0.75rem;">
         ${[12, 18, 22, 35, 45]
-          .map((m) => `<button type="button" class="seg-btn" data-quick-min="${m}">${m} min</button>`)
+          .map((m) => `<button type="button" class="sb-timer-btn" data-quick-min="${m}">${m}m</button>`)
           .join("")}
       </div>
     `,

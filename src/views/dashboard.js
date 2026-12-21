@@ -77,6 +77,8 @@ export function renderDashboard(appEl, state, actions) {
       : state.filterStatus === "unsolved"
         ? "Unsolved Papers"
         : "All Papers";
+  const statusSegIndex =
+    state.filterStatus === "unsolved" ? 1 : state.filterStatus === "solved" ? 2 : 0;
 
   appEl.innerHTML = `
     <header class="topbar">
@@ -112,7 +114,8 @@ export function renderDashboard(appEl, state, actions) {
 
     <div class="os-shell">
       <div id="os-sidebar-backdrop" class="os-sidebar-backdrop ${state.mobileSidebarOpen ? "open" : ""}"></div>
-      <aside class="os-sidebar ${state.mobileSidebarOpen ? "open" : ""}" aria-label="Library navigation and controls">
+      <aside class="os-sidebar rim-box ${state.mobileSidebarOpen ? "open" : ""}" aria-label="Library navigation and controls">
+        <div class="os-sheet-grabber" aria-hidden="true"></div>
         <div class="os-sidebar-head-mobile">
           <span class="brand-wrap"><span class="brand-mark">GA</span><span>Library & Filters</span></span>
           <button id="btn-sidebar-close" class="btn btn-ghost btn-circle" type="button" aria-label="Close sidebar">${closeIconSvg()}</button>
@@ -211,7 +214,7 @@ export function renderDashboard(appEl, state, actions) {
             <span class="mono">${solvedCount}/${totalPapers} (${pctDone}%)</span>
           </div>
           <div class="progress-track"><div class="progress-fill" style="width:${pctDone}%"></div></div>
-          <div class="sb-progress-row" style="font-size:11px;color:var(--muted);">
+          <div class="sb-progress-row" style="font-size:11px;color:var(--lg-muted);">
             <span>${drillCounts.wrong} wrong · ${drillCounts.unattempted} skip</span>
             <span>${streak}d streak</span>
           </div>
@@ -224,7 +227,8 @@ export function renderDashboard(appEl, state, actions) {
             <span class="field-input-icon">${searchIconSvg()}</span>
             <input id="inp-search-mob" class="field-input with-icon" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch / year…" aria-label="Search papers" />
           </div>
-          <div class="seg-track" role="tablist" aria-label="Filter status">
+          <div class="seg-track" style="--seg-count:3;--seg-index:${statusSegIndex};" role="tablist" aria-label="Filter status">
+            <div class="seg-indicator" aria-hidden="true"></div>
             <button type="button" class="seg-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
             <button type="button" class="seg-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${unsolvedCount})</button>
             <button type="button" class="seg-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">Solved (${solvedCount})</button>
@@ -321,15 +325,15 @@ export function renderDashboard(appEl, state, actions) {
                           <div class="paper-id-row">
                             <span class="paper-dot" aria-hidden="true"></span>
                             <span class="paper-id">${escapeHtml(p.id)}</span>
+                            ${
+                              att
+                                ? `<span class="badge badge-success mono">${att.totalScore}/${att.maxMarks}</span>`
+                                : ""
+                            }
                           </div>
                           <div class="paper-branch">${escapeHtml(p.branch_name)}</div>
                           <div class="paper-meta mono">${p.year} · ${sourceTag}${att ? ` · ${formatTime(att.timeSpentSec || 0)}` : " · 10 Qs"}</div>
                         </div>
-                        ${
-                          att
-                            ? `<span class="badge badge-success mono">${att.totalScore}/${att.maxMarks}</span>`
-                            : ""
-                        }
                       </div>
                       ${
                         att
@@ -355,6 +359,21 @@ export function renderDashboard(appEl, state, actions) {
         </section>
       </main>
     </div>
+
+    <nav class="ios-tabbar rim-box" aria-label="Quick navigation">
+      <button type="button" class="ios-tab-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">
+        ${layersIconSvg()}<span>All</span>
+      </button>
+      <button type="button" class="ios-tab-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">
+        ${circleDashedIconSvg()}<span>Unsolved</span>
+      </button>
+      <button type="button" class="ios-tab-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">
+        ${checkCircleIconSvg()}<span>Solved</span>
+      </button>
+      <button id="btn-tab-filters" type="button" class="ios-tab-btn ${state.mobileSidebarOpen ? "active" : ""}">
+        ${sidebarIconSvg()}<span>Controls</span>
+      </button>
+    </nav>
   `;
 
   const closeDrawer = () => {
@@ -362,6 +381,10 @@ export function renderDashboard(appEl, state, actions) {
   };
 
   appEl.querySelector("#btn-sidebar-toggle")?.addEventListener("click", () => {
+    state.mobileSidebarOpen = !state.mobileSidebarOpen;
+    actions.render();
+  });
+  appEl.querySelector("#btn-tab-filters")?.addEventListener("click", () => {
     state.mobileSidebarOpen = !state.mobileSidebarOpen;
     actions.render();
   });
