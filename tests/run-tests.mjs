@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { GateCalculatorEngine, formatCalcNumber } from "../src/calculator/engine.js";
 import { gradeQuestion, scorePaper, formatTime, renderRichText } from "../src/grader.js";
-import { computeStreak, normalizeBranchGroup } from "../src/storage.js";
+import { collectDrillRefs, computeStreak, getDrillCounts, normalizeBranchGroup } from "../src/storage.js";
 
 // === 1. Standard Mode (Infix) Tests ===
 const s = new GateCalculatorEngine();
@@ -545,5 +545,42 @@ assert.equal(computeStreak(["2026-12-15", "2026-12-16"], "2026-12-17"), 2);
 assert.equal(computeStreak(["2026-12-14"], "2026-12-17"), 0);
 assert.equal(normalizeBranchGroup("CE-1"), "CE");
 assert.equal(normalizeBranchGroup("CE2"), "CE");
+
+// === 4. Drill Picker Collection & Deduplication Tests ===
+const sampleProgress = {
+  attempts: {
+    "2025-ME1": {
+      details: [
+        { qno: 1, status: "correct" },
+        { qno: 2, status: "wrong" },
+        { qno: 3, status: "unattempted" },
+        { qno: 4, status: "unattempted" },
+      ],
+    },
+  },
+  bookmarks: {
+    "2025-ME1:2": true, // overlaps with wrong Q2
+    "2025-CE1:5": true,
+    "2025-CE1:6": false, // removed bookmark should be ignored
+  },
+};
+assert.deepEqual(getDrillCounts(sampleProgress), {
+  wrong: 1,
+  unattempted: 2,
+  bookmarked: 2,
+  total: 4,
+});
+assert.equal(
+  collectDrillRefs(sampleProgress, { wrong: false, unattempted: true, bookmarked: false }).length,
+  2
+);
+assert.equal(
+  collectDrillRefs(sampleProgress, { wrong: true, unattempted: false, bookmarked: true }).length,
+  2
+);
+assert.equal(
+  collectDrillRefs(sampleProgress, { wrong: false, unattempted: false, bookmarked: false }).length,
+  0
+);
 
 console.log("ALL MODULAR CALCULATOR, GRADER & STORAGE TESTS PASSED");

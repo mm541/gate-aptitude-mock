@@ -34,6 +34,52 @@ export function normalizeBranchGroup(branch) {
   return String(branch || "").replace(/[- ]?\d+$/, "");
 }
 
+/**
+ * Collect unique drill question references ({ paperId, qno }) from saved progress
+ * without modifying any stored attempt records.
+ */
+export function collectDrillRefs(
+  progress,
+  { wrong = true, unattempted = true, bookmarked = true } = {}
+) {
+  const refs = new Map();
+  const attempts = progress?.attempts || {};
+  const bookmarks = progress?.bookmarks || {};
+
+  if (bookmarked) {
+    for (const key of Object.keys(bookmarks)) {
+      if (!bookmarks[key]) continue;
+      const [paperId, qnoStr] = key.split(":");
+      if (paperId && Number.isFinite(Number(qnoStr))) {
+        refs.set(key, { paperId, qno: Number(qnoStr) });
+      }
+    }
+  }
+
+  if (wrong || unattempted) {
+    for (const [paperId, att] of Object.entries(attempts)) {
+      for (const d of att?.details || []) {
+        const matchWrong = wrong && d.status === "wrong";
+        const matchSkip = unattempted && d.status === "unattempted";
+        if (matchWrong || matchSkip) {
+          const key = `${paperId}:${d.qno}`;
+          if (!refs.has(key)) refs.set(key, { paperId, qno: Number(d.qno) });
+        }
+      }
+    }
+  }
+
+  return [...refs.values()];
+}
+
+export function getDrillCounts(progress) {
+  const wrong = collectDrillRefs(progress, { wrong: true, unattempted: false, bookmarked: false }).length;
+  const unattempted = collectDrillRefs(progress, { wrong: false, unattempted: true, bookmarked: false }).length;
+  const bookmarked = collectDrillRefs(progress, { wrong: false, unattempted: false, bookmarked: true }).length;
+  const total = collectDrillRefs(progress, { wrong: true, unattempted: true, bookmarked: true }).length;
+  return { wrong, unattempted, bookmarked, total };
+}
+
 export function loadTheme() {
   try {
     const saved = localStorage.getItem(THEME_KEY);

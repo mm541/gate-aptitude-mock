@@ -39,7 +39,7 @@ export function renderDashboard(appEl, state, actions) {
   const accPct = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : 0;
   const accuracy = totalAttempted ? `${accPct}%` : "—";
   const streak = computeStreak(state.progress.solvedDates);
-  const drillCount = actions.getBookmarkedAndMistakeRefs().length;
+  const drillCounts = actions.getDrillCounts();
   const nextPaper = actions.getNextRecommendedPaper();
   const years = [...new Set(state.catalog.map((p) => p.year))].sort((a, b) => b - a);
   const branches = [...new Set(state.catalog.map((p) => normalizeBranchGroup(p.branch)))].sort();
@@ -171,8 +171,9 @@ export function renderDashboard(appEl, state, actions) {
           <div class="stat-value mono">${streak} <span class="stat-denom">day${streak === 1 ? "" : "s"}</span></div>
           <div class="stat-sub">
             ${
-              drillCount > 0
-                ? `<button id="btn-drill" class="btn btn-sm btn-primary" type="button">Drill ${drillCount} Mistakes / Stars</button>`
+              drillCounts.total > 0
+                ? `<button id="btn-drill" class="btn btn-sm btn-primary" type="button">Drill ${drillCounts.total} Saved Qs…</button>
+                   <div class="drill-mini-breakdown mono">${drillCounts.wrong} wrong · ${drillCounts.unattempted} skipped · ${drillCounts.bookmarked} starred</div>`
                 : "Bookmark or finish a test to unlock drills"
             }
           </div>
@@ -303,7 +304,7 @@ export function renderDashboard(appEl, state, actions) {
     const pick = unsolvedPool[Math.floor(Math.random() * unsolvedPool.length)];
     actions.startPaper(pick, "exam");
   });
-  appEl.querySelector("#btn-drill")?.addEventListener("click", actions.startMistakeDrill);
+  appEl.querySelector("#btn-drill")?.addEventListener("click", actions.promptDrillPicker);
   appEl.querySelector("#btn-reset-filters")?.addEventListener("click", () => {
     state.filterStatus = "all";
     state.filterYear = "all";

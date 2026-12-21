@@ -5,7 +5,9 @@
 import { initCalculator } from "./calculator/ui.js";
 import { escapeHtml, formatTime, scorePaper } from "./grader.js";
 import {
+  collectDrillRefs,
   exportProgressFile,
+  getDrillCounts,
   loadDarkPaper,
   loadProgress,
   loadTheme,
@@ -34,6 +36,7 @@ const state = {
   timerMinutes: 15,
   activePaper: null,
   isMistakeDrill: false,
+  drillSelection: { wrong: true, unattempted: true, bookmarked: true },
   currentIdx: 0,
   responses: {},
   qTimes: {},
@@ -89,22 +92,129 @@ function getNextRecommendedPaper(excludeId = null) {
   );
 }
 
-function getBookmarkedAndMistakeRefs() {
-  const refs = new Map();
-  for (const key of Object.keys(state.progress.bookmarks)) {
-    if (!state.progress.bookmarks[key]) continue;
-    const [paperId, qnoStr] = key.split(":");
-    refs.set(key, { paperId, qno: Number(qnoStr) });
+function getDrillLabel(sel) {
+  const parts = [];
+  if (sel.wrong) parts.push("Mistakes");
+  if (sel.unattempted) parts.push("Unattempted");
+  if (sel.bookmarked) parts.push("Starred");
+  if (parts.length === 0) return "Custom Drill";
+  if (parts.length === 1) return parts[0];
+  return `${parts.slice(0, -1).join(", ")} & ${parts[parts.length - 1]}`;
+}
+
+function promptDrillPicker() {
+  const counts = getDrillCounts(state.progress);
+  if (!counts.total) return;
+
+  const sel = { ...state.drillSelection };
+  if (
+    !(
+      (sel.wrong && counts.wrong > 0) ||
+      (sel.unattempted && counts.unattempted > 0) ||
+      (sel.bookmarked && counts.bookmarked > 0)
+    )
+  ) {
+    sel.wrong = counts.wrong > 0;
+    sel.unattempted = counts.unattempted > 0;
+    sel.bookmarked = counts.bookmarked > 0;
   }
-  for (const [paperId, att] of Object.entries(state.progress.attempts)) {
-    for (const d of att.details || []) {
-      if (d.status === "wrong") {
-        const key = `${paperId}:${d.qno}`;
-        if (!refs.has(key)) refs.set(key, { paperId, qno: d.qno });
-      }
+
+  const rows = [
+    {
+      key: "wrong",
+      title: "Wrong Answers",
+      sub: "Questions you answered incorrectly",
+      badgeCls: "badge-danger",
+      count: counts.wrong,
+    },
+    {
+      key: "unattempted",
+      title: "Unattempted (Skipped)",
+      sub: "Questions left blank in past mocks",
+      badgeCls: "badge-warn",
+      count: counts.unattempted,
+    },
+    {
+      key: "bookmarked",
+      title: "Starred Bookmarks",
+      sub: "Questions you saved for revision",
+      badgeCls: "badge-primary",
+      count: counts.bookmarked,
+    },
+  ];
+
+  modals.showDialog({
+    title: "Customize Revision Drill",
+    bodyHtml: `
+      <p style="margin:0 0 0.85rem;">Choose which saved questions to include. Duplicates are automatically merged, and your original mock scores stay untouched.</p>
+      <div class="drill-picker-list">
+        ${rows
+          .map(
+            (r) => `
+          <button type="button" class="drill-row ${sel[r.key] && r.count > 0 ? "active" : ""}" data-drill-key="${r.key}" ${r.count === 0 ? "disabled" : ""} aria-pressed="${sel[r.key] && r.count > 0 ? "true" : "false"}">
+            <div class="drill-row-meta">
+              <span class="drill-row-title">${r.title}</span>
+              <span class="drill-row-sub">${r.sub}</span>
+            </div>
+            <div class="drill-row-right">
+              <span class="badge ${r.badgeCls} mono">${r.count}</span>
+              <span class="switch-pill ${sel[r.key] && r.count > 0 ? "on" : ""}"><span class="switch-thumb"></span></span>
+            </div>
+          </button>`
+          )
+          .join("")}
+      </div>
+      <div class="drill-total-bar">
+        <span>Unique questions selected</span>
+        <strong id="drill-total-count" class="mono">0</strong>
+      </div>
+    `,
+    actions: [
+      { label: "Cancel", onClick: modals.closeDialog },
+      {
+        label: "Start Drill",
+        cls: "btn-primary",
+        onClick: () => {
+          const picked = collectDrillRefs(state.progress, sel);
+          if (!picked.length) return;
+          state.drillSelection = { ...sel };
+          modals.closeDialog();
+          startMistakeDrill(sel);
+        },
+      },
+    ],
+  });
+
+  const card = modals.getDialogCard();
+  const totalEl = card.querySelector("#drill-total-count");
+  const startBtn = card.querySelector('[data-dlg-act="1"]');
+
+  const syncPicker = () => {
+    const pickedCount = collectDrillRefs(state.progress, sel).length;
+    if (totalEl) totalEl.textContent = String(pickedCount);
+    if (startBtn) {
+      startBtn.disabled = pickedCount === 0;
+      startBtn.textContent = pickedCount > 0 ? `Start Drill (${pickedCount})` : "Start Drill";
     }
-  }
-  return [...refs.values()];
+    card.querySelectorAll("[data-drill-key]").forEach((btn) => {
+      const k = btn.dataset.drillKey;
+      const on = Boolean(sel[k]) && counts[k] > 0;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.querySelector(".switch-pill")?.classList.toggle("on", on);
+    });
+  };
+
+  card.querySelectorAll("[data-drill-key]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const k = btn.dataset.drillKey;
+      if (counts[k] === 0) return;
+      sel[k] = !sel[k];
+      syncPicker();
+    });
+  });
+
+  syncPicker();
 }
 
 function stopTimer() {
@@ -174,8 +284,13 @@ async function startPaper(entry, mode = "exam") {
   startTimer();
 }
 
-async function startMistakeDrill() {
-  const refs = getBookmarkedAndMistakeRefs();
+async function startMistakeDrill(selection = state.drillSelection) {
+  const sel = {
+    wrong: Boolean(selection?.wrong),
+    unattempted: Boolean(selection?.unattempted),
+    bookmarked: Boolean(selection?.bookmarked),
+  };
+  const refs = collectDrillRefs(state.progress, sel);
   if (!refs.length) return;
   const byPaper = new Map();
   for (const r of refs) {
@@ -206,7 +321,7 @@ async function startMistakeDrill() {
   state.activePaper = {
     id: "DRILL-REVIEW",
     year: "Mixed",
-    branch: "Mistakes & Bookmarks",
+    branch: getDrillLabel(sel),
     session: "",
     questions: drillQuestions,
   };
@@ -442,11 +557,12 @@ function render() {
         state.timerMinutes = mins;
       },
       promptCustomTimer,
+      promptDrillPicker,
       startPaper,
       startMistakeDrill,
       render,
       getNextRecommendedPaper,
-      getBookmarkedAndMistakeRefs,
+      getDrillCounts: () => getDrillCounts(state.progress),
     });
   } else {
     renderExamOrReview(appEl, state, {
