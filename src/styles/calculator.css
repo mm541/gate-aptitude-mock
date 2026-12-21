@@ -6,9 +6,9 @@
 
 .calc-modal {
   position: fixed;
-  top: 62px;
-  right: 18px;
-  width: 556px;
+  top: 70px;
+  right: 20px;
+  width: 628px;
   max-width: calc(100vw - 16px);
   background: var(--lg-top-sheen), var(--lg-surface);
   color: var(--lg-text);
@@ -48,8 +48,8 @@
 .calc-sheet-grabber { display: none; }
 
 .calc-header {
-  height: 44px;
-  padding: 0 14px;
+  height: 50px;
+  padding: 0 16px;
   border-bottom: 1px solid var(--lg-hairline);
   display: flex;
   justify-content: space-between;
@@ -64,7 +64,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: -0.015em;
   color: var(--lg-text);
@@ -165,7 +165,7 @@
   outline: none;
   color: var(--lg-text);
   font-family: var(--font-mono);
-  font-size: 27px;
+  font-size: 31px;
   font-weight: 600;
   letter-spacing: -0.02em;
   text-align: right;
@@ -241,10 +241,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 3px 10px;
+  padding: 4px 12px;
   border-radius: 999px;
   cursor: pointer;
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--lg-muted);
   transition: color 0.16s ease, background 0.16s ease;
@@ -269,9 +269,9 @@
   border: 0;
   background: transparent;
   color: var(--lg-muted);
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 600;
-  padding: 3px 10px;
+  padding: 4px 12px;
   border-radius: 999px;
   cursor: pointer;
 }
@@ -343,20 +343,20 @@
 .calc-std-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  grid-template-rows: repeat(6, 37px);
-  gap: 5px;
+  grid-template-rows: repeat(6, 43px);
+  gap: 6px;
 }
 
 .ckey {
   appearance: none;
   border: 0;
-  height: 37px;
-  padding: 0 2px;
-  border-radius: 11px;
+  height: 43px;
+  padding: 0 3px;
+  border-radius: 12px;
   background: var(--lg-control);
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-chip-text);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
   display: inline-flex;
@@ -371,18 +371,18 @@
 .ckey.sci {
   background: var(--lg-card);
   box-shadow: var(--lg-card-shadow);
-  font-size: 11.5px;
+  font-size: 12.5px;
 }
 
 .ckey.num {
   color: var(--lg-text);
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
 }
 
-.ckey.mem { color: var(--lg-muted); font-size: 11px; }
+.ckey.mem { color: var(--lg-muted); font-size: 12px; }
 .ckey.const { color: var(--lg-warn); }
 .ckey.paren { font-family: var(--font-mono); color: var(--lg-text); }
 
@@ -390,7 +390,7 @@
   background: var(--lg-primary-bg);
   color: var(--lg-primary-fg);
   box-shadow: var(--lg-primary-shadow);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 600;
 }
 

@@ -8,7 +8,7 @@
   width: 100%;
   flex: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 304px;
+  grid-template-columns: minmax(0, 1fr) 338px;
   min-height: calc(100dvh - var(--topbar-h) - 2px);
   background: transparent;
 }
@@ -69,7 +69,7 @@
 
 .q-number-title {
   font-weight: 700;
-  font-size: 14.5px;
+  font-size: 16.5px;
   color: var(--lg-text);
   letter-spacing: -0.02em;
 }
@@ -77,11 +77,11 @@
 .q-time-chip {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 11px;
+  font-size: 12.5px;
   color: var(--lg-muted);
   background: var(--lg-well);
   box-shadow: var(--lg-well-shadow);
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: 999px;
 }
 
@@ -90,15 +90,15 @@
   border: 0;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   background: var(--lg-control);
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-chip-text);
   border-radius: 999px;
-  padding: 0 11px;
-  height: 30px;
+  padding: 0 13px;
+  height: 35px;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   transition: background 0.16s ease, color 0.16s ease;
 }
@@ -136,10 +136,10 @@
 }
 
 .q-text {
-  font-size: 16px;
-  line-height: 1.72;
+  font-size: 18px;
+  line-height: 1.7;
   color: var(--lg-text);
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   overflow-wrap: anywhere;
 }
 
@@ -270,16 +270,17 @@
   border: 0;
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  gap: 14px;
   text-align: left;
   width: 100%;
-  padding: 13px 15px;
-  border-radius: 16px;
+  padding: 15px 18px;
+  border-radius: 17px;
   background: var(--lg-control);
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-text);
   cursor: pointer;
-  min-height: 50px;
+  font-size: 15.5px;
+  min-height: 56px;
   transition: background 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
 }
 
@@ -311,15 +312,15 @@
 .opt-btn.wrong { background: var(--lg-err-soft); box-shadow: inset 0 0 0 1px var(--lg-err-border); }
 
 .opt-letter {
-  width: 26px;
-  height: 26px;
-  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
   background: var(--lg-well);
   box-shadow: var(--lg-well-shadow);
   color: var(--lg-chip-text);
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 13.5px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -481,17 +482,17 @@
   background: var(--lg-control);
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-text);
-  border-radius: 15px;
-  padding: 7px 12px;
-  min-width: 84px;
-  min-height: 54px;
+  border-radius: 16px;
+  padding: 8px 14px;
+  min-width: 96px;
+  min-height: 58px;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 3px;
   font: inherit;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: -0.01em;
   cursor: pointer;
@@ -546,14 +547,14 @@
 }
 
 .shortcut-bar {
-  padding: 6px clamp(14px, 3vw, 28px);
+  padding: 8px clamp(14px, 3vw, 28px);
   border-top: 1px solid var(--lg-hairline);
   background: var(--lg-canvas);
-  font-size: 11px;
+  font-size: 12.5px;
   color: var(--lg-muted);
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
 }
 
 @media (max-width: 780px) { .shortcut-bar { display: none; } }
@@ -561,8 +562,8 @@
 .kbd {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 10px;
-  padding: 1px 5px;
+  font-size: 11px;
+  padding: 1.5px 6px;
   border-radius: 5px;
   background: var(--lg-well);
   box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
@@ -730,15 +731,15 @@
 .pal-btn {
   appearance: none;
   border: 0;
-  height: 38px;
-  border-radius: 11px;
+  height: 44px;
+  border-radius: 12px;
   background: var(--lg-control);
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-chip-text);
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-  font-size: 12.5px;
+  font-size: 14px;
   cursor: pointer;
   position: relative;
   transition: background 0.16s ease, transform 0.12s ease;
@@ -785,8 +786,8 @@
 .legend {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  font-size: 12px;
+  gap: 9px;
+  font-size: 13.5px;
   color: var(--lg-chip-text);
   padding: 12px 13px;
   border-radius: 18px;
@@ -809,15 +810,15 @@
 
 .palette-meta-footer {
   margin-top: auto;
-  padding: 10px 12px;
-  border-radius: 14px;
+  padding: 11px 13px;
+  border-radius: 15px;
   background: var(--lg-well);
   box-shadow: var(--lg-well-shadow);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 11.5px;
+  font-size: 12.5px;
   color: var(--lg-muted);
 }
 

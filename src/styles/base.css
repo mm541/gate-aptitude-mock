@@ -54,9 +54,9 @@
   --lg-shadow-drawer: 0 34px 90px rgba(0, 0, 0, 0.72), 0 10px 28px rgba(0, 0, 0, 0.42);
   --lg-backdrop: rgba(8, 9, 12, 0.62);
 
-  /* Layout & Typography */
-  --topbar-h: 52px;
-  --sidebar-w: 262px;
+  /* Layout & Typography — Desktop-comfortable 100% zoom scale */
+  --topbar-h: 60px;
+  --sidebar-w: 298px;
   --ease-spring: cubic-bezier(0.22, 1.12, 0.36, 1);
   --ease-sheet: cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
@@ -193,13 +193,13 @@ a:focus-visible,
 .kicker {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  font-size: 10.5px;
+  gap: 6px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--lg-muted);
   text-transform: uppercase;
   letter-spacing: 0.065em;
-  opacity: 0.82;
+  opacity: 0.84;
   line-height: 1.2;
 }
 
@@ -326,9 +326,9 @@ a:focus-visible,
 .brand-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 16.5px;
   letter-spacing: -0.022em;
   white-space: nowrap;
   color: var(--lg-text);
@@ -336,16 +336,16 @@ a:focus-visible,
 
 /* Exact gpt-brand-badge emblem */
 .brand-mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-mono);
   font-weight: 700;
-  font-size: 11px;
+  font-size: 12.5px;
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 3px 10px rgba(0, 0, 0, 0.30);
   color: var(--lg-text);
@@ -362,28 +362,28 @@ a:focus-visible,
   gap: 6px;
   background: var(--lg-well);
   box-shadow: inset 0 0 0 0.5px var(--lg-hairline);
-  padding: 4px 10px;
+  padding: 5px 12px;
   border-radius: 999px;
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--lg-muted);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 220px;
+  max-width: 260px;
 }
 
 .toolbar-search {
   width: 100%;
-  max-width: 380px;
+  max-width: 440px;
 }
 
 .toolbar-search .field-input {
   width: 100%;
-  height: 34px;
+  height: 39px;
   border-radius: 999px;
-  font-size: 13px;
-  padding-right: 34px;
+  font-size: 14px;
+  padding-right: 36px;
 }
 
 /* Remove ugly native browser search clear & number spinners */
@@ -461,16 +461,16 @@ input[type="number"]::-webkit-inner-spin-button {
 .timer-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   background: var(--lg-well);
   box-shadow: var(--lg-well-shadow);
-  padding: 0 11px;
-  height: 32px;
+  padding: 0 13px;
+  height: 36px;
   border-radius: 999px;
 }
 
 .timer-label {
-  font-size: 9.5px;
+  font-size: 10.5px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--lg-muted);
@@ -481,7 +481,7 @@ input[type="number"]::-webkit-inner-spin-button {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-  font-size: 13px;
+  font-size: 14.5px;
   color: var(--lg-text);
 }
 
@@ -499,19 +499,21 @@ input[type="number"]::-webkit-inner-spin-button {
 
 @media (max-width: 640px) {
   .topbar-inner {
-    height: 50px;
+    height: 52px;
     padding: 0 10px;
     gap: 6px;
   }
+  .brand-wrap { font-size: 15.5px; }
+  .brand-mark { width: 31px; height: 31px; font-size: 11.5px; }
   .hide-xs { display: none !important; }
   .topbar-center { display: none; }
   .topbar-left { gap: 6px; }
   .topbar-right { gap: 5px; }
   .paper-pill { display: none; }
-  .timer-wrap { height: 31px; padding: 0 9px; }
-  .timer-badge { font-size: 12.5px; }
-  .btn-sm { padding: 0 10px; font-size: 12px; }
-  .btn-icon { width: 31px; height: 31px; }
+  .timer-wrap { height: 32px; padding: 0 10px; }
+  .timer-badge { font-size: 13px; }
+  .btn-sm { padding: 0 11px; font-size: 12.5px; height: 33px; }
+  .btn-icon { width: 32px; height: 32px; }
 }
 
 /* ==========================================================================
@@ -524,16 +526,16 @@ input[type="number"]::-webkit-inner-spin-button {
   box-shadow: var(--lg-control-shadow);
   color: var(--lg-text);
   border-radius: 999px;
-  height: 36px;
-  padding: 0 14px;
+  height: 41px;
+  padding: 0 16px;
   font: inherit;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: -0.01em;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease, color 0.16s ease;
@@ -596,20 +598,20 @@ input[type="number"]::-webkit-inner-spin-button {
 }
 
 .btn-sm {
-  height: 32px;
-  padding: 0 12px;
-  font-size: 12px;
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
 }
 
 .btn-lg {
-  height: 44px;
-  padding: 0 18px;
-  font-size: 14px;
+  height: 48px;
+  padding: 0 20px;
+  font-size: 15px;
 }
 
 .btn-icon {
-  width: 32px;
-  height: 32px;
+  width: 36px;
+  height: 36px;
   padding: 0;
   border-radius: 999px;
   background: var(--lg-well);
@@ -735,9 +737,9 @@ input[type="number"]::-webkit-inner-spin-button {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 2.5px 8px;
+  padding: 3px 9px;
   border-radius: 999px;
   white-space: nowrap;
 }
@@ -925,13 +927,13 @@ button:active .switch-pill.on .switch-thumb,
 .dialog-card {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 488px;
   max-height: 86dvh;
   overflow-y: auto;
   background: var(--lg-top-sheen), var(--lg-surface);
   color: var(--lg-text);
   border-radius: 26px;
-  padding: 20px 18px 18px;
+  padding: 24px 22px 20px;
   box-shadow: var(--lg-shadow-drawer);
   transform: translateY(0) scale(1);
   transition: transform 0.22s var(--ease-sheet), opacity 0.18s ease;
@@ -975,17 +977,17 @@ button:active .switch-pill.on .switch-thumb,
 }
 
 .dialog-title {
-  margin: 0 0 6px;
-  font-size: 16.5px;
+  margin: 0 0 7px;
+  font-size: 18.5px;
   font-weight: 700;
   letter-spacing: -0.022em;
 }
 
 .dialog-body {
-  font-size: 13.5px;
+  font-size: 14.5px;
   color: var(--lg-muted);
-  margin-bottom: 16px;
-  line-height: 1.5;
+  margin-bottom: 18px;
+  line-height: 1.52;
 }
 
 .dialog-summary-grid {
