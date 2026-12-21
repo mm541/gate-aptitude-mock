@@ -205,8 +205,6 @@
   background: transparent;
   padding: 20px clamp(16px, 2.4vw, 28px) calc(40px + env(safe-area-inset-bottom));
   width: 100%;
-  max-width: 1280px;
-  margin: 0 auto;
   min-width: 0;
   display: flex;
   flex-direction: column;

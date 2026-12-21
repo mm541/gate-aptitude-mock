@@ -113,8 +113,6 @@
   padding: 16px clamp(14px, 3vw, 28px) 18px;
   position: relative;
   width: 100%;
-  max-width: 1120px;
-  margin: 0 auto;
 }
 
 .q-body.q-enter-next { animation: slideNext 0.22s var(--ease-sheet); }
