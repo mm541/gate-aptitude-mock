@@ -24,6 +24,10 @@ import { renderExamOrReview } from "./views/exam.js";
 const state = {
   catalog: [],
   paperCache: new Map(),
+  paperInflight: new Map(),
+  drillLoadToken: 0,
+  isLoadingPaper: false,
+  isLoadingDrill: false,
   progress: loadProgress(),
   theme: loadTheme(),
   darkPaper: loadDarkPaper(),
@@ -84,11 +88,79 @@ async function fetchPaper(entry) {
   if (state.paperCache.has(entry.id)) {
     return state.paperCache.get(entry.id);
   }
-  const res = await fetch(`./data/${entry.file}`);
-  if (!res.ok) throw new Error(`Failed to load ${entry.file}`);
-  const data = await res.json();
-  state.paperCache.set(entry.id, data);
-  return data;
+  if (state.paperInflight.has(entry.id)) {
+    return state.paperInflight.get(entry.id);
+  }
+  const req = fetch(`./data/${entry.file}`)
+    .then((res) => {
+      if (!res.ok) throw new Error(`Failed to load ${entry.file}`);
+      return res.json();
+    })
+    .then((data) => {
+      state.paperCache.set(entry.id, data);
+      return data;
+    })
+    .finally(() => {
+      state.paperInflight.delete(entry.id);
+    });
+  state.paperInflight.set(entry.id, req);
+  return req;
+}
+
+function getEntriesForRefs(refs) {
+  const seen = new Set();
+  const entries = [];
+  for (const r of refs) {
+    if (seen.has(r.paperId)) continue;
+    seen.add(r.paperId);
+    const entry = state.catalog.find((p) => p.id === r.paperId);
+    if (entry) entries.push(entry);
+  }
+  return entries;
+}
+
+async function fetchPapersParallel(entries, { onProgress = null, concurrency = 6 } = {}) {
+  const unique = [];
+  const seen = new Set();
+  for (const e of entries) {
+    if (!e || seen.has(e.id)) continue;
+    seen.add(e.id);
+    unique.push(e);
+  }
+  const papersMap = new Map();
+  const missing = [];
+  for (const entry of unique) {
+    if (state.paperCache.has(entry.id)) {
+      papersMap.set(entry.id, state.paperCache.get(entry.id));
+    } else {
+      missing.push(entry);
+    }
+  }
+  const total = unique.length;
+  let done = papersMap.size;
+  let failed = 0;
+  if (onProgress) onProgress(done, total);
+  if (!missing.length) return { papersMap, failed };
+
+  let cursor = 0;
+  const workerCount = Math.min(concurrency, missing.length);
+  const workers = Array.from({ length: workerCount }, async () => {
+    while (cursor < missing.length) {
+      const idx = cursor++;
+      const entry = missing[idx];
+      try {
+        const paper = await fetchPaper(entry);
+        papersMap.set(entry.id, paper);
+      } catch {
+        failed += 1;
+      } finally {
+        done += 1;
+        if (onProgress) onProgress(done, total);
+      }
+    }
+  });
+  await Promise.all(workers);
+  return { papersMap, failed };
 }
 
 function getNextRecommendedPaper(excludeId = null) {
@@ -151,6 +223,49 @@ function promptDrillPicker() {
     },
   ];
 
+  const allDrillRefs = collectDrillRefs(state.progress, {
+    wrong: true,
+    unattempted: true,
+    bookmarked: true,
+  });
+  // Quietly warm the cache in parallel while the user reviews drill options
+  const warmEntries = getEntriesForRefs(allDrillRefs);
+  if (warmEntries.some((e) => !state.paperCache.has(e.id))) {
+    fetchPapersParallel(warmEntries, { concurrency: 6 });
+  }
+
+  let isStarting = false;
+  let totalEl = null;
+  let startBtn = null;
+  let progressWrap = null;
+  let progressLabel = null;
+  let progressCount = null;
+  let progressFill = null;
+
+  const setPickerLoading = (loading, done = 0, total = 0) => {
+    isStarting = loading;
+    const card = modals.getDialogCard();
+    card.querySelectorAll("[data-drill-key]").forEach((btn) => {
+      const k = btn.dataset.drillKey;
+      btn.disabled = loading || counts[k] === 0;
+    });
+    if (progressWrap) progressWrap.classList.toggle("visible", loading);
+    if (loading) {
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+      if (progressLabel) progressLabel.textContent = done >= total && total > 0 ? "Building drill…" : "Loading papers…";
+      if (progressCount) progressCount.textContent = `${done} / ${total}`;
+      if (progressFill) progressFill.style.width = `${pct}%`;
+      if (startBtn) {
+        startBtn.disabled = true;
+        startBtn.classList.add("is-loading");
+        startBtn.innerHTML = `<span class="btn-spinner" aria-hidden="true"></span><span>Loading ${done}/${total}</span>`;
+      }
+    } else if (startBtn) {
+      startBtn.classList.remove("is-loading");
+      syncPicker();
+    }
+  };
+
   modals.showDialog({
     title: "Customize Revision Drill",
     bodyHtml: `
@@ -176,31 +291,85 @@ function promptDrillPicker() {
         <span>Unique questions selected</span>
         <strong id="drill-total-count" class="mono">0</strong>
       </div>
+      <div id="drill-progress-wrap" class="drill-progress-wrap" aria-live="polite">
+        <div class="drill-progress-inner">
+          <div class="drill-progress-meta">
+            <span id="drill-progress-label">Loading papers…</span>
+            <span id="drill-progress-count" class="mono">0 / 0</span>
+          </div>
+          <div class="drill-progress-track">
+            <div id="drill-progress-fill" class="drill-progress-fill"></div>
+          </div>
+        </div>
+      </div>
     `,
+    onDismiss: () => {
+      state.drillLoadToken += 1;
+    },
     actions: [
-      { label: "Cancel", onClick: modals.closeDialog },
+      {
+        label: "Cancel",
+        onClick: () => {
+          state.drillLoadToken += 1;
+          modals.closeDialog({ silent: true });
+        },
+      },
       {
         label: "Start Drill",
         cls: "btn-primary",
-        onClick: () => {
+        onClick: async () => {
+          if (isStarting) return;
           const picked = collectDrillRefs(state.progress, sel);
           if (!picked.length) return;
           state.drillSelection = { ...sel };
-          modals.closeDialog();
-          startMistakeDrill(sel);
+          const entries = getEntriesForRefs(picked);
+          const uncachedCount = entries.filter((e) => !state.paperCache.has(e.id)).length;
+          if (uncachedCount === 0) {
+            state.drillLoadToken += 1;
+            modals.closeDialog({ silent: true });
+            launchDrillWithCache(sel, picked);
+            return;
+          }
+          const myToken = ++state.drillLoadToken;
+          setPickerLoading(true, entries.length - uncachedCount, entries.length);
+          const { papersMap, failed } = await fetchPapersParallel(entries, {
+            concurrency: 6,
+            onProgress: (done, total) => {
+              if (myToken !== state.drillLoadToken) return;
+              setPickerLoading(true, done, total);
+            },
+          });
+          if (myToken !== state.drillLoadToken) return;
+          const questions = buildDrillQuestions(picked, papersMap);
+          if (!questions.length) {
+            setPickerLoading(false);
+            modals.showToast(
+              failed > 0 ? "Could not load drill papers. Check your connection." : "No drill questions found."
+            );
+            return;
+          }
+          if (failed > 0) {
+            modals.showToast(`Loaded drill (${failed} paper${failed === 1 ? "" : "s"} skipped)`);
+          }
+          modals.closeDialog({ silent: true });
+          enterDrillSession(sel, questions);
         },
       },
     ],
   });
 
   const card = modals.getDialogCard();
-  const totalEl = card.querySelector("#drill-total-count");
-  const startBtn = card.querySelector('[data-dlg-act="1"]');
+  totalEl = card.querySelector("#drill-total-count");
+  startBtn = card.querySelector('[data-dlg-act="1"]');
+  progressWrap = card.querySelector("#drill-progress-wrap");
+  progressLabel = card.querySelector("#drill-progress-label");
+  progressCount = card.querySelector("#drill-progress-count");
+  progressFill = card.querySelector("#drill-progress-fill");
 
   const syncPicker = () => {
     const pickedCount = collectDrillRefs(state.progress, sel).length;
     if (totalEl) totalEl.textContent = String(pickedCount);
-    if (startBtn) {
+    if (startBtn && !isStarting) {
       startBtn.disabled = pickedCount === 0;
       startBtn.textContent = pickedCount > 0 ? `Start Drill (${pickedCount})` : "Start Drill";
     }
@@ -215,6 +384,7 @@ function promptDrillPicker() {
 
   card.querySelectorAll("[data-drill-key]").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (isStarting) return;
       const k = btn.dataset.drillKey;
       if (counts[k] === 0) return;
       sel[k] = !sel[k];
@@ -263,7 +433,24 @@ function startTimer() {
 }
 
 async function startPaper(entry, mode = "exam") {
-  const paper = await fetchPaper(entry);
+  if (state.isLoadingPaper) return;
+  let paper = state.paperCache.get(entry.id) || null;
+  if (!paper) {
+    state.isLoadingPaper = true;
+    const hintTimer = setTimeout(() => {
+      modals?.showToast(`Loading ${entry.id}…`);
+    }, 160);
+    try {
+      paper = await fetchPaper(entry);
+    } catch {
+      clearTimeout(hintTimer);
+      state.isLoadingPaper = false;
+      modals?.showToast(`Failed to load ${entry.id}. Check your connection.`);
+      return;
+    }
+    clearTimeout(hintTimer);
+    state.isLoadingPaper = false;
+  }
   state.activePaper = paper;
   state.isMistakeDrill = false;
   state.currentIdx = 0;
@@ -292,39 +479,28 @@ async function startPaper(entry, mode = "exam") {
   startTimer();
 }
 
-async function startMistakeDrill(selection = state.drillSelection) {
-  const sel = {
-    wrong: Boolean(selection?.wrong),
-    unattempted: Boolean(selection?.unattempted),
-    bookmarked: Boolean(selection?.bookmarked),
-  };
-  const refs = collectDrillRefs(state.progress, sel);
-  if (!refs.length) return;
-  const byPaper = new Map();
-  for (const r of refs) {
-    if (!byPaper.has(r.paperId)) byPaper.set(r.paperId, []);
-    byPaper.get(r.paperId).push(r.qno);
-  }
+function buildDrillQuestions(refs, papersMap = state.paperCache) {
   const drillQuestions = [];
-  for (const [paperId, qnos] of byPaper.entries()) {
-    const entry = state.catalog.find((p) => p.id === paperId);
-    if (!entry) continue;
-    const paper = await fetchPaper(entry);
-    for (const qno of qnos) {
-      const q = paper.questions.find((item) => item.qno === qno);
-      if (q) {
-        drillQuestions.push({
-          ...q,
-          origPaperId: paper.id,
-          origQno: q.qno,
-          origYear: paper.year,
-          origBranch: paper.branch,
-          origSource: paper.source,
-          qno: drillQuestions.length + 1,
-        });
-      }
+  for (const r of refs) {
+    const paper = papersMap.get(r.paperId);
+    if (!paper) continue;
+    const q = paper.questions.find((item) => item.qno === r.qno);
+    if (q) {
+      drillQuestions.push({
+        ...q,
+        origPaperId: paper.id,
+        origQno: q.qno,
+        origYear: paper.year,
+        origBranch: paper.branch,
+        origSource: paper.source,
+        qno: drillQuestions.length + 1,
+      });
     }
   }
+  return drillQuestions;
+}
+
+function enterDrillSession(sel, drillQuestions) {
   if (!drillQuestions.length) return;
   state.activePaper = {
     id: "DRILL-REVIEW",
@@ -346,6 +522,47 @@ async function startMistakeDrill(selection = state.drillSelection) {
   state.view = "exam";
   render();
   startTimer();
+}
+
+function launchDrillWithCache(sel, refs) {
+  const drillQuestions = buildDrillQuestions(refs, state.paperCache);
+  if (!drillQuestions.length) return;
+  enterDrillSession(sel, drillQuestions);
+}
+
+async function startMistakeDrill(selection = state.drillSelection) {
+  if (state.isLoadingDrill) return;
+  const sel = {
+    wrong: Boolean(selection?.wrong),
+    unattempted: Boolean(selection?.unattempted),
+    bookmarked: Boolean(selection?.bookmarked),
+  };
+  const refs = collectDrillRefs(state.progress, sel);
+  if (!refs.length) return;
+  const entries = getEntriesForRefs(refs);
+  const uncachedCount = entries.filter((e) => !state.paperCache.has(e.id)).length;
+  if (uncachedCount === 0) {
+    launchDrillWithCache(sel, refs);
+    return;
+  }
+  state.isLoadingDrill = true;
+  const hintTimer = setTimeout(() => {
+    modals?.showToast(`Loading ${uncachedCount} drill paper${uncachedCount === 1 ? "" : "s"}…`);
+  }, 140);
+  const { papersMap, failed } = await fetchPapersParallel(entries, { concurrency: 6 });
+  clearTimeout(hintTimer);
+  state.isLoadingDrill = false;
+  const drillQuestions = buildDrillQuestions(refs, papersMap);
+  if (!drillQuestions.length) {
+    modals?.showToast(
+      failed > 0 ? "Could not load drill papers. Check your connection." : "No drill questions found."
+    );
+    return;
+  }
+  if (failed > 0) {
+    modals?.showToast(`Loaded drill (${failed} paper${failed === 1 ? "" : "s"} skipped)`);
+  }
+  enterDrillSession(sel, drillQuestions);
 }
 
 function finalizeSubmit() {

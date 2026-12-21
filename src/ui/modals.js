@@ -13,6 +13,7 @@ export function initModals() {
   const dialogCard = document.getElementById("dialog-card");
   const toastRack = document.getElementById("toast-rack");
   let onZoomPaperToggle = null;
+  let onDialogDismiss = null;
   let dialogClearTimer = null;
 
   function showToast(message) {
@@ -51,7 +52,9 @@ export function initModals() {
     zoomModal.classList.remove("hidden");
   }
 
-  function closeDialog() {
+  function closeDialog({ silent = false } = {}) {
+    const dismissCb = onDialogDismiss;
+    onDialogDismiss = null;
     dialogOverlay.classList.add("hidden");
     clearTimeout(dialogClearTimer);
     dialogClearTimer = setTimeout(() => {
@@ -59,10 +62,12 @@ export function initModals() {
         dialogCard.innerHTML = "";
       }
     }, 220);
+    if (!silent && typeof dismissCb === "function") dismissCb();
   }
 
-  function showDialog({ title, bodyHtml, actions }) {
+  function showDialog({ title, bodyHtml, actions, onDismiss = null }) {
     clearTimeout(dialogClearTimer);
+    onDialogDismiss = typeof onDismiss === "function" ? onDismiss : null;
     dialogCard.innerHTML = `
       <div class="dialog-grabber" aria-hidden="true"></div>
       <h3 class="dialog-title">${title}</h3>
@@ -81,7 +86,7 @@ export function initModals() {
       handleSelector: ".dialog-grabber, .dialog-title",
       maxWidth: 640,
       threshold: 64,
-      onDismiss: closeDialog,
+      onDismiss: () => closeDialog(),
     });
     dialogCard.querySelectorAll("[data-dlg-act]").forEach((btn) => {
       const act = actions[Number(btn.dataset.dlgAct)];
