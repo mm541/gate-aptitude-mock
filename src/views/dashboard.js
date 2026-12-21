@@ -125,7 +125,7 @@ export function renderDashboard(appEl, state, actions) {
     <header class="topbar">
       <div class="topbar-inner">
         <div class="topbar-left">
-          <button id="btn-sidebar-toggle" class="btn btn-ghost btn-icon mobile-only-inline" type="button" aria-label="Open sidebar and filters">
+          <button id="btn-sidebar-toggle" class="btn btn-ghost btn-icon ${state.sidebarCollapsed ? "is-collapsed" : ""}" type="button" title="Toggle sidebar" aria-label="Toggle sidebar and filters" aria-expanded="${!state.sidebarCollapsed}">
             ${sidebarIconSvg()}
           </button>
           <span class="brand-wrap">
@@ -158,7 +158,7 @@ export function renderDashboard(appEl, state, actions) {
       <div class="hud-progress"><div class="hud-progress-fill" style="width:${pctDone}%"></div></div>
     </header>
 
-    <div class="os-shell">
+    <div class="os-shell ${state.sidebarCollapsed ? "sidebar-collapsed" : ""}">
       <div id="os-sidebar-backdrop" class="os-sidebar-backdrop ${state.mobileSidebarOpen ? "open" : ""}"></div>
       <aside class="os-sidebar rim-box ${state.mobileSidebarOpen ? "open" : ""}" aria-label="Library navigation and controls">
         <div class="os-sheet-grabber" aria-hidden="true"></div>
@@ -495,7 +495,21 @@ export function renderDashboard(appEl, state, actions) {
     });
   }
 
-  appEl.querySelector("#btn-sidebar-toggle")?.addEventListener("click", () => {
+  appEl.querySelector("#btn-sidebar-toggle")?.addEventListener("click", (e) => {
+    if (window.innerWidth > 900) {
+      closeGlassPicker();
+      state.sidebarCollapsed = !state.sidebarCollapsed;
+      try {
+        localStorage.setItem("gate_ga_sidebar_collapsed_v1", state.sidebarCollapsed ? "1" : "0");
+      } catch {
+        // ignore
+      }
+      const shellEl = appEl.querySelector(".os-shell");
+      shellEl?.classList.toggle("sidebar-collapsed", state.sidebarCollapsed);
+      e.currentTarget.classList.toggle("is-collapsed", state.sidebarCollapsed);
+      e.currentTarget.setAttribute("aria-expanded", String(!state.sidebarCollapsed));
+      return;
+    }
     state.mobileSidebarOpen = !state.mobileSidebarOpen;
     actions.render();
   });

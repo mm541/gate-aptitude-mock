@@ -27,6 +27,13 @@ const state = {
   progress: loadProgress(),
   theme: loadTheme(),
   darkPaper: loadDarkPaper(),
+  sidebarCollapsed: (() => {
+    try {
+      return localStorage.getItem("gate_ga_sidebar_collapsed_v1") === "1";
+    } catch {
+      return false;
+    }
+  })(),
   mobilePaletteOpen: false,
   mobileSidebarOpen: false,
   view: "dashboard", // "dashboard" | "exam" | "review"
