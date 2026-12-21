@@ -77,14 +77,14 @@ export function renderDashboard(appEl, state, actions) {
             <span class="brand-mark">GA</span>
             <span>GATE Aptitude</span>
           </span>
-          <span class="paper-pill mono">${totalPapers} Sets · ${totalPapers * 10} Qs</span>
+          <span class="paper-pill mono hide-sm">${totalPapers} Sets · ${totalPapers * 10} Qs</span>
         </div>
         <div class="topbar-right">
-          <button id="btn-calc-dash" class="btn btn-sm" type="button">${calcIconSvg()} Calculator</button>
-          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
-          <button id="btn-export" class="btn btn-ghost-dark btn-sm" type="button" title="Export progress JSON">${downloadIconSvg()} Export</button>
-          <label class="btn btn-ghost-dark btn-sm" style="margin:0;cursor:pointer;" title="Import progress JSON">
-            ${uploadIconSvg()} Import <input id="inp-import" type="file" accept="application/json" class="hidden" />
+          <button id="btn-calc-dash" class="btn btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calculator</span></button>
+          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          <button id="btn-export" class="btn btn-ghost-dark btn-sm" type="button" title="Export progress JSON" aria-label="Export progress JSON">${downloadIconSvg()} <span class="hide-xs">Export</span></button>
+          <label class="btn btn-ghost-dark btn-sm" style="margin:0;cursor:pointer;" title="Import progress JSON" aria-label="Import progress JSON">
+            ${uploadIconSvg()} <span class="hide-xs">Import</span> <input id="inp-import" type="file" accept="application/json" class="hidden" />
           </label>
         </div>
       </div>
@@ -117,7 +117,7 @@ export function renderDashboard(appEl, state, actions) {
           <div class="hero-actions">
             <div class="hero-timer-block">
               <div class="kicker">${timerIconSvg()} Mock Timer</div>
-              <div class="seg-track" role="group" aria-label="Mock timer duration">
+              <div class="seg-track timer-seg-track" role="group" aria-label="Mock timer duration">
                 ${[10, 15, 20, 30]
                   .map(
                     (m) =>
@@ -181,36 +181,38 @@ export function renderDashboard(appEl, state, actions) {
       </section>
 
       <div class="toolbar stagger-card" style="--stagger:5;">
-        <div class="seg-track" role="tablist" aria-label="Paper status filter">
+        <div class="seg-track status-seg-track" role="tablist" aria-label="Paper status filter">
           <button type="button" class="seg-btn ${state.filterStatus === "all" ? "active" : ""}" data-status="all">All (${totalPapers})</button>
           <button type="button" class="seg-btn ${state.filterStatus === "unsolved" ? "active" : ""}" data-status="unsolved">Unsolved (${totalPapers - solvedCount})</button>
           <button type="button" class="seg-btn ${state.filterStatus === "solved" ? "active" : ""}" data-status="solved">Solved (${solvedCount})</button>
         </div>
 
         <div class="filter-group">
-          <div class="field-input-wrap">
+          <div class="field-input-wrap search-wrap">
             <span class="field-input-icon">${searchIconSvg()}</span>
             <input id="inp-search" class="field-input with-icon search-input" type="search" value="${escapeHtml(state.searchQuery)}" placeholder="Search paper / branch…" />
           </div>
 
-          <div class="select-wrap">
-            <select id="sel-branch" class="field-select" aria-label="Filter by branch">
-              <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
-              ${branches
-                .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
-                .join("")}
-            </select>
-            <span class="select-chevron">${chevronUpDownIconSvg()}</span>
-          </div>
+          <div class="filter-select-row">
+            <div class="select-wrap">
+              <select id="sel-branch" class="field-select" aria-label="Filter by branch">
+                <option value="all" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+                ${branches
+                  .map((b) => `<option value="${b}" ${state.filterBranch === b ? "selected" : ""}>${b}</option>`)
+                  .join("")}
+              </select>
+              <span class="select-chevron">${chevronUpDownIconSvg()}</span>
+            </div>
 
-          <div class="select-wrap">
-            <select id="sel-year" class="field-select" aria-label="Filter by year">
-              <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
-              ${years
-                .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
-                .join("")}
-            </select>
-            <span class="select-chevron">${chevronUpDownIconSvg()}</span>
+            <div class="select-wrap">
+              <select id="sel-year" class="field-select" aria-label="Filter by year">
+                <option value="all" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+                ${years
+                  .map((y) => `<option value="${y}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`)
+                  .join("")}
+              </select>
+              <span class="select-chevron">${chevronUpDownIconSvg()}</span>
+            </div>
           </div>
         </div>
       </div>

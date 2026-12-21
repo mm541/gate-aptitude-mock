@@ -1,5 +1,5 @@
 /* ==========================================================================
-   GATE Scientific Calculator — Unified Matte Obsidian Material System
+   GATE Scientific Calculator — Zero-Blur Liquid Glass & Mobile Bottom Sheet
    ========================================================================== */
 
 .calc-modal {
@@ -8,7 +8,7 @@
   right: 20px;
   width: 560px;
   max-width: calc(100vw - 16px);
-  background: var(--card-bg);
+  background: var(--floating-glass);
   color: var(--text);
   border-radius: var(--radius-card);
   border: 1px solid var(--card-border);
@@ -35,7 +35,7 @@
   grid-template-columns: repeat(3, 2.5px);
   gap: 2.5px;
   margin-right: 0.15rem;
-  opacity: 0.48;
+  opacity: 0.5;
 }
 
 .calc-grip span {
@@ -46,7 +46,7 @@
 }
 
 .calc-header {
-  padding: 0.62rem 0.92rem;
+  padding: 0.64rem 0.92rem;
   border-bottom: 1px solid var(--divider);
   display: flex;
   justify-content: space-between;
@@ -83,12 +83,12 @@
   border-radius: 50%;
   color: var(--text-secondary);
   cursor: pointer;
-  width: 26px;
-  height: 26px;
+  width: 28px;
+  height: 28px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1;
   transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease);
 }
@@ -103,11 +103,11 @@
   padding: 0.8rem;
 }
 
-/* Recessed LCD Display Well */
+/* Recessed Liquid Glass LCD Display Well */
 .calc-lcd {
   background: var(--well-bg);
   border: 1px solid var(--well-border);
-  border-radius: 12px;
+  border-radius: 13px;
   padding: 0.6rem 0.78rem;
   margin-bottom: 0.62rem;
   box-shadow: var(--well-shadow);
@@ -177,8 +177,8 @@
   color: var(--text-secondary);
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 0.25rem 0.55rem;
-  border-radius: 7px;
+  padding: 0.28rem 0.58rem;
+  border-radius: 8px;
   cursor: pointer;
   white-space: nowrap;
   transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease);
@@ -198,7 +198,7 @@
 }
 
 .calc-nat-btn:hover:not(:disabled) {
-  border-color: rgba(110, 231, 183, 0.45);
+  border-color: rgba(110, 231, 183, 0.52);
 }
 
 .calc-copy-btn:disabled,
@@ -252,7 +252,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.18rem 0.56rem;
+  padding: 0.2rem 0.58rem;
   border-radius: 999px;
   border: 1px solid transparent;
   cursor: pointer;
@@ -283,7 +283,7 @@
   color: var(--muted);
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 0.18rem 0.58rem;
+  padding: 0.2rem 0.58rem;
   border-radius: 999px;
   cursor: pointer;
   transition: background var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
@@ -315,7 +315,7 @@
   box-shadow: var(--control-specular);
   color: var(--text-secondary);
   border-radius: 999px;
-  padding: 0.2rem 0.56rem;
+  padding: 0.22rem 0.58rem;
   font-size: 0.72rem;
   font-weight: 600;
   cursor: pointer;
@@ -348,24 +348,12 @@
   font-family: var(--font-mono);
 }
 
-/* Tactile Key Matrix */
+/* Liquid Glass Key Matrix */
 .calc-pad {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.58rem;
   align-items: stretch;
-}
-
-@media (max-width: 580px) {
-  .calc-modal {
-    width: calc(100vw - 12px);
-    left: 6px !important;
-    right: auto;
-    top: 56px;
-  }
-  .calc-pad {
-    grid-template-columns: 1fr;
-  }
 }
 
 .calc-sci-grid,
@@ -376,13 +364,68 @@
   gap: 0.3rem;
 }
 
+/* Mobile Calculator: Scrollable Bottom Glass Sheet (Standard Keys First!) */
+@media (max-width: 620px) {
+  .calc-modal {
+    width: auto;
+    max-width: none;
+    left: 8px !important;
+    right: 8px !important;
+    top: auto !important;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    max-height: 82dvh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+  }
+  .calc-modal.hidden {
+    display: flex !important;
+    transform: translateY(18px) scale(0.97);
+  }
+  .calc-grip {
+    display: none;
+  }
+  .calc-header {
+    cursor: default;
+    flex-shrink: 0;
+  }
+  .calc-body {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 0.72rem;
+  }
+  .calc-pad {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+  .calc-std-grid {
+    order: -1;
+    grid-template-rows: repeat(6, 42px);
+    gap: 0.34rem;
+  }
+  .calc-sci-grid {
+    order: 1;
+    grid-template-rows: repeat(6, 38px);
+    gap: 0.3rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid var(--divider);
+  }
+  .calc-std-grid .ckey {
+    height: 42px;
+  }
+  .calc-sci-grid .ckey {
+    height: 38px;
+  }
+}
+
 .ckey {
   height: 36px;
   padding: 0 0.15rem;
-  border-radius: 8px;
+  border-radius: 9px;
   border: 1px solid var(--control-border);
   background: var(--control-bg);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.11), inset 0 -1px 0 rgba(0, 0, 0, 0.35), var(--control-shadow);
+  box-shadow: var(--control-specular), var(--control-shadow);
   color: var(--text-secondary);
   font-size: 0.75rem;
   font-weight: 600;
@@ -393,17 +436,13 @@
   transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 
-[data-theme="light"] .ckey {
-  box-shadow: var(--control-specular), var(--control-shadow);
-}
-
 .ckey.sci {
-  background: linear-gradient(180deg, #1d1f27 0%, #16181f 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.025) 100%);
   color: var(--text-secondary);
 }
 
 [data-theme="light"] .ckey.sci {
-  background: linear-gradient(180deg, #f3f5f8 0%, #eaedf2 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(226, 232, 240, 0.55) 100%);
 }
 
 .ckey:hover {
@@ -413,7 +452,7 @@
 }
 
 .ckey:active {
-  transform: translateY(0.5px) scale(0.98);
+  transform: translateY(0.5px) scale(0.96);
 }
 
 .ckey.span2 {
@@ -424,7 +463,7 @@
   color: var(--text);
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.94rem;
+  font-size: 0.96rem;
   font-weight: 700;
 }
 
@@ -446,7 +485,7 @@
   background: var(--primary-bg);
   border-color: var(--primary-border);
   color: var(--primary-text);
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 700;
 }
 
@@ -459,7 +498,7 @@
   background: var(--success-grad);
   border-color: var(--success-border);
   color: var(--success);
-  font-size: 1rem;
+  font-size: 1.02rem;
   font-weight: 700;
 }
 

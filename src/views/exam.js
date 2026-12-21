@@ -227,8 +227,8 @@ export function renderExamOrReview(appEl, state, actions) {
     <header class="topbar">
       <div class="topbar-inner">
         <div class="topbar-left">
-          <button id="btn-back" class="btn btn-sm" type="button">${arrowLeftIconSvg()} Papers</button>
-          <span class="paper-pill mono">${escapeHtml(paper.id)} · ${questions.length} Qs</span>
+          <button id="btn-back" class="btn btn-sm" type="button" aria-label="Back to Papers">${arrowLeftIconSvg()} <span class="hide-xs">Papers</span></button>
+          <span class="paper-pill mono">${escapeHtml(paper.id)} <span class="hide-sm">· ${questions.length} Qs</span></span>
         </div>
 
         <div class="topbar-center">
@@ -239,7 +239,7 @@ export function renderExamOrReview(appEl, state, actions) {
 
         <div class="topbar-right">
           <div id="exam-timer-wrap" class="timer-wrap ${!isReview && isTimed && state.timeLeftSec <= 60 ? "danger" : !isReview && isTimed && state.timeLeftSec <= 180 ? "warning" : ""}">
-            <span class="timer-label">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
+            <span class="timer-label hide-xs">${isReview ? "TIME" : isTimed ? "LEFT" : "ELAPSED"}</span>
             <span id="exam-timer" class="timer-badge">${timerText}</span>
           </div>
           <button id="btn-mobile-palette" class="btn btn-sm mobile-only-btn" type="button" aria-label="Toggle question palette">
@@ -247,11 +247,11 @@ export function renderExamOrReview(appEl, state, actions) {
           </button>
           ${
             !isReview
-              ? `<button id="btn-pause" class="btn btn-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
+              ? `<button id="btn-pause" class="btn btn-sm hide-sm" type="button">${state.paused ? `${playIconSvg()} Resume` : `${pauseIconSvg()} Pause`}</button>`
               : ""
           }
-          <button id="btn-calc" class="btn btn-sm" type="button">${calcIconSvg()} Calc</button>
-          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
+          <button id="btn-calc" class="btn btn-sm" type="button" aria-label="Calculator">${calcIconSvg()} <span class="hide-xs">Calc</span></button>
+          <button id="btn-theme" class="btn btn-sm btn-icon" type="button" title="Toggle light/dark theme" aria-label="Toggle light/dark theme">${themeIconSvg(state.theme)}</button>
           ${
             isReview
               ? `<button id="btn-retake" class="btn btn-primary btn-sm" type="button">Retake</button>`
