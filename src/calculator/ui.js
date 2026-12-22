@@ -1,22 +1,10 @@
 /**
  * Authentic GATE Virtual Scientific Calculator UI (floating, draggable, keyboard-friendly).
- * Supports both Standard (natural infix) and GATE (TCS iON postfix) input modes.
+ * Runs in TCS iON GATE postfix input mode to build real exam muscle memory.
  */
 
 import { formatCalcNumber, GateCalculatorEngine } from "./engine.js";
 import { attachSheetDrag } from "../ui/sheet-drag.js";
-
-const CALC_MODE_KEY = "gate_ga_calc_mode_v1";
-
-function loadCalcMode() {
-  try {
-    const saved = localStorage.getItem(CALC_MODE_KEY);
-    if (saved === "GATE" || saved === "STANDARD") return saved;
-  } catch {
-    // ignore
-  }
-  return "STANDARD";
-}
 
 export function initCalculator() {
   const modal = document.getElementById("calc-modal");
@@ -33,13 +21,13 @@ export function initCalculator() {
   });
 
   const engine = new GateCalculatorEngine();
-  engine.setInputMode(loadCalcMode());
+  engine.setInputMode("GATE");
   let showHelp = false;
 
   body.innerHTML = `
     <div class="calc-lcd">
       <div class="calc-lcd-top">
-        <span id="calc-status-meta" class="calc-status-meta">STANDARD · DEG</span>
+        <span id="calc-status-meta" class="calc-status-meta">GATE · DEG</span>
         <span id="calc-mem-badge" class="calc-mem-badge hidden">M</span>
         <div id="calc-tape" class="calc-tape" title="Expression"></div>
       </div>
@@ -57,10 +45,7 @@ export function initCalculator() {
           <label class="calc-radio active"><input type="radio" name="calc-angle" value="DEG" checked /> Deg</label>
           <label class="calc-radio"><input type="radio" name="calc-angle" value="RAD" /> Rad</label>
         </div>
-        <div class="calc-mode-toggle" role="group" aria-label="Calculator input mode">
-          <button type="button" class="calc-mode-btn" data-mode="STANDARD" title="Natural infix entry: sin(30), √(16), 2(3+4)">Standard</button>
-          <button type="button" class="calc-mode-btn" data-mode="GATE" title="TCS iON GATE postfix entry: 30 → sin, 16 → √x">GATE</button>
-        </div>
+        <span class="calc-mode-pill" title="Matches the official TCS iON GATE Virtual Calculator">Postfix</span>
       </div>
       <div class="calc-bar-right">
         <span id="calc-mem-val" class="calc-mem-val"></span>
@@ -70,8 +55,7 @@ export function initCalculator() {
 
     <div id="calc-help-wrap" class="calc-help-wrap" aria-hidden="true">
       <div id="calc-help-tip" class="calc-help-tip">
-        <div><strong>Standard mode (Infix):</strong> Type expressions naturally — e.g. <code>sin(30)</code>, <code>√(16)</code>, <code>2(3+4)</code>.</div>
-        <div style="margin-top:0.25rem;"><strong>GATE mode (TCS iON Postfix):</strong> Enter a number <em>first</em>, then press a unary key — e.g. <code>30 → sin</code> = <code>0.5</code>, <code>2 + 30 sin =</code> → <code>2.5</code>.</div>
+        <div><strong>GATE Postfix Entry (TCS iON):</strong> Enter the number <em>first</em>, then press the unary key — e.g. <code>30 → sin</code> = <code>0.5</code>, <code>2 + 30 sin =</code> → <code>2.5</code>.</div>
         <div style="margin-top:0.25rem;"><strong>Binary keys:</strong> <code>x logᵧx y</code> = log<sub>y</sub>(x), <code>x ʸ√x y</code> = x<sup>1/y</sup>, <code>Exp</code> = ×10<sup>n</sup>, <code>mod</code> = remainder. Keyboard input works when open.</div>
       </div>
     </div>
@@ -167,7 +151,29 @@ export function initCalculator() {
   const natBtn = body.querySelector("#calc-nat");
   const helpBtn = body.querySelector("#calc-help-btn");
   const helpWrap = body.querySelector("#calc-help-wrap");
-  const modeBtns = body.querySelectorAll(".calc-mode-btn");
+  const keyFlashTimers = new WeakMap();
+
+  function flashKeyEl(btn) {
+    if (!btn) return;
+    const prev = keyFlashTimers.get(btn);
+    if (prev) clearTimeout(prev);
+    btn.classList.remove("is-pressed");
+    // Restart tap animation smoothly on rapid repeats
+    void btn.offsetWidth;
+    btn.classList.add("is-pressed");
+    keyFlashTimers.set(
+      btn,
+      setTimeout(() => btn.classList.remove("is-pressed"), 125)
+    );
+  }
+
+  function flashKeyBySelector(act, val = null) {
+    const sel =
+      val !== null
+        ? `button[data-act="${act}"][data-val="${val}"]`
+        : `button[data-act="${act}"]`;
+    flashKeyEl(body.querySelector(sel));
+  }
 
   function getActiveNatInput() {
     const inp = document.getElementById("nat-input");
@@ -178,7 +184,7 @@ export function initCalculator() {
   function syncUi() {
     const st = engine.getState();
     if (statusMetaEl) {
-      statusMetaEl.textContent = `${st.inputMode} · ${st.angleMode}`;
+      statusMetaEl.textContent = `GATE · ${st.angleMode}`;
     }
     tapeEl.textContent = st.tape;
     dispEl.value = st.display;
@@ -192,9 +198,6 @@ export function initCalculator() {
       hintEl.textContent = "";
       hintEl.classList.add("hidden");
     }
-    modeBtns.forEach((b) => {
-      b.classList.toggle("active", b.dataset.mode === st.inputMode);
-    });
     body.querySelectorAll(".calc-radio").forEach((lbl) => {
       const inp = lbl.querySelector("input");
       lbl.classList.toggle("active", Boolean(inp?.checked));
@@ -212,20 +215,6 @@ export function initCalculator() {
         engine.setAngleMode(rad.value);
         syncUi();
       }
-    });
-  });
-
-  modeBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const mode = btn.dataset.mode;
-      engine.setInputMode(mode);
-      try {
-        localStorage.setItem(CALC_MODE_KEY, mode);
-      } catch {
-        // ignore
-      }
-      btn.blur();
-      syncUi();
     });
   });
 
@@ -268,6 +257,7 @@ export function initCalculator() {
   body.querySelector(".calc-pad").addEventListener("click", (e) => {
     const btn = e.target.closest("button[data-act]");
     if (!btn) return;
+    flashKeyEl(btn);
     const act = btn.dataset.act;
     const val = btn.dataset.val;
     if (act === "digit") engine.inputDigit(val);
@@ -303,42 +293,52 @@ export function initCalculator() {
     if (/^[0-9.]$/.test(e.key)) {
       e.preventDefault();
       engine.inputDigit(e.key);
+      flashKeyBySelector("digit", e.key);
       syncUi();
     } else if (["+", "-", "*", "/"].includes(e.key)) {
       e.preventDefault();
       engine.inputOperator(e.key);
+      flashKeyBySelector("op", e.key);
       syncUi();
     } else if (e.key === "^") {
       e.preventDefault();
       engine.inputOperator("^");
+      flashKeyBySelector("op", "^");
       syncUi();
     } else if (e.key === "%") {
       e.preventDefault();
       engine.applyUnary("pct");
+      flashKeyBySelector("unary", "pct");
       syncUi();
     } else if (e.key === "!") {
       e.preventDefault();
       engine.applyUnary("fact");
+      flashKeyBySelector("unary", "fact");
       syncUi();
     } else if (e.key === "(") {
       e.preventDefault();
       engine.inputOpenParen();
+      flashKeyBySelector("lparen");
       syncUi();
     } else if (e.key === ")") {
       e.preventDefault();
       engine.inputCloseParen();
+      flashKeyBySelector("rparen");
       syncUi();
     } else if (e.key === "Enter" || e.key === "=") {
       e.preventDefault();
       engine.evaluate();
+      flashKeyBySelector("eq");
       syncUi();
     } else if (e.key === "Backspace") {
       e.preventDefault();
       engine.backspace();
+      flashKeyBySelector("bs");
       syncUi();
     } else if (e.key === "Delete") {
       e.preventDefault();
       engine.clearAll();
+      flashKeyBySelector("c");
       syncUi();
     } else if (e.key === "Escape") {
       e.preventDefault();

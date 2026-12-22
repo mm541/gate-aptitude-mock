@@ -515,7 +515,7 @@ export class GatePostfixEngine {
     } catch (err) {
       this.error = err.message || "Error";
       if (isFreshZero && (this.error === "Domain Error" || this.error === "Divide by 0")) {
-        this.hint = "GATE mode is postfix: type the number first, then press the function (or switch to Standard mode).";
+        this.hint = "GATE mode is postfix: enter the number first, then press the function (e.g. 30 → sin).";
       }
     }
   }
