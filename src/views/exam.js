@@ -83,7 +83,7 @@ function renderQuestionInput(state, q, isReview, grade, useDarkPaper) {
   const letters = ["A", "B", "C", "D"];
   if (!hasRichOptions) {
     return `
-      <div class="kicker" style="margin-top:0.5rem;">Select Option</div>
+      <div class="kicker" style="margin-top:0.5rem;">${isReview ? "Answer Review" : "Select Option"}</div>
       <div class="options-grid-compact">
         ${letters
           .map((L) => {

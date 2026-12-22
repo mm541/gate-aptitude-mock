@@ -409,14 +409,16 @@
 .ckey.paren { font-family: var(--font-mono); color: var(--lg-text); }
 
 .ckey.op {
-  background: var(--lg-primary-bg);
-  color: var(--lg-primary-fg);
-  box-shadow: var(--lg-primary-shadow);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.085) 100%);
+  color: #FFFFFF;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), inset 0 0 0 0.5px rgba(255, 255, 255, 0.12), 0 3px 10px rgba(0, 0, 0, 0.26);
   font-size: 18px;
   font-weight: 600;
 }
 
-.ckey.op:hover { background: var(--lg-primary-hover); }
+.ckey.op:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.13) 100%);
+}
 
 [data-theme="light"] .ckey.op {
   background: linear-gradient(180deg, #E8EAF0 0%, #D9DCE5 100%);
@@ -435,7 +437,8 @@
   font-weight: 700;
 }
 
-.ckey.eq:hover { background: rgba(52, 211, 153, 0.20); }
+.ckey.eq:hover { background: rgba(52, 211, 153, 0.22); }
+[data-theme="light"] .ckey.eq:hover { background: rgba(22, 163, 74, 0.18); }
 
 .ckey.clr {
   background: var(--lg-err-soft);
@@ -444,7 +447,8 @@
   font-weight: 700;
 }
 
-.ckey.clr:hover { background: rgba(248, 113, 113, 0.20); }
+.ckey.clr:hover { background: rgba(248, 113, 113, 0.22); }
+[data-theme="light"] .ckey.clr:hover { background: rgba(220, 38, 38, 0.16); }
 
 /* Mobile Calculator: iOS Sheet (Standard Keys First!) */
 @media (max-width: 620px) {
