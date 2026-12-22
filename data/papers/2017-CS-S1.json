@@ -1,0 +1,194 @@
+{
+  "id": "2017-CS-S1",
+  "year": 2017,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-1",
+  "fingerprint": "ceafe613c98e84d0",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "After Rajendra Chola returned from his voyage to Indonesia, he ________ to visit the temple in Thanjavur.",
+      "options": [
+        "was wishing",
+        "is wishing",
+        "wished",
+        "had wished"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The sentence describes completed actions in the past (\"returned\"), so the matching simple past is \" wished \".\nAnswer: wished\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Research in the workplace reveals that people work for many reasons _______________ .",
+      "options": [
+        "money beside",
+        "beside money",
+        "money besides",
+        "besides money"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\" Besides \" means \"in addition to\": people work for many reasons besides money. \"Beside\" means \"next to\".\nAnswer: besides money\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Rahul, Murali, Srinivas and Arul are seated around a square table. Rahul is sitting to the left of Murali. Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each other?",
+      "options": [
+        "Rahul and Murali",
+        "Srinivas and Arul",
+        "Srinvas and Murali",
+        "Srinivas and Rahul"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Seat everyone facing the centre. Put Murali at one side; Rahul on Murali's left takes the next seat. Of the two remaining seats, Srinivas must be on Arul's right, which works only with Srinivas directly opposite Murali (and Arul opposite Rahul).\nAnswer: Srinivas and Murali\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Find the smallest number [latex]y[/latex] such that [latex]y \\times 162[/latex] is a perfect cube.",
+      "options": [
+        "24",
+        "27",
+        "32",
+        "36"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]162=2\\times3^4[/latex]. For a cube every exponent must be a multiple of 3: we need [latex]2^2\\times3^2=36[/latex].\n[latex]36\\times162=5832=18^3[/latex]\nAnswer: 36\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The probability that a k-digit number does NOT contain the digits 0, 5, or 9 is",
+      "options": [
+        "[latex]0.3^k[/latex]",
+        "[latex]0.6^k[/latex]",
+        "[latex]0.7^k[/latex]",
+        "[latex]0.9^k[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Each digit avoids 3 of the 10 digits, so it has a 7/10 chance. For k independent digits: [latex]0.7^k[/latex].\nAnswer: [latex]0.7^k[/latex]\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "\"The hold of the nationalist imagination on our colonial past is such that anything inadequately or improperly nationalist is just not history.\"\nWhich of the following statements best reflects the author's opinion?",
+      "options": [
+        "Nationalists are highly imaginative.",
+        "History is viewed through the filter of nationalism.",
+        "Our colonial past never happened.",
+        "Nationalism has to be both adequately and properly imagined."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The author says anything not nationalist enough is not treated as history, i.e. history is judged through a nationalist filter.\nAnswer: History is viewed through the filter of nationalism\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Six people are seated around a circular table. There are at least two men and two women. There are at least three right-handed persons. Every woman has a left-handed person to her immediate right. None of the women are right-handed. The number of women at the table is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "Cannot be determined"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Women are not right-handed, so they are left-handed, and each woman has a left-handed person on her immediate right. With at least 3 right-handed people, at most 3 people are left-handed.\nWith 2 women sitting together (W1, W2) and one left-handed man to W2's right, the other 3 men are right-handed True. With 3 or more women, the left-handed requirement forces at least 4 left-handed people, which is impossible.\nAnswer: 2\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The expression [latex]\\frac{(x+y) - |x-y|}{2}[/latex] is equal to :",
+      "options": [
+        "The maximum of x and y",
+        "The minimum of x and y",
+        "1",
+        "None of the above"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "If x [latex]\\ge[/latex] y: [latex]\\frac{x+y-(x-y)}{2}=y[/latex]. If x [latex]\\lt[/latex] y: [latex]\\frac{x+y-(y-x)}{2}=x[/latex]. Either way it gives the smaller value.\nAnswer: The minimum of x and y\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Arun, Gulab, Neel and Shweta must choose one shirt each from a pile of four shirts coloured red, pink, blue and white respectively. Arun dislikes the colour red and Shweta dislikes the colour white. Gulab and Neel like all the colours. In how many different ways can they choose the shirts so that no one has a shirt with a colour he or she dislikes?",
+      "options": [
+        "21",
+        "18",
+        "16",
+        "14"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "All arrangements: 4! = 24. Arun gets red: 3! = 6. Shweta gets white: 6. Both: 2! = 2.\nValid = 24 [latex]-[/latex] 6 [latex]-[/latex] 6 + 2 = 14\nAnswer: 14\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot. If in a flood, the water level rises to 525 m, which of the villages P, Q, R, S, T get submerged?",
+      "options": [
+        "P, Q",
+        "P, Q, T",
+        "R, S, T",
+        "Q, R, S"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-CS-S1/q10_1.jpg"
+      ],
+      "solution": "A village is flooded if its height is below 525 m. P and Q lie inside the 550 m contours (high ground), so they stay dry. R, S and T lie in lower areas (below the 525 m level), so they get submerged.\nAnswer: R, S, T\nClick here for detail solution by gateoverflow",
+      "image": "images/2017-CS-S1/q10_1.jpg"
+    }
+  ]
+}

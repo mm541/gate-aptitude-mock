@@ -1,0 +1,192 @@
+{
+  "id": "2016-CS-S1",
+  "year": 2016,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-1",
+  "fingerprint": "9860806f2ebae5f5",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage.",
+      "options": [
+        "I will not leave the place until the minister does not meet me.",
+        "I will not leave the place until the minister doesn't meet me.",
+        "I will not leave the place until the minister meet me.",
+        "I will not leave the place until the minister meets me."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Until\" already carries the negative idea, so no \"not\" after it, and the singular subject \"minister\" needs \"meets\".\nAnswer: I will not leave the place until the minister meets me.\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "rewording of something written or spoken is a __________.",
+      "options": [
+        "paraphrase",
+        "paradox",
+        "paradigm",
+        "paraffin"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A paraphrase restates something in different words. (Paradox = self-contradiction, paradigm = model, paraffin = a wax.)\nAnswer: paraphrase\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Archimedes said, \"Give me a lever long enough and a fulcrum on which to place it, and I will move the world.\"\nThe sentence above is an example of a ____________ statement.",
+      "options": [
+        "figurative",
+        "collateral",
+        "literal",
+        "figurine"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Archimedes did not literally plan to move the world; he used the image to show the power of a lever. That is a figurative statement.\nAnswer: figurative\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "If 'relftaga' means carefree, 'otaga' means careful and 'fertaga' means careless, which of the following could mean 'aftercare'?",
+      "options": [
+        "zentaga",
+        "tagafer",
+        "tagazen",
+        "relffer"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "From the words: taga = care, and the modifier comes before taga: relf-taga = free + care (carefree), o-taga = ful + care, fer-taga = less + care.\nIn \"aftercare\", after comes before care in English, so in this code it comes after taga: taga + (after). Only \"tagazen\" has that form.\nAnswer: tagazen\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The resulting surface area of the body (in square units) after the removal is ________.",
+      "options": [
+        "56",
+        "64",
+        "72",
+        "96"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The 4 [latex]\\times[/latex] 4 [latex]\\times[/latex] 4 cube has surface area 6 [latex]\\times[/latex] 16 = 96.\nRemoving a corner block removes 3 outer unit faces but exposes 3 new unit faces inside the notch. So the area does not change.\nAnswer: 96\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A shaving set company sells 4 different types of razors- Elegance, Smooth, Soft and Executive.\nElegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 78 and Executive at Rs. 173 per piece. The table below shows the numbers of each razor sold in each quarter of a year.\n[latex]\\begin{array}{|c|r|r|r|r|} \\hline \\textbf{Quarter/Product} & \\textbf{Elegance} &\\textbf{Smooth} &\\textbf{Soft} & \\textbf{Executive}\\\\\\hline \\text{Q1} & \\text{27300} &\\text{20009} &\\text{17602} &\\text{9999}\\\\\\hline \\text{Q2} & \\text{25222} &\\text{19392} & \\text{18445}& \\text{8942}\\\\\\hline \\text{Q3} & \\text{28976} &\\text{22429} & \\text{19544} & \\text{10234}\\\\\\hline \\text{Q4} &\\text{21012} & \\text{18229} & \\text{16595} & \\text{10109}\\\\\\hline \\end{array}[/latex]\nWhich product contributes the greatest fraction to the revenue of the company in that year?",
+      "options": [
+        "Elegance",
+        "Executive",
+        "Smooth",
+        "Soft"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Yearly revenue = price [latex]\\times[/latex] total units:\n- Elegance: 48 [latex]\\times[/latex] 102510 [latex]\\approx[/latex] 49.2 lakh\n- Smooth: 63 [latex]\\times[/latex] 80059 [latex]\\approx[/latex] 50.4 lakh\n- Soft: 78 [latex]\\times[/latex] 72186 [latex]\\approx[/latex] 56.3 lakh\n- Executive: 173 [latex]\\times[/latex] 39284 [latex]\\approx[/latex] 68.0 lakh\nAnswer: Executive\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Indian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation's diversity, nothing else is.\nWhich of the following can be logically inferred from the above sentences?",
+      "options": [
+        "India is a country of exactly seventeen languages.",
+        "Linguistic pluralism is the only indicator of a nation's diversity.",
+        "Indian currency notes have sufficient space for all the Indian languages.",
+        "Linguistic pluralism is strong evidence of India's diversity."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The sentence says the many languages on the notes are a clear sign of diversity, so linguistic plurality is strong evidence of India's diversity. It does not say exactly 17 languages, or that language is the only indicator.\nAnswer: Linguistic pluralism is strong evidence of India's diversity.\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Consider the following statements relating to the level of poker play of four players P, Q, R and S.\nI. P always beats Q\nII. R always beats S\nIII. S loses to P only sometimes.\nIV. R always loses to Q\nWhich of the following can be logically inferred from the above statements?\n(i). P is likely to beat all the three other players\n(ii). S is the absolute worst player in the set",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "(i) and (ii) only",
+        "neither (i) nor (ii)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- (i): P beats Q always and S only sometimes; nothing is said about P vs R [latex]\\rightarrow[/latex] cannot conclude P beats all three.\n- (ii): S loses to R, but S sometimes beats P, so S is not clearly the worst; there is also no information on S vs Q.\nAnswer: neither (i) nor (ii)\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]f(x) = 2x^{7}+3x-5[/latex], which of the following is a factor of [latex]f(x)[/latex]?",
+      "options": [
+        "[latex]x^3+8[/latex]",
+        "[latex]x-1[/latex]",
+        "[latex]2x-5[/latex]",
+        "[latex]x+1[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Factor theorem: [latex]f(1)=2+3-5=0[/latex], so [latex](x-1)[/latex] is a factor.\n(f([latex]-[/latex]1) = [latex]-[/latex]2 [latex]-[/latex] 3 [latex]-[/latex] 5 [latex]\\ne[/latex] 0, so x + 1 is not.)\nAnswer: x-1\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles for failure. When the load is halved, it takes 10000 cycles for failure.The load for which the failure will happen in 5000 cycles is _________",
+      "options": [
+        "40",
+        "46.02",
+        "60.01",
+        "92.02"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let cycles [latex]N=Ae^{-kL}[/latex]. Halving the load from 80 to 40 multiplies N by 100, so [latex]e^{40k}=100[/latex].\nFrom L = 40 (10000 cycles) to 5000 cycles: [latex]e^{k(L-40)}=2\\Rightarrow L-40=\\frac{40\\ln2}{\\ln100}=40\\times\\frac{0.301}{2}=6.02[/latex]\nL = 46.02\nAnswer: 46.02\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

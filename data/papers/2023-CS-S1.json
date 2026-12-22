@@ -1,0 +1,95 @@
+{
+  "id": "2023-CS-S1",
+  "year": 2023,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2023/cs_2023.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2023/CS_ANS_GATE2023.pdf",
+  "fingerprint": "369ef08f68603148",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.1 We reached the station late, and _______ missed the train.\n(A) near\n(B) nearly\n(C) utterly\n(D) mostly",
+      "image": "images/2023-CS-S1/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "MTA",
+      "text": "Q.2 Kind : _______ : : Often : Frequently\n(By word meaning)\n(A) Mean\n(B) Type\n(C) Cruel\n(D) Kindly",
+      "image": "images/2023-CS-S1/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 A series of natural numbers \ud835\udc39 , \ud835\udc39 , \ud835\udc39 , \ud835\udc39 , \ud835\udc39 , \ud835\udc39 , \ud835\udc39 , \u2026 obeys \ud835\udc39 = \ud835\udc39 + \ud835\udc39 1 2 3 4 5 6 7 \ud835\udc5b+1 \ud835\udc5b \ud835\udc5b\u22121\nfor all integers \ud835\udc5b \u2265 2 .\nIf \ud835\udc39 = 37, and \ud835\udc39 = 60, then what is \ud835\udc39 ? 6 7 1\n(A) 4\n(B) 5\n(C) 8\n(D) 9",
+      "image": "images/2023-CS-S1/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 A survey for a certain year found that 90% of pregnant women received medical\ncare at least once before giving birth. Of these women, 60% received medical care\nfrom doctors, while 40% received medical care from other healthcare providers.\nGiven this information, which one of the following statements can be inferred with\ncertainty?\n(A) More than half of the pregnant women received medical care at least once from a\ndoctor.\n(B) Less than half of the pregnant women received medical care at least once from a\ndoctor.\n(C) More than half of the pregnant women received medical care at most once from a\ndoctor.\n(D) Less than half of the pregnant women received medical care at most once from a\ndoctor.",
+      "image": "images/2023-CS-S1/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 Looking at the surface of a smooth 3-dimensional object from the outside, which\none of the following options is TRUE?\n(A) The surface of the object must be concave everywhere.\n(B) The surface of the object must be convex everywhere.\n(C) The surface of the object may be concave in some places and convex in other places.\n(D) The object can have edges, but no corners.\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2023-CS-S1/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.6 The country of Zombieland is in distress since more than 75% of its working\npopulation is suffering from serious health issues. Studies conducted by competent\nhealth experts concluded that a complete lack of physical exercise among its\nworking population was one of the leading causes of their health issues. As one of\nthe measures to address the problem, the Government of Zombieland has decided\nto provide monetary incentives to those who ride bicycles to work.\nBased only on the information provided above, which one of the following\nstatements can be logically inferred with certainty?\n(A) All the working population of Zombieland will henceforth ride bicycles to work.\n(B) Riding bicycles will ensure that all of the working population of Zombieland is free\nof health issues.\n(C) The health experts suggested to the Government of Zombieland to declare riding\nbicycles as mandatory.\n(D) The Government of Zombieland believes that riding bicycles is a form of physical\nexercise.",
+      "image": "images/2023-CS-S1/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 Consider two functions of time (\ud835\udc61),\n\ud835\udc53(\ud835\udc61) = 0.01 \ud835\udc61 2\n\ud835\udc54(\ud835\udc61) = 4 \ud835\udc61\n0 < \ud835\udc61 < \u221e. where\nNow consider the following two statements:\n(i) For some \ud835\udc61 > 0, \ud835\udc54(\ud835\udc61) > \ud835\udc53(\ud835\udc61).\n(ii) There exists a \ud835\udc47, such that \ud835\udc53(\ud835\udc61) > \ud835\udc54(\ud835\udc61) for all \ud835\udc61 > \ud835\udc47.\nWhich one of the following options is TRUE?\n(A) only (i) is correct\n(B) only (ii) is correct\n(C) both (i) and (ii) are correct\n(D) neither (i) nor (ii) is correct",
+      "image": "images/2023-CS-S1/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 Which one of the following sentence sequences creates a coherent narrative?\n(i) Once on the terrace, on her way to her small room in the corner, she\nnotices the man right away.\n(ii) She begins to pant by the time she has climbed all the stairs.\n(iii) Mina has bought vegetables and rice at the market, so her bags are\nheavy.\n(iv) He was leaning against the parapet, watching the traffic below.\n(A) (i), (ii), (iv), (iii)\n(B) (ii), (iii), (i), (iv)\n(C) (iv), (ii), (i), (iii)\n(D) (iii), (ii), (i), (iv)",
+      "image": "images/2023-CS-S1/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "= Q.9 f x and g y are functions of x and y, respectively, and f x g y for all real\n\ud835\udc65 \ud835\udc66. values of and Which one of the following options is necessarily TRUE for all\nx and y?\n( ) ( ) (A) = =\nf x 0 and g y 0\n( ) ( ) = =\n(B) f x g y constant\n( ) ( ) \uf0b9 \uf0b9\n(C) f x constant and g y constant\n( ) ( ) ( ) ( ) + \u2212\n(D) f x g y = f x g y",
+      "image": "images/2023-CS-S1/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 Which one of the options best describes the transformation of the 2-dimensional\nfigure P to Q, and then to R , as shown?\nOperation 1: (A) A clockwise rotation by 90\u00ba about an axis perpendicular to the plane\nof the figure\nOperation 2: A reflection along a horizontal line\n(B) Operation 1: A counter clockwise rotation by 90\u00ba about an axis perpendicular to\nthe plane of the figure\nOperation 2: A reflection along a horizontal line\nOperation 1: (C) A clockwise rotation by 90\u00ba about an axis perpendicular to the plane\nof the figure\nOperation 2: A reflection along a vertical line\n(D) Operation 1: A counter clockwise rotation by 180\u00ba about an axis perpendicular to\nthe plane of the figure\nOperation 2: A reflection along a vertical line",
+      "image": "images/2023-CS-S1/q10.png"
+    }
+  ]
+}

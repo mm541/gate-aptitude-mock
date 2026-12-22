@@ -1,0 +1,194 @@
+{
+  "id": "2014-CS-S3",
+  "year": 2014,
+  "session": 3,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2014-set-3",
+  "fingerprint": "9dc4c7fba643cad9",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "[latex]\\underset{\\text{I}}{\\underline{\\text{While trying to collect}}}[/latex] an envelope [latex]\\underset{\\text{II}}{\\underline{\\text{from under the table}}}[/latex],\n[latex]\\underset{\\text{III}}{\\underline{\\text{Mr. X fell down}}}[/latex] and [latex]\\underset{\\text{IV}}{\\underline{\\text{was losing consciousness}}}[/latex].\nWhich one of the above underlined parts of the sentence is NOT appropriate?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Falling down is a completed event, so it should be \"lost consciousness\". \"Was losing consciousness\" (continuous) does not fit.\nAnswer: IV\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "If she _______ how to calibrate the instrument, she ________ done the experiment.",
+      "options": [
+        "knows, will have",
+        "knew, had",
+        "had known, could have",
+        "should have known, would have"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Third conditional (an unreal past situation): \"If + had + past participle, ... could/would have + past participle\".\n\"If she had known how to calibrate the instrument, she could have done the experiment.\"\nAnswer: had known, could have\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the word that is opposite in meaning to the word \"coherent\".",
+      "options": [
+        "sticky",
+        "well-connected",
+        "rambling",
+        "friendly"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Coherent = logical and well connected. Rambling = wandering, disconnected (opposite).\nAnswer: rambling\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Which number does not belong in the series below?\n2, 5, 10, 17, 26, 37, 50, 64",
+      "options": [
+        "17",
+        "37",
+        "64",
+        "26"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The terms are [latex]n^2+1[/latex]: 2, 5, 10, 17, 26, 37, 50, 65.\nThe last term should be 65, not 64.\nAnswer: 64\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The table below has question-wise data on the performance of students in an examination. The marks for each question are also listed. There is no negative or partial marking in the examination.\n[latex]\\begin{array}{|c|c|c|c|c|} \\hline \\textbf{Q No.} & \\textbf{Marks} &\\textbf{Answered}&\\textbf{Answered}&\\textbf{Not}\\\\&&\\textbf{ Correctly} &\\textbf{Wrongly} & \\textbf{Attempted} \\\\\\hline \\text{1} & \\text{2} &\\text{21} &\\text{17} &\\text{6}\\\\\\hline \\text{2} & \\text{3} &\\text{15} & \\text{27}& \\text{2}\\\\\\hline \\text{3} & \\text{2} &\\text{23} & \\text{18} & \\text{3}\\\\\\hline \\end{array}[/latex]\nWhat is the average of the marks obtained by the class in the examination?",
+      "options": [
+        "1.34",
+        "1.74",
+        "3.02",
+        "3.91"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Marks: Q1 = 21 [latex]\\times[/latex] 2 = 42, Q2 = 15 [latex]\\times[/latex] 3 = 45, Q3 = 23 [latex]\\times[/latex] 2 = 46 [latex]\\rightarrow[/latex] total 133.\nStudents = 21 + 17 + 6 = 44.\nAverage = 133 / 44 = 3.02\nAnswer: 3.02\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A dance programme is scheduled for 10.00 a.m. Some students are participating in the programme and they need to come an hour earlier than the start of the event. These students should be accompanied by a parent. Other students and parents should come in time for the programme. The instruction you think that is appropriate for this is",
+      "options": [
+        "Students should come at 9.00 a.m. and parents should come at 10.00 a.m.",
+        "Participating students should come at 9.00 a.m. accompanied by a parent, and other parents and students should come by 10.00 a.m.",
+        "Students who are not participating should come by 10.00 a.m. and they should not bring their parents. Participating students should come at 9.00 a.m.",
+        "Participating students should come before 9.00 a.m. Parents who accompany them should come at 9.00 a.m. All others should come at 10.00 a.m."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Only participating students come at 9 a.m. with a parent; everyone else comes by 10 a.m. Option 2 says exactly this.\nOption 1 sends all students at 9; option 3 forbids parents; option 4 has the students before 9.\nAnswer: Option 2\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "By the beginning of the 20th century, several hypotheses were being proposed, suggesting a paradigm shift in our understanding of the universe. However, the clinching evidence was provided by experimental measurements of the position of a star which was directly behind our sun.\nWhich of the following inference(s) may be drawn from the above passage?\ni. Our understanding of the universe changes based on the positions of stars\nii. Paradigm shifts usually occur at the beginning of centuries\niii. Stars are important objects in the universe\niv. Experimental evidence was important in confirming this paradigm shift",
+      "options": [
+        "i, ii and iv",
+        "iii only",
+        "i and iv",
+        "iv only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The passage only says experimental measurement provided the clinching evidence for the paradigm shift.\nIt does not claim that star positions change our understanding in general, that shifts happen at the start of centuries, or that stars are important objects.\nAnswer: iv only\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international comparison, the GDP is compared in US Dollars (USD) after conversion based on the market exchange rate. During the period 2012-2013 the exchange rate for the USD increased from Rs. 50/USD to Rs.60/ USD. India's GDP in USD during the period 2012-2013",
+      "options": [
+        "increased by 5%",
+        "decreased by 13%",
+        "decreased by 20%",
+        "decreased by 11%"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let GDP = G rupees. In USD: before = G/50, after = 1.07G/60.\nRatio = [latex]\\frac{1.07\\times50}{60}=0.892[/latex], a fall of about 11%.\nAnswer: decreased by 11%\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The ratio of male to female students in a college for five years is plotted in the following line graph. If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in 2012 to male students in 2011?",
+      "options": [
+        "01:01",
+        "02:01",
+        "1.5:1",
+        "2.5:1"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2014-CS-S3/q9_1.jpg"
+      ],
+      "solution": "From the graph: male/female in 2011 = 1, in 2012 = 1.5.\nWith equal females F: males in 2012 : 2011 = 1.5F : F = 1.5 : 1\nAnswer: 1.5:1\nClick here for detail solution by gateoverflow",
+      "image": "images/2014-CS-S3/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Consider the equation: [latex](7526)_8 - (Y)_8=(4364)_8[/latex], where [latex](X)_N[/latex] stands for [latex]X[/latex] to the base [latex]N[/latex]. Find [latex]Y[/latex].",
+      "options": [
+        "1634",
+        "1737",
+        "3142",
+        "3162"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]Y=(7526)_8-(4364)_8[/latex] (subtract in base 8, borrowing 8):\n- 6 [latex]-[/latex] 4 = 2\n- 2 [latex]-[/latex] 6: borrow, 8 + 2 [latex]-[/latex] 6 = 4\n- 4 [latex]-[/latex] 3 = 1\n- 7 [latex]-[/latex] 4 = 3\nY = 3142. Check: 4364 + 3142 = 7526 in octal.\nAnswer: 3142\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

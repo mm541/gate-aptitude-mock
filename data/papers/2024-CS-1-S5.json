@@ -1,0 +1,95 @@
+{
+  "id": "2024-CS-1-S5",
+  "year": 2024,
+  "session": 5,
+  "branch": "CS-1",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS-1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS124S5.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS1FinalAnswerKey.pdf",
+  "fingerprint": "c48cf9d7542db0ff",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[dry \u2192 arid \u2192 parched] is analogous to [diet \u2192 fast \u2192 ________ ].\nWhich one of the given options is appropriate to fill the blank?\n(A) starve\n(B) reject\n(C) feast\n(D) deny",
+      "image": "images/2024-CS-1-S5/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.2 If two distinct non-zero real variables \ud835\udc65 and \ud835\udc66 are such that (\ud835\udc65 + \ud835\udc66) is proportional\n\ud835\udc65\nto (\ud835\udc65 \u2212 \ud835\udc66) then the value of\n\ud835\udc66\n(A) depends on \ud835\udc65\ud835\udc66\n(B) depends only on \ud835\udc65 and not on \ud835\udc66\n(C) depends only on \ud835\udc66 and not on \ud835\udc65\n(D) is a constant",
+      "image": "images/2024-CS-1-S5/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 Consider the following sample of numbers:\n9, 18, 11, 14, 15, 17, 10, 69, 11, 13\nThe median of the sample is\n(A) 13.5\n(B) 14\n(C) 11\n(D) 18.7",
+      "image": "images/2024-CS-1-S5/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "The number of coins of \u20b91, \u20b95, and \u20b910 denominations that a person has are in the Q.4\nratio 5:3:13. Of the total amount, the percentage of money in \u20b95 coins is\n(A) 21%\n2 (B) 14\n%\n7\n(C) 10%\n(D) 30%",
+      "image": "images/2024-CS-1-S5/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.5 For positive non-zero real variables \ud835\udc5d and \ud835\udc5e, if\nlog (\ud835\udc5d 2 + \ud835\udc5e 2 ) = log \ud835\udc5d + log \ud835\udc5e + 2 log 3 ,\n4 4 \ud835\udc5d +\ud835\udc5e\nthen, the value of is\n\ud835\udc5d 2 \ud835\udc5e 2\n(A) 79\n(B) 81\n(C) 9\n(D) 83\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-CS-1-S5/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 In the given text, the blanks are numbered (i)\u2212(iv). Select the best match for all the\nblanks.\n(i) (ii)\nSteve was advised to keep his head before heading to bat;\n(iii)\nfor, while he had a head batting, he could only do so with a cool head\n(iv)\ns his shoulders.\n(A) (i) down (ii) down (iii) on (iv) for\n(B) (i) on (ii) down (iii) for (iv) on\n(C) (i) down (ii) out (iii) for (iv) on\n(D) (i) on (ii) out (iii) on (iv) for",
+      "image": "images/2024-CS-1-S5/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 A rectangular paper sheet of dimensions 54 cm \u00d7 4 cm is taken. The two longer\nedges of the sheet are joined together to create a cylindrical tube. A cube whose\nsurface area is equal to the area of the sheet is also taken.\nThen, the ratio of the volume of the cylindrical tube to the volume of the cube is\n1/\u03c0 (A)\n(B) 2/\u03c0\n(C) 3/\u03c0\n(D) 4/\u03c0",
+      "image": "images/2024-CS-1-S5/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.8 The pie chart presents the percentage contribution of different macronutrients to a\ntypical 2,000 kcal diet of a person.\nMacronutrient energy contribution\nTrans\nfat\n5%\nSaturated fat\n20% Carbohydrates\n35%\nUnsaturated fat\n20%\nProteins\n20%\nThe typical energy density (kcal/g) of these macronutrients is given in the table.\nMacronutrient Energy density (kcal/g)\nCarbohydrates 4\nProteins 4\nUnsaturated fat 9\nSaturated fat 9\nTrans fat 9\nThe total fat (all three types), in grams, this person consumes is\n(A) 44.4\n(B) 77.8\n(C) 100\n(D) 3,600",
+      "image": "images/2024-CS-1-S5/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 A rectangular paper of 20 cm \u00d7 8 cm is folded 3 times. Each fold is made along the\nline of symmetry, which is perpendicular to its long edge. The perimeter of the final\nfolded sheet (in cm) is\n(A) 18\n(B) 24\n(C) 20\n(D) 21",
+      "image": "images/2024-CS-1-S5/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 The least number of squares to be added in the figure to make AB a line of\nsymmetry is\n(A) 6\n(B) 4\n(C) 5\n(D) 7\n\u2013 Q.11 Q.35 Carry ONE mark Each",
+      "image": "images/2024-CS-1-S5/q10.png"
+    }
+  ]
+}

@@ -192,7 +192,105 @@
 .sb-filter-fields {
   display: flex;
   flex-direction: column;
+  gap: 11px;
+}
+
+.sb-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sb-filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 8px;
+}
+
+.sb-filter-name {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--lg-muted);
+  letter-spacing: 0.02em;
+}
+
+.sb-mode-seg {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 999px;
+  background: var(--lg-well);
+  box-shadow: var(--lg-well-shadow);
+}
+
+.sb-mode-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--lg-muted);
+  font: inherit;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.sb-mode-btn:hover:not(.active) {
+  color: var(--lg-text);
+}
+
+.sb-mode-btn.active {
+  background: var(--lg-lens-bg);
+  color: var(--lg-text);
+  box-shadow: var(--lg-lens-shadow);
+}
+
+.sb-mode-btn.is-exclude.active {
+  background: var(--lg-err-soft);
+  color: var(--lg-err);
+  box-shadow: inset 0 0 0 0.5px var(--lg-err-border);
+}
+
+.excl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-top: 1px;
+}
+
+.excl-chip {
+  appearance: none;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  background: var(--lg-err-soft);
+  box-shadow: inset 0 0 0 0.5px var(--lg-err-border);
+  color: var(--lg-err);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background 0.14s ease, transform 0.12s ease;
+}
+
+.excl-chip:hover {
+  background: rgba(248, 113, 113, 0.22);
+}
+
+[data-theme="light"] .excl-chip:hover {
+  background: rgba(220, 38, 38, 0.16);
+}
+
+.excl-chip:active {
+  transform: scale(0.95);
 }
 
 .sb-footer {

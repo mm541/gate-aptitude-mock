@@ -1,0 +1,192 @@
+{
+  "id": "2012-CS-S1",
+  "year": 2012,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2012",
+  "fingerprint": "7e5aebc4e1027267",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The cost function for a product in a firm is given by [latex]5q^2[/latex], where [latex]q[/latex] is the amount of production. The firm can sell the product at a market price of Rs. 50 per unit. The number of units to be produced by the firm such that the profit is maximized is",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Profit = 50q [latex]-[/latex] 5q[latex]^2[/latex]. [latex]\\frac{d}{dq}=50-10q=0\\Rightarrow q=5[/latex]\nAnswer: 5\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\nDespite several _________ the mission succeeded in its attempt to resolve the conflict.",
+      "options": [
+        "attempts",
+        "setbacks",
+        "meetings",
+        "delegations"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Despite\" needs something negative that the mission overcame: setbacks.\nAnswer: setbacks\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Which one of the following options is the closest in meaning to the word given below?\nMitigate",
+      "options": [
+        "Diminish",
+        "Divulge",
+        "Dedicate",
+        "Denote"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Mitigate = make less severe [latex]\\rightarrow[/latex] diminish.\nAnswer: Diminish\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Choose the grammatically INCORRECT sentence:",
+      "options": [
+        "They gave us the money back less the service charges of Three Hundred rupees.",
+        "This country's expenditure is not less than that of Bangladesh.",
+        "The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
+        "This country's expenditure on educational reforms is very less."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Less\" cannot be modified by \"very\" this way. It should be \"very little\" or \"very low\".\nAnswer: This country's expenditure on educational reforms is very less\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\nSuresh's dog is the one ________ was hurt in the stampede.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whom"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "For an animal (not a person), use \"that\" or \"which\". In a defining clause after \"the one\", \"that\" is the right choice.\nAnswer: that\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\nWhich one of the following is the best inference from the above advertisement?",
+      "options": [
+        "Gender-discriminatory",
+        "Xenophobic",
+        "Not designed to make the post attractive",
+        "Not gender-discriminatory"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The advert says \"persons\" and asks for nothing based on gender, so it is not gender-discriminatory.\nAnswer: Not gender-discriminatory\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation [latex] y=2x-0.1x^2 [/latex]where [latex]y[/latex] is the height of the arch in meters. The maximum possible height of the arch is",
+      "options": [
+        "8 meters",
+        "10 meters",
+        "12 meters",
+        "14 meters"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\frac{dy}{dx}=2-0.2x=0\\Rightarrow x=10[/latex]\ny = 2(10) [latex]-[/latex] 0.1(100) = 10 m\nAnswer: 10 meters\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "An automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass the quality test are considered reliable. Of X's shock absorbers, 96% are reliable. Of Y's shock absorbers, 72% are reliable.\nThe probability that a randomly chosen shock absorber, which is found to be reliable, is made by Y is",
+      "options": [
+        "0.288",
+        "0.334",
+        "0.667",
+        "0.72"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Bayes' theorem:\n[latex]P(Y\\mid R)=\\frac{0.4\\times0.72}{0.6\\times0.96+0.4\\times0.72}=\\frac{0.288}{0.864}\\approx0.334[/latex]\nAnswer: 0.334\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Which of the following assertions are CORRECT?\nP: Adding 7 to each entry in a list adds 7 to the mean of the list\nQ: Adding 7 to each entry in a list adds 7 to the standard deviation of the list\nR: Doubling each entry in a list doubles the mean of the list\nS: Doubling each entry in a list leaves the standard deviation of the list unchanged",
+      "options": [
+        "P, Q",
+        "Q, R",
+        "P, R",
+        "R, S"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- Adding 7: mean +7 (P true), SD unchanged (Q false)\n- Doubling: mean doubles (R true), SD doubles (S false)\nAnswer: P, R\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Given the sequence of terms, AD CG FK JP, the next term is",
+      "options": [
+        "OV",
+        "OW",
+        "PV",
+        "PW"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Letter positions:\n- First letters: A(1), C(3), F(6), J(10), adding 2, 3, 4, so next is 15 = O\n- Second letters: D(4), G(7), K(11), P(16), adding 3, 4, 5, so next is 22 = V\nAnswer: OV\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

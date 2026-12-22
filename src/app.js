@@ -44,6 +44,10 @@ const state = {
   filterStatus: "all", // "all" | "unsolved" | "solved"
   filterYear: "all",
   filterBranch: "all",
+  filterBranchMode: "include", // "include" | "exclude"
+  filterYearMode: "include", // "include" | "exclude"
+  excludedBranches: [],
+  excludedYears: [],
   searchQuery: "",
   timerMinutes: 15,
   activePaper: null,
@@ -164,7 +168,18 @@ async function fetchPapersParallel(entries, { onProgress = null, concurrency = 6
 }
 
 function getNextRecommendedPaper(excludeId = null) {
+  const exBranches = state.filterBranchMode === "exclude" ? state.excludedBranches : [];
+  const exYears = state.filterYearMode === "exclude" ? state.excludedYears : [];
+  const allowed = (p) => {
+    if (p.id === excludeId) return false;
+    const bg = String(p.branch || "").replace(/[- ]?\d+$/, "");
+    if (exBranches.includes(bg)) return false;
+    if (exYears.includes(String(p.year))) return false;
+    return true;
+  };
   return (
+    state.catalog.find((p) => allowed(p) && !state.progress.attempts[p.id]) ||
+    state.catalog.find((p) => allowed(p)) ||
     state.catalog.find((p) => p.id !== excludeId && !state.progress.attempts[p.id]) ||
     state.catalog.find((p) => p.id !== excludeId) ||
     state.catalog[0] ||

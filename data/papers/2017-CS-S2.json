@@ -1,0 +1,194 @@
+{
+  "id": "2017-CS-S2",
+  "year": 2017,
+  "session": 2,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2017-set-2",
+  "fingerprint": "cc70269846f9296b",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Choose the option with words that are not synonyms.",
+      "options": [
+        "aversion, dislike",
+        "luminous, radiant",
+        "plunder, loot",
+        "yielding, resistant"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Aversion/dislike, luminous/radiant and plunder/loot are synonyms. Yielding (giving way) and resistant are opposites .\nAnswer: yielding, resistant\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Saturn is ___________ to be seen on a clear night with the naked eye.",
+      "options": [
+        "enough bright",
+        "bright enough",
+        "as enough bright",
+        "bright as enough"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Enough\" goes after an adjective: bright enough to be seen.\nAnswer: bright enough\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "There are five buildings called V, W, X, Y and Z in a row (not necessarily in that order). V is to the West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in the middle?",
+      "options": [
+        "V",
+        "W",
+        "X",
+        "Y"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "From west to east: X is west of Z, Z west of V, V west of W, W west of Y [latex]\\rightarrow[/latex] X, Z, V, W, Y.\nThe middle building is V.\nAnswer: V\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and essay questions are worth 11 marks each. How many multiple choice questions does the exam have?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "19"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let m MCQs and e essays: m + e = 20 and 3m + 11e = 100.\n[latex]3m+11(20-m)=100\\Rightarrow8m=120\\Rightarrow m=15[/latex]\nAnswer: 15\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "There are 3 red socks, 4 green socks and 3 blue socks.You choose 2 socks. The probability that they are of the same colour is",
+      "options": [
+        "[latex]\\frac{1}{5}[/latex]",
+        "[latex]\\frac{7}{30}[/latex]",
+        "[latex]\\frac{1}{4}[/latex]",
+        "[latex]\\frac{4}{15}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Same-colour pairs: [latex]\\binom32+\\binom42+\\binom32=3+6+3=12[/latex] out of [latex]\\binom{10}{2}=45[/latex].\n[latex]P=\\frac{12}{45}=\\frac4{15}[/latex]\nAnswer: [latex]\\frac4{15}[/latex]\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "\"We lived in a culture that denied any merit to literary works, considering them important only when they were handmaidens to something seemingly more urgent - namely ideology. This was a country where all gestures, even the most private, were interpreted in political terms.\"\nThe author's belief that ideology is not as important as literature is revealed by the word:",
+      "options": [
+        "culture'",
+        "seemingly'",
+        "urgent'",
+        "political'"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Calling ideology only \" seemingly more urgent\" shows the author does not think it really is more important than literature.\nAnswer: seemingly\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known to be incorrectly labeled. If you are permitted to open just one box and then pull out and inspect only one fruit, which box would you open to determine the contents of all three boxes?",
+      "options": [
+        "The box labeled 'Apples'",
+        "The box labeled 'Apples and Oranges'",
+        "The box labeled 'Oranges'",
+        "Cannot be determined"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "All labels are wrong, so the box labelled \"Apples and Oranges\" contains only one kind of fruit. One fruit from it tells you which (say apples). Then the box labelled \"Oranges\" cannot be oranges (wrong label) or apples (already found), so it is the mixed box, and the last box is oranges.\nAnswer: The box labeled 'Apples and Oranges'\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "[latex]X[/latex] is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number [latex]X^3[/latex] will have",
+      "options": [
+        "90 digits",
+        "91 digits",
+        "92 digits",
+        "93 digits"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "X is between [latex]4.7\\times10^{29}[/latex] and [latex]4.8\\times10^{29}[/latex].\n[latex]4.7^3\\approx103.8[/latex] and [latex]4.8^3\\approx110.6[/latex], so [latex]X^3[/latex] is between [latex]1.038\\times10^{89}[/latex] and [latex]1.106\\times10^{89}[/latex] [latex]\\rightarrow[/latex] 90 digits.\nAnswer: 90 digits\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The number of roots of [latex]e^x+0.5x^2-2=0[/latex] in the range [-5,5] is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let [latex]f(x)=e^x+0.5x^2-2[/latex]. [latex]f(-5)\\approx10.5 \\gt 0[/latex], [latex]f(0)=-1 \\lt 0[/latex], [latex]f(5) \\gt 0[/latex] [latex]\\rightarrow[/latex] at least two sign changes.\n[latex]f''(x)=e^x+1 \\gt 0[/latex], so f is convex and has at most 2 roots. Exactly 2.\nAnswer: 2\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "An air pressure contour line joins locations in a region having the same atmospheric pressure. The following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05 bar intervals in this plot.\nIf the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region, which of the following regions is most likely to have a thunderstorm?",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2017-CS-S2/q10_1.jpg"
+      ],
+      "solution": "Fastest change of pressure means contour lines packed most closely together. Around R several contour lines are crowded close to each other, so the pressure changes fastest there.\nAnswer: R\nClick here for detail solution by gateoverflow",
+      "image": "images/2017-CS-S2/q10_1.jpg"
+    }
+  ]
+}

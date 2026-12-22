@@ -1,0 +1,172 @@
+{
+  "id": "2014-CS-S1",
+  "year": 2014,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2014-set-1",
+  "fingerprint": "977e286a92b4abd1",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Which of the following options is the closest in meaning to the phrase in bold in the\nsentence below?\nIt is fascinating to see life forms **cope with** varied environmental conditions.",
+      "options": [
+        "Adopt to",
+        "Adapt to",
+        "Adept in",
+        "Accept with"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "To cope with conditions is to adapt to them. (Adopt = take up, adept = skilled.)\nAnswer: Adapt to\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence.\nHe could not understand the judges awarding her the first prize, because he thought that her performance was quite _________.",
+      "options": [
+        "superb",
+        "medium",
+        "mediocre",
+        "exhilarating"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "He could not understand the award because he thought her performance was ordinary: mediocre .\nAnswer: mediocre\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "In a press meet on the recent scam, the minister said, \"The buck stops here\". What did the minister convey by the statement?",
+      "options": [
+        "He wants all the money",
+        "He will return the money",
+        "He will assume final responsibility",
+        "He will resist all enquiries"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"The buck stops here\" means the speaker accepts final responsibility and will not pass it on.\nAnswer: He will assume final responsibility\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "NAT",
+      "answer": "96",
+      "topic": "Numerical Ability",
+      "text": "If [latex]\\left(z + \\dfrac{1}{z}\\right)^{2}= 98[/latex], compute [latex]\\left(z^2 + \\dfrac{1}{z^2}\\right)[/latex]",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\left(z+\\frac1z\\right)^2=z^2+2+\\frac1{z^2}=98\\Rightarrow z^2+\\frac1{z^2}=96[/latex]\nAnswer: 96\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The roots of [latex]ax^2+bx+c=0[/latex] are real and positive. [latex]a,b \\text{ and } c[/latex] are real. Then [latex]ax^2+b|x|+c=0[/latex] has",
+      "options": [
+        "no roots",
+        "2 real roots",
+        "3 real roots",
+        "4 real roots"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "For x [latex]\\ge[/latex] 0, [latex]ax^2+b|x|+c=0[/latex] is the original equation, with its 2 positive roots. For x [latex]\\lt[/latex] 0 it becomes [latex]ax^2-bx+c=0[/latex], whose roots are the negatives of those. So there are 4 real roots: [latex]\\pm r_1,\\pm r_2[/latex].\nAnswer: 4 real roots\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The Palghat Gap (or Palakkad Gap) , a region about 30 km wide in the southern part of the Western Ghats in India, is lower than the hilly terrain to its north and south. The exact reasons for the formation of this gap are not clear. It results in the neighbouring regions of Tamil Nadu getting more rainfall from the South West monsoon and the neighbouring regions of Kerala having higher summer temperatures.\nWhat can be inferred from this passage?\nSelect one:",
+      "options": [
+        "The Palghat gap is caused by high rainfall and high temperatures in southern Tamil Nadu and Kerala",
+        "The regions in Tamil Nadu and Kerala that are near the Palghat Gap are low-lying",
+        "The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala",
+        "Higher summer temperatures result in higher rainfall near the Palghat Gap area"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The passage says the gap causes more rainfall in nearby Tamil Nadu and higher temperatures in nearby Kerala. So the low terrain significantly affects the weather there. The causes of the gap itself are unknown.\nAnswer: The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Geneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such as depression and schizophrenia, and consequently, that doctors will be able to eradicate these diseases through early identification and gene therapy.\nOn which of the following assumptions does the statement above rely?\nSelect one:",
+      "options": [
+        "Strategies are now available for eliminating psychiatric illnesses",
+        "Certain psychiatric illnesses have a genetic basis",
+        "All human diseases can be traced back to genes and how they are expressed",
+        "In the future, genetics will become the only relevant field for identifying psychiatric illnesses"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Gene therapy can cure these illnesses only if they actually have a genetic basis, so the statement assumes that certain psychiatric illnesses are genetic.\nAnswer: Certain psychiatric illnesses have a genetic basis\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "850",
+      "topic": "Numerical Ability",
+      "text": "Round-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In addition, groups of 4 or more get a discount of 5% on the total fare. If the one way single person fare is Rs 100, a group of 5 tourists purchasing round-trip tickets will be charged Rs __________",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "Round trip for 5 people = 5 [latex]\\times[/latex] 2 [latex]\\times[/latex] 100 = Rs 1000. Discounts of 10% and 5% on the total fare: 15% off [latex]\\rightarrow[/latex] Rs 850.\nAnswer: 850\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "48",
+      "topic": "Numerical Ability",
+      "text": "In a survey, 300 respondents were asked whether they own a vehicle or not. If yes, they were further asked to mention whether they own a car or scooter or both. Their responses are tabulated below. What percent of respondents do not own a scooter?\n[latex]\\begin{array}{|l|l|l|l|} \\hline & & \\text{Men} & \\text{Women} \\\\\\hline \\text{Own vehicle} & \\text{Car} & 40 & 34 \\\\\\hline \\text{Own vehicle} & \\text{Scooter} & 30 & 20 \\\\\\hline \\text{Own vehicle} & \\text{Both} & 60 & 46 \\\\\\hline \\text{Do not own vehicle} & & 20 & 50 \\\\\\hline \\end{array}[/latex]",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "Not owning a scooter = car only (40 + 34 = 74) + no vehicle (20 + 50 = 70) = 144.\n144 / 300 = 48%\nAnswer: 48\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "6",
+      "topic": "Numerical Ability",
+      "text": "When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (new) internal planes are created with these lines?",
+      "options": [],
+      "option_images": [],
+      "images": [],
+      "solution": "Each new internal plane passes through the inner point and one edge of the tetrahedron (the two lines to that edge's ends). A tetrahedron has 6 edges, so 6 planes.\nAnswer: 6\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "2021-CS-S2",
+  "year": 2021,
+  "session": 2,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2021-set-2",
+  "fingerprint": "ec16e11bf84cc358",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Gauri said that she can play the keyboard __________ her sister.",
+      "options": [
+        "as well as",
+        "as better as",
+        "as nicest as",
+        "as worse as"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The correct comparison phrase is \" as well as \" (as + adverb + as). \"As better as\", \"as nicest as\" and \"as worse as\" are ungrammatical.\nAnswer: as well as\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "A transparent square sheet shown above is folded along the dotted line. The folded sheet will look like ___________",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CS-S2/q2_1.jpg",
+        "images/2021-CS-S2/q2_2.jpg"
+      ],
+      "solution": "The sheet is transparent, so folding the left half over the dotted line puts the mirror image of the left drawing on top of the right half.\nThe rising curve on the left reflects into a falling curve that meets the existing curve at the fold, making a closed lens. The two small vertical ticks on the left reflect and join the two horizontal dashes, giving the step-shaped marks inside the lens. Only option B shows this.\nAnswer: B\nClick here for detail solution by gateoverflow",
+      "image": "images/2021-CS-S2/q2_1.jpg"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]\\theta[/latex] is the angle, in degrees, between the longest diagonal of the cube and any one of the edges of the cube, then, [latex]\\cos \\theta =[/latex]",
+      "options": [
+        "[latex]\\frac{1}{2}[/latex]",
+        "[latex]\\frac{1}{\\sqrt{3}}[/latex]",
+        "[latex]\\frac{1}{\\sqrt{2}}[/latex]",
+        "[latex]\\frac{\\sqrt{3}}{2}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "For a cube of side a, the long diagonal is (a, a, a) with length [latex]a\\sqrt3[/latex]. An edge along the x-axis is (a, 0, 0).\n[latex]\\cos\\theta=\\frac{a\\cdot a}{a\\cdot a\\sqrt3}=\\frac{1}{\\sqrt3}[/latex]\nAnswer: [latex]\\frac{1}{\\sqrt3}[/latex]\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "If [latex]\\left( x - \\dfrac{1}{2} \\right)^2 - \\left( x- \\dfrac{3}{2} \\right) ^2 = x+2[/latex], then the value of [latex]x[/latex] is:",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Difference of squares: [latex](x-\\tfrac12)^2-(x-\\tfrac32)^2=\\left[(x-\\tfrac12)-(x-\\tfrac32)\\right]\\left[(x-\\tfrac12)+(x-\\tfrac32)\\right]=1\\cdot(2x-2)[/latex]\n[latex]2x-2=x+2\\Rightarrow x=4[/latex]\nAnswer: 4\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Pen : Write :: Knife : _______\nWhich one of the following options maintains a similar logical relation in the above?",
+      "options": [
+        "Vegetables",
+        "Sharp",
+        "Cut",
+        "Blunt"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A pen is used to write ; a knife is used to cut (tool : its function).\nAnswer: Cut\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Listening to music during exercise improves performance and reduces discomfort. Scientists researched whether listening to music while studying can help students learn better and the results were inconclusive. Students who needed external stimulation for studying fared worse while students who did not need any external stimulation benefited from music.\nWhich one of the following statements is the CORRECT inference of the above passage?",
+      "options": [
+        "Listening to music has no effect on learning and a positive effect on physical exercise",
+        "Listening to music has a clear positive effect both in physical exercise and on learning",
+        "Listening to music has a clear positive effect on physical exercise. Music has a positive effect on learning only in some students",
+        "Listening to music has a clear positive effect on learning in all students. Music has a positive effect only in some students who exercise"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The passage says music clearly helps physical exercise, but for studying the results were mixed: it helped some students and hurt others.\nAnswer: Clear positive effect on exercise; positive effect on learning only in some students\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of the given options for the missing piece when assembled will form a rectangle? The piece can be moved, rotated or flipped to assemble with the above piece.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CS-S2/q7_1.jpg",
+        "images/2021-CS-S2/q7_2.jpg"
+      ],
+      "solution": "The given piece has a straight right edge and a jagged left edge with teeth of different lengths. The missing piece, rotated to sit next to it, must have teeth that exactly fill those gaps.\nOnly option A has the matching pattern of widths and depths, so together they form a rectangle.\nAnswer: A\nClick here for detail solution by gateoverflow",
+      "image": "images/2021-CS-S2/q7_1.jpg"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The number of students in three classes is in the ratio 3:13:6. If 18 students are added to each class, the ratio changes to 15:35:21.\nThe total number of students in all the three classes in the beginning was:",
+      "options": [
+        "22",
+        "66",
+        "88",
+        "110"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let the classes be 3k, 13k, 6k. After adding 18 to each:\n[latex]\\frac{3k+18}{13k+18}=\\frac{15}{35}=\\frac37\\Rightarrow21k+126=39k+54\\Rightarrow k=4[/latex]\nInitial total = 22k = 88. (Check: 30 : 70 : 42 = 15 : 35 : 21 True)\nAnswer: 88\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "The number of units of a product sold in three different years and the respective net profits are presented in the figure above. The cost/unit in Year 3 was Re. 1, which was half the cost/unit in Year 2. The cost/unit in Year 3 was one-third of the cost/unit in Year 1. Taxes were paid on the selling price at 10%, 13%, and 15% respectively for the three years. Net profit is calculated as the difference between the selling price and teh sum of cost and taxes paid in that year.\nThe ratio of the selling price in Year 2 to the selling price in Year 3 is _________.",
+      "options": [
+        "04:03",
+        "01:01",
+        "03:04",
+        "01:02"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2021-CS-S2/q9_1.jpg"
+      ],
+      "solution": "Cost/unit: Year 3 = 1, Year 2 = 2.\nNet profit = SP [latex]-[/latex] cost [latex]-[/latex] tax on SP = SP(1 [latex]-[/latex] t) [latex]-[/latex] cost.\n- Year 2: 200 units, cost 400, profit 296, tax 13%: [latex]0.87\\,SP=696\\Rightarrow SP=800[/latex]\n- Year 3: 300 units, cost 300, profit 210, tax 15%: [latex]0.85\\,SP=510\\Rightarrow SP=600[/latex]\nRatio = 800 : 600 = 4 : 3\nAnswer: 4 : 3\nClick here for detail solution by gateoverflow",
+      "image": "images/2021-CS-S2/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Six students P, Q, R, S, T and U, with distinct heights, compare their heights and make the following observations.\nObservation I: S is taller than R.\nObservation II: Q is the shortest of all.\nObservation III: U is taller than only one student.\nObservation IV: T is taller than S but is not the tallest\nThe number of students that are taller than R is the same as the number of students shorter than ____________.",
+      "options": [
+        "T",
+        "R",
+        "S",
+        "P"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "From the observations: Q is shortest, U is second shortest, and T is taller than S but not tallest, so P is the tallest. R is shorter than S and above U.\nOrder (short [latex]\\rightarrow[/latex] tall): Q, U, R, S, T, P.\nTaller than R: S, T, P = 3. Shorter than S: R, U, Q = 3.\nAnswer: S\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

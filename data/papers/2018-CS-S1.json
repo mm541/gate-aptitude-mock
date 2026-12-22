@@ -1,0 +1,194 @@
+{
+  "id": "2018-CS-S1",
+  "year": 2018,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2018",
+  "fingerprint": "4f2d5c3a1986d5c1",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "\"From where are they bringing their books? _______ bringing _______ books from ________\"\nThe words that best fill the blanks in the above sentence are",
+      "options": [
+        "Their, they're, there",
+        "They're, their, there",
+        "There, their, they're",
+        "They're, there,there"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\" They're (they are) bringing their (belonging to them) books from there (that place).\"\nAnswer: They're, their, there\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "A ________ investigation can sometimes yield new facts, but typically organized ones are more successful.\nThe word that best fills the blank in the above sentence is",
+      "options": [
+        "meandering",
+        "timely",
+        "consistent",
+        "systematic"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The contrast is with \"organized\" investigations, so the blank needs an unorganized, wandering kind: meandering .\nAnswer: meandering\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The area of a square is [latex]d[/latex]. What is the area of the circle which has the diagonal of the square as its diameter?",
+      "options": [
+        "[latex]\\pi d[/latex]",
+        "[latex]\\pi d^2[/latex]",
+        "[latex]\\frac{1}{4} \\pi d^2[/latex]",
+        "[latex]\\frac{1}{2} \\pi d[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Side s with [latex]s^2=d[/latex]. Diagonal = [latex]s\\sqrt2[/latex], so the circle's radius is [latex]\\frac{s}{\\sqrt2}[/latex].\nArea = [latex]\\pi\\frac{s^2}{2}=\\frac12\\pi d[/latex]\nAnswer: [latex]\\frac12\\pi d[/latex]\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "What would be the smallest natural number which when divided either by 20 or by 42\nor by 76 leaves a remainder of 7 in each case?",
+      "options": [
+        "3047",
+        "6047",
+        "7987",
+        "63847"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "LCM(20, 42, 76) = [latex]2^2\\times3\\times5\\times7\\times19=7980[/latex]. Remainder 7 in each case: 7980 + 7 = 7987.\nAnswer: 7987\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "What is the missing number in the following sequence?\n2, 12, 60, 240, 720, 1440, _____ ,0",
+      "options": [
+        "2880",
+        "1440",
+        "720",
+        "0"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Each term is multiplied by 6, 5, 4, 3, 2, 1, 0 in turn: 2 [latex]\\times[/latex] 6 = 12, [latex]\\times[/latex] 5 = 60, [latex]\\times[/latex] 4 = 240, [latex]\\times[/latex] 3 = 720, [latex]\\times[/latex] 2 = 1440, [latex]\\times[/latex] 1 = 1440 , [latex]\\times[/latex] 0 = 0.\nAnswer: 1440\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In appreciation of the social improvements completed in a town, a wealthy philanthropist\ndecided to gift Rs. 750 to each male senior citizen in the town and Rs. 1000 to each\nfemale senior citizen. Altogether, there were 300 senior citizens eligible for this gift. However,\nonly [latex]{\\frac{8}{9}}^{th}[/latex] of the eligible men and [latex]{\\frac{2}{3}}^{rd}[/latex] of the eligible women claimed the gift. How much\nmoney (in Rupees) did the philanthropist give away in total?",
+      "options": [
+        "1,50,000",
+        "2,00,000",
+        "1,75,000",
+        "1,51,000"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "With m men and w women (m + w = 300):\n[latex]750\\cdot\\frac89m+1000\\cdot\\frac23w=\\frac{2000}{3}(m+w)=\\frac{2000}{3}\\times300=2{,}00{,}000[/latex]\nAnswer: 2,00,000\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "If [latex]pqr\\neq 0[/latex] and [latex]p^{-x}=\\dfrac{1}{q},q^{-y}=\\dfrac{1}{r},r^{-z}=\\dfrac{1}{p},[/latex] what is the value\nof the product [latex]xyz[/latex] ?",
+      "options": [
+        "-1",
+        "[latex]\\frac{1}{pqr}[/latex]",
+        "1",
+        "[latex]pqr[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]p^x=q[/latex], [latex]q^y=r[/latex], [latex]r^z=p[/latex]. Substituting: [latex]p=r^z=(q^y)^z=(p^x)^{yz}=p^{xyz}[/latex], so xyz = 1.\nAnswer: 1\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In a party, 60% of the invited guests are male and 40% are female. If 80% of the invited guests attended the party and if all the invited female guests attended, what would be the ratio of males to females among the attendees in the party?",
+      "options": [
+        "02:03",
+        "01:01",
+        "03:02",
+        "02:01"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Of 100 invited: 60 men, 40 women. 80 attended, including all 40 women, so 40 men attended.\nMen : women = 40 : 40 = 1 : 1\nAnswer: 1:1\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "In the figure below, [latex]\\angle DEC + \\angle BFC[/latex] is equal to _____",
+      "options": [
+        "[latex]\\angle BCD - \\angle BAD[/latex]",
+        "[latex]\\angle BAD + \\angle BCF[/latex]",
+        "[latex]\\angle BAD + \\angle BCD[/latex]",
+        "[latex]\\angle CBA + \\angle ADC[/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2018-CS-S1/q9_1.webp"
+      ],
+      "solution": "Let [latex]a=\\angle BAD[/latex], [latex]e=\\angle DEC[/latex], [latex]f=\\angle BFC[/latex]. In quadrilateral ABCD:\n- [latex]\\angle ABC=180^\\circ-a-e[/latex] (from triangle AEB)\n- [latex]\\angle ADC=180^\\circ-a-f[/latex] (from triangle ADF)\n- [latex]\\angle BCD=360^\\circ-a-(180^\\circ-a-e)-(180^\\circ-a-f)=a+e+f[/latex]\nSo [latex]e+f=\\angle BCD-\\angle BAD[/latex].\nAnswer: [latex]\\angle BCD-\\angle BAD[/latex]\nClick here for detail solution by gateoverflow",
+      "image": "images/2018-CS-S1/q9_1.webp"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A six sided unbiased die with four green faces and two red faces is rolled seven times. Which of the following combinations is the most likely outcome of the experiment?",
+      "options": [
+        "Three green faces and four red faces.",
+        "Four green faces and three red faces.",
+        "Five green faces and two red faces.",
+        "Six green faces and one red face"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The number of green faces in 7 rolls is Binomial(7, 2/3). Its most likely value is [latex]\\lfloor(7+1)\\cdot\\frac23\\rfloor=5[/latex].\n(Check: P(5) = [latex]\\binom75\\frac{2^5}{3^7}=\\frac{672}{2187}[/latex] is larger than P(4) = [latex]\\frac{560}{2187}[/latex] and P(6) = [latex]\\frac{448}{2187}[/latex].)\nAnswer: Five green faces and two red faces\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

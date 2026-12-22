@@ -34,6 +34,7 @@ const BRANCH_LABELS = {
   AE: "AE — Aerospace Engg",
   CE: "CE — Civil Engg",
   CH: "CH — Chemical Engg",
+  CS: "CS — Computer Science",
   DA: "DA — Data Science & AI",
   EC: "EC — Electronics & Comm",
   EE: "EE — Electrical Engg",
@@ -82,22 +83,32 @@ export function renderDashboard(appEl, state, actions) {
   }
 
   const qLower = state.searchQuery.trim().toLowerCase();
-  const hasDrawerFilter =
-    state.filterYear !== "all" ||
-    state.filterBranch !== "all" ||
-    state.timerMinutes !== 15;
+  const branchExclMode = state.filterBranchMode === "exclude";
+  const yearExclMode = state.filterYearMode === "exclude";
+  const excludedBranches = Array.isArray(state.excludedBranches) ? state.excludedBranches : [];
+  const excludedYears = Array.isArray(state.excludedYears) ? state.excludedYears : [];
+  const hasBranchFilter = branchExclMode ? excludedBranches.length > 0 : state.filterBranch !== "all";
+  const hasYearFilter = yearExclMode ? excludedYears.length > 0 : state.filterYear !== "all";
+
+  const hasDrawerFilter = hasYearFilter || hasBranchFilter || state.timerMinutes !== 15;
   const hasActiveFilters =
-    state.filterStatus !== "all" ||
-    state.filterYear !== "all" ||
-    state.filterBranch !== "all" ||
-    qLower.length > 0;
+    state.filterStatus !== "all" || hasYearFilter || hasBranchFilter || qLower.length > 0;
 
   const filtered = state.catalog.filter((p) => {
     const isSolved = Boolean(state.progress.attempts[p.id]);
+    const bg = normalizeBranchGroup(p.branch);
     if (state.filterStatus === "solved" && !isSolved) return false;
     if (state.filterStatus === "unsolved" && isSolved) return false;
-    if (state.filterYear !== "all" && String(p.year) !== state.filterYear) return false;
-    if (state.filterBranch !== "all" && normalizeBranchGroup(p.branch) !== state.filterBranch) return false;
+    if (yearExclMode) {
+      if (excludedYears.includes(String(p.year))) return false;
+    } else if (state.filterYear !== "all" && String(p.year) !== state.filterYear) {
+      return false;
+    }
+    if (branchExclMode) {
+      if (excludedBranches.includes(bg)) return false;
+    } else if (state.filterBranch !== "all" && bg !== state.filterBranch) {
+      return false;
+    }
     if (qLower) {
       const hay = `${p.id} ${p.branch} ${p.branch_name} ${p.year}`.toLowerCase();
       if (!hay.includes(qLower)) return false;
@@ -105,7 +116,13 @@ export function renderDashboard(appEl, state, actions) {
     return true;
   });
 
-  const unsolvedPool = state.catalog.filter((p) => !state.progress.attempts[p.id]);
+  const unsolvedPool = state.catalog.filter((p) => {
+    if (state.progress.attempts[p.id]) return false;
+    const bg = normalizeBranchGroup(p.branch);
+    if (branchExclMode && excludedBranches.includes(bg)) return false;
+    if (yearExclMode && excludedYears.includes(String(p.year))) return false;
+    return true;
+  });
   const isCustomTimer = !PRESET_TIMERS.includes(state.timerMinutes);
   const isViewEnter = appEl.dataset.view !== "dashboard";
   appEl.dataset.view = "dashboard";
@@ -120,7 +137,7 @@ export function renderDashboard(appEl, state, actions) {
     state.filterStatus === "unsolved" ? 1 : state.filterStatus === "solved" ? 2 : 0;
   const fromSegIndex = prevStatusSegIndex;
   prevStatusSegIndex = statusSegIndex;
-  const filterKey = `${state.filterStatus}|${state.filterBranch}|${state.filterYear}`;
+  const filterKey = `${state.filterStatus}|${state.filterBranchMode}:${state.filterBranch}:${excludedBranches.join(",")}|${state.filterYearMode}:${state.filterYear}:${excludedYears.join(",")}`;
   const isFilterSwitch = !isViewEnter && lastFilterKey !== null && lastFilterKey !== filterKey;
   lastFilterKey = filterKey;
   const prevSidebarScroll = appEl.querySelector(".os-sidebar")?.scrollTop || 0;
@@ -233,27 +250,105 @@ export function renderDashboard(appEl, state, actions) {
         <div class="sb-section">
           <div class="sb-label">Filter</div>
           <div class="sb-filter-fields">
-            <div class="gpt-select-wrap">
-              <select id="sel-branch" class="gpt-select-native" aria-label="Filter by branch">
-                <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
-                ${branches
-                  .map(
-                    (b) =>
-                      `<option value="${b}" data-meta="${branchCounts[b] || 0}" ${state.filterBranch === b ? "selected" : ""}>${escapeHtml(BRANCH_LABELS[b] || b)}</option>`
-                  )
-                  .join("")}
-              </select>
+            <div class="sb-filter-group">
+              <div class="sb-filter-head">
+                <span class="sb-filter-name">Branch</span>
+                <div class="sb-mode-seg" role="group" aria-label="Branch filter mode">
+                  <button type="button" class="sb-mode-btn ${!branchExclMode ? "active" : ""}" data-branch-mode="include">Include</button>
+                  <button type="button" class="sb-mode-btn is-exclude ${branchExclMode ? "active" : ""}" data-branch-mode="exclude">Exclude</button>
+                </div>
+              </div>
+              <div class="gpt-select-wrap">
+                <select id="sel-branch" class="gpt-select-native" aria-label="${branchExclMode ? "Exclude branch" : "Include branch"}">
+                  ${
+                    branchExclMode
+                      ? `<option value="__none__" data-sep="after" selected>${
+                          excludedBranches.length
+                            ? `${excludedBranches.length} excluded`
+                            : "Hide branches…"
+                        }</option>
+                        ${
+                          excludedBranches.length
+                            ? `<option value="__clear__" data-meta="${excludedBranches.length}" data-sep="after">Show all branches</option>`
+                            : ""
+                        }
+                        ${branches
+                          .map((b) => {
+                            const hidden = excludedBranches.includes(b);
+                            return `<option value="${b}" data-meta="${hidden ? "Hidden" : branchCounts[b] || 0}">${hidden ? "✓ " : ""}${escapeHtml(BRANCH_LABELS[b] || b)}</option>`;
+                          })
+                          .join("")}`
+                      : `<option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterBranch === "all" ? "selected" : ""}>All Branches</option>
+                        ${branches
+                          .map(
+                            (b) =>
+                              `<option value="${b}" data-meta="${branchCounts[b] || 0}" ${state.filterBranch === b ? "selected" : ""}>${escapeHtml(BRANCH_LABELS[b] || b)}</option>`
+                          )
+                          .join("")}`
+                  }
+                </select>
+              </div>
+              ${
+                branchExclMode && excludedBranches.length
+                  ? `<div class="excl-chips">${excludedBranches
+                      .map(
+                        (b) =>
+                          `<button type="button" class="excl-chip" data-remove-ex-branch="${escapeHtml(b)}" title="Show ${escapeHtml(b)} again">− ${escapeHtml(b)} <span aria-hidden="true">×</span></button>`
+                      )
+                      .join("")}</div>`
+                  : ""
+              }
             </div>
-            <div class="gpt-select-wrap">
-              <select id="sel-year" class="gpt-select-native" aria-label="Filter by year">
-                <option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
-                ${years
-                  .map(
-                    (y) =>
-                      `<option value="${y}" data-meta="${yearCounts[y] || 0}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`
-                  )
-                  .join("")}
-              </select>
+
+            <div class="sb-filter-group">
+              <div class="sb-filter-head">
+                <span class="sb-filter-name">Year</span>
+                <div class="sb-mode-seg" role="group" aria-label="Year filter mode">
+                  <button type="button" class="sb-mode-btn ${!yearExclMode ? "active" : ""}" data-year-mode="include">Include</button>
+                  <button type="button" class="sb-mode-btn is-exclude ${yearExclMode ? "active" : ""}" data-year-mode="exclude">Exclude</button>
+                </div>
+              </div>
+              <div class="gpt-select-wrap">
+                <select id="sel-year" class="gpt-select-native" aria-label="${yearExclMode ? "Exclude year" : "Include year"}">
+                  ${
+                    yearExclMode
+                      ? `<option value="__none__" data-sep="after" selected>${
+                          excludedYears.length
+                            ? `${excludedYears.length} excluded`
+                            : "Hide years…"
+                        }</option>
+                        ${
+                          excludedYears.length
+                            ? `<option value="__clear__" data-meta="${excludedYears.length}" data-sep="after">Show all years</option>`
+                            : ""
+                        }
+                        ${years
+                          .map((y) => {
+                            const ys = String(y);
+                            const hidden = excludedYears.includes(ys);
+                            return `<option value="${ys}" data-meta="${hidden ? "Hidden" : yearCounts[y] || 0}">${hidden ? "✓ " : ""}${y}</option>`;
+                          })
+                          .join("")}`
+                      : `<option value="all" data-meta="${totalPapers}" data-sep="after" ${state.filterYear === "all" ? "selected" : ""}>All Years</option>
+                        ${years
+                          .map(
+                            (y) =>
+                              `<option value="${y}" data-meta="${yearCounts[y] || 0}" ${state.filterYear === String(y) ? "selected" : ""}>${y}</option>`
+                          )
+                          .join("")}`
+                  }
+                </select>
+              </div>
+              ${
+                yearExclMode && excludedYears.length
+                  ? `<div class="excl-chips">${excludedYears
+                      .map(
+                        (y) =>
+                          `<button type="button" class="excl-chip" data-remove-ex-year="${escapeHtml(y)}" title="Show ${escapeHtml(y)} again">− ${escapeHtml(y)} <span aria-hidden="true">×</span></button>`
+                      )
+                      .join("")}</div>`
+                  : ""
+              }
             </div>
           </div>
         </div>
@@ -505,8 +600,12 @@ export function renderDashboard(appEl, state, actions) {
     setMobileDrawerOpen(false);
   };
   closeGlassPicker({ immediate: true });
-  enhanceSelect(appEl.querySelector("#sel-branch"), { title: "Filter by Branch" });
-  enhanceSelect(appEl.querySelector("#sel-year"), { title: "Filter by Year" });
+  enhanceSelect(appEl.querySelector("#sel-branch"), {
+    title: branchExclMode ? "Exclude Branches" : "Filter by Branch",
+  });
+  enhanceSelect(appEl.querySelector("#sel-year"), {
+    title: yearExclMode ? "Exclude Years" : "Filter by Year",
+  });
   if (sidebarEl) {
     attachSheetDrag({
       sheetEl: sidebarEl,
@@ -597,6 +696,10 @@ export function renderDashboard(appEl, state, actions) {
     state.filterStatus = "all";
     state.filterYear = "all";
     state.filterBranch = "all";
+    state.filterBranchMode = "include";
+    state.filterYearMode = "include";
+    state.excludedBranches = [];
+    state.excludedYears = [];
     state.searchQuery = "";
     actions.render();
   };
@@ -618,12 +721,70 @@ export function renderDashboard(appEl, state, actions) {
       actions.render();
     })
   );
+  appEl.querySelectorAll("[data-branch-mode]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const next = btn.dataset.branchMode;
+      if (state.filterBranchMode === next) return;
+      state.filterBranchMode = next;
+      if (next === "exclude") state.filterBranch = "all";
+      else state.excludedBranches = [];
+      actions.render();
+    })
+  );
+  appEl.querySelectorAll("[data-year-mode]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const next = btn.dataset.yearMode;
+      if (state.filterYearMode === next) return;
+      state.filterYearMode = next;
+      if (next === "exclude") state.filterYear = "all";
+      else state.excludedYears = [];
+      actions.render();
+    })
+  );
+  appEl.querySelectorAll("[data-remove-ex-branch]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const b = btn.dataset.removeExBranch;
+      state.excludedBranches = state.excludedBranches.filter((x) => x !== b);
+      actions.render();
+    })
+  );
+  appEl.querySelectorAll("[data-remove-ex-year]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const y = btn.dataset.removeExYear;
+      state.excludedYears = state.excludedYears.filter((x) => x !== y);
+      actions.render();
+    })
+  );
   appEl.querySelector("#sel-year")?.addEventListener("change", (e) => {
-    state.filterYear = e.target.value;
+    const val = e.target.value;
+    if (state.filterYearMode === "exclude") {
+      if (val === "__none__") return;
+      if (val === "__clear__") state.excludedYears = [];
+      else if (state.excludedYears.includes(val)) {
+        state.excludedYears = state.excludedYears.filter((x) => x !== val);
+      } else {
+        state.excludedYears = [...state.excludedYears, val].sort((a, b) => Number(b) - Number(a));
+      }
+      actions.render();
+      return;
+    }
+    state.filterYear = val;
     actions.render();
   });
   appEl.querySelector("#sel-branch")?.addEventListener("change", (e) => {
-    state.filterBranch = e.target.value;
+    const val = e.target.value;
+    if (state.filterBranchMode === "exclude") {
+      if (val === "__none__") return;
+      if (val === "__clear__") state.excludedBranches = [];
+      else if (state.excludedBranches.includes(val)) {
+        state.excludedBranches = state.excludedBranches.filter((x) => x !== val);
+      } else {
+        state.excludedBranches = [...state.excludedBranches, val].sort();
+      }
+      actions.render();
+      return;
+    }
+    state.filterBranch = val;
     actions.render();
   });
 

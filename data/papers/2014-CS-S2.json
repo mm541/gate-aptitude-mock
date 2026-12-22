@@ -1,0 +1,189 @@
+{
+  "id": "2014-CS-S2",
+  "year": 2014,
+  "session": 2,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2014-set-2",
+  "fingerprint": "47de6f7cd10714a6",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Choose the most appropriate phrase from the options given below to complete the following sentence.\nIndia is a post-colonial country because",
+      "options": [
+        "it was a former British colony",
+        "Indian Information Technology professionals have colonized the world",
+        "India does not follow any colonial practices",
+        "India has helped other countries gain freedom"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Post-colonial\" describes a country after colonial rule has ended. India is post-colonial because it was earlier a British colony.\nAnswer: it was a former British colony\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Who ___________ was coming to see us this evening?",
+      "options": [
+        "you said",
+        "did you say",
+        "did you say that",
+        "had you said"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Direct question: \"Who did you say was coming to see us this evening?\" \"Did you say\" is the question form, and \"that\" cannot follow when \"who\" is the subject of the clause.\nAnswer: did you say\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Match the columns.\n[latex]\\begin{array}{ll|ll}\\hline &\\textbf{Column 1} & & \\textbf{Column 2 } \\\\\\hline 1.& \\text{eradicate} &P. &\\text{misrepresent}\\\\\\hline 2.&\\text{distort} &Q.& \\text{soak completely}\\\\\\hline 3.&\\text{saturate} &R.& \\text{use}\\\\\\hline 4.&\\text{utilize} &S.& \\text{destroy utterly}\\\\\\hline \\end{array}[/latex]",
+      "options": [
+        "1:S, 2:P, 3:Q, 4:R",
+        "1:P, 2:Q, 3:R, 4:S",
+        "1:Q, 2:R, 3:S, 4:P",
+        "1:S, 2:P, 3:R, 4:Q"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- eradicate = destroy utterly (S)\n- distort = misrepresent (P)\n- saturate = soak completely (Q)\n- utilize = use (R)\nAnswer: 1:S, 2:P, 3:Q, 4:R\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "What is the average of all multiples of 10 from 2 to 198?",
+      "options": [
+        "90",
+        "100",
+        "110",
+        "120"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Multiples of 10 between 2 and 198: 10, 20, ..., 190 (an AP).\nAverage = [latex]\\frac{10+190}{2}=100[/latex]\nAnswer: 100\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The value of [latex]\\sqrt{12+\\sqrt{12+\\sqrt{12+\\dots}}}[/latex] is",
+      "options": [
+        "3.464",
+        "3.932",
+        "4",
+        "4.444"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let [latex]x=\\sqrt{12+x}[/latex] [latex]\\rightarrow[/latex] [latex]x^2-x-12=0[/latex] [latex]\\rightarrow[/latex] (x [latex]-[/latex] 4)(x + 3) = 0.\nx must be positive, so x = 4.\nAnswer: 4\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The old city of Koenigsberg, which had a German majority population before World War 2, is now called Kaliningrad. After the events of the war, Kaliningrad is now a Russian territory and has a predominantly Russian population. It is bordered by the Baltic Sea on the north and the countries of Poland to the south and west and Lithuania to the east respectively. Which of the statements below can be inferred from this passage?",
+      "options": [
+        "Kaliningrad was historically Russian in its ethnic make up",
+        "Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia",
+        "Koenigsberg was renamed Kaliningrad, as that was its original Russian name",
+        "Poland and Lithuania are on the route from Kaliningrad to the rest of Russia"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Kaliningrad is Russian territory, but it is bordered by the Baltic Sea, Poland and Lithuania, so it does not touch the rest of Russia.\nThe passage says nothing about its original name or historic ethnicity, or about the travel route.\nAnswer: Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in North India is twice the number diagnosed last year. Municipal authorities have concluded that measures to control the mosquito population have failed in this region.\nWhich one of the following statements, if true, does not contradict this conclusion?",
+      "options": [
+        "A high proportion of the affected population has returned from neighbouring countries where dengue is prevalent",
+        "More cases of dengue are now reported because of an increase in the Municipal Office's administrative efficiency",
+        "Many more cases of dengue are being diagnosed this year since the introduction of a new and effective diagnostic test",
+        "The number of people with malarial fever (also contracted from mosquito bites) has increased this year"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Options 1, 2, 3 give other reasons for more dengue cases (imported cases, better reporting, better diagnosis), so they weaken the conclusion.\nMore malaria (also mosquito-borne) supports that mosquito control failed, so it does not contradict it.\nAnswer: The number of people with malarial fever has increased this year\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "If [latex]x[/latex] is real and [latex]|x^2-2x+3|=11[/latex], then possible values of [latex]|-x^3+x^2-x|[/latex] include",
+      "options": [
+        "2, 4",
+        "2, 14",
+        "4, 52",
+        "14, 52"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]x^2-2x+3=(x-1)^2+2\\gt0[/latex], so [latex]x^2-2x+3=11\\Rightarrow x^2-2x-8=0\\Rightarrow x=4[/latex] or [latex]x=-2[/latex].\n- x = 4: [latex]|-64+16-4|=52[/latex]\n- x = [latex]-[/latex]2: [latex]|8+4+2|=14[/latex]\nAnswer: 14, 52\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "140",
+      "topic": "Numerical Ability",
+      "text": "The ratio of male to female students in a college for five years is plotted in the following line graph. If the number of female students doubled in 2009, by what percent did the number of male students increase in 2009?",
+      "options": [],
+      "option_images": [],
+      "images": [
+        "images/2014-CS-S2/q9_1.jpg"
+      ],
+      "solution": "From the graph: ratio in 2008 = 2.5, in 2009 = 3.\nLet females in 2008 = F [latex]\\rightarrow[/latex] males = 2.5F. In 2009 females = 2F [latex]\\rightarrow[/latex] males = 3 [latex]\\times[/latex] 2F = 6F.\nIncrease = [latex]\\frac{6F-2.5F}{2.5F}\\times100=140\\%[/latex]\nAnswer: 140\nClick here for detail solution by gateoverflow",
+      "image": "images/2014-CS-S2/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "At what time between 6 a. m. and 7 a. m. will the minute hand and hour hand of a clock make an angle closest to [latex]60^{\\circ}[/latex]?",
+      "options": [
+        "6: 22 a.m.",
+        "6: 27 a.m.",
+        "6: 38 a.m.",
+        "6: 45 a.m."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Angle at 6:m = [latex]|180-5.5m|[/latex].\nSetting it to 60: 5.5m = 120 [latex]\\rightarrow[/latex] m = 21.8 minutes.\nAt 6:22 the angle is 180 [latex]-[/latex] 121 = 59[latex]^\\circ[/latex], the closest among the options.\nAnswer: 6:22 a.m.\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

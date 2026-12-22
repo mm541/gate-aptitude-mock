@@ -1,0 +1,95 @@
+{
+  "id": "2026-CS-2-S4",
+  "year": 2026,
+  "session": 4,
+  "branch": "CS-2",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS-2"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS2.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS2_Keys.pdf",
+  "fingerprint": "81a4ef1427471005",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.1 Expedite, Hasten, Hurry, __________\nFill the blank by choosing a word with a meaning similar to that of the words\ngiven above.\n(A) Accelerate\n(B) Retard\n(C) Provide\n(D) Disable",
+      "image": "images/2026-CS-2-S4/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 A black square PQRS has been cut into two parts. One part of it is shown in\nPanel I. Which one of the shapes in Panel II is the other part?\n(A) (i)\n(B) (ii)\n(C) (iii)\n(D) (iv)",
+      "image": "images/2026-CS-2-S4/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 A day can only be cloudy or sunny. The probability of a day being cloudy is 0.5,\nindependent of the condition on other days. What is the probability that in any\ngiven four days, there will be three cloudy days and one sunny day?\n(A) 1/4\n(B) 3/4\n(C) 2/3\n(D) 3/8",
+      "image": "images/2026-CS-2-S4/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q. 4 The values of Stock A and Stock B on a particular day are Rs. 50 and Rs. 80,\nrespectively. An investor invests Rs. 100 in Stock A and Rs. 80 in Stock B. He\nsells all the stocks the next day when the value of Stock A is Rs. 55 and Stock B\nis Rs. 70. The profit made by the investor is Rs. ________\n(A) 0\n(B) 5\n(C) 10\n(D) 20",
+      "image": "images/2026-CS-2-S4/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\u2018When it peacocks dance.\u2019 Q.5 is raining,\nBased only on this sentence, which one of the following options is necessarily\ntrue?\n(A) Peacocks dance only when it is raining.\n(B) When peacocks dance, it is raining.\n(C) When peacocks are not dancing, it is not raining.\n(D) When it is not raining, peacocks do not dance.",
+      "image": "images/2026-CS-2-S4/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.6 Water : P :: Food : Q\nChoose the P and Q combination from the options below to form a meaningful\nanalogy.\n(A) P = Thirst; Q = Hunger\n(B) P = Drink; Q = Hunger\n(C) P = Thirst; Q = Satiated\n(D) P = Wet; Q = Critic",
+      "image": "images/2026-CS-2-S4/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.7 Two tiles are missing in Panel I. Which one of the options in Panel II is the\nappropriate choice for the missing tiles?\n(A) (i)\n(B) (ii)\n(C) (iii)\n(D) (iv)",
+      "image": "images/2026-CS-2-S4/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 Figures (i) and (ii) represent intercity highway systems. The black dots represent\ncities and the line segments between them represent intercity highways.\nA salesperson needs to make a trip. She needs to start from a city, visit each of the\nremaining cities exactly once, and finally return to the same city from which she\nstarted.\nWhich one of the following options is then true?\n(A) Such a trip is possible for (i), but not for (ii).\n(B) Such a trip is possible for (ii), but not for (i).\n(C) Such a trip is possible for both (i) and (ii).\n(D) Such a trip is possible neither for (i) nor for (ii).",
+      "image": "images/2026-CS-2-S4/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q. 9 The figure in Panel I below is a grid of cells with four rows and four columns.\nThe numbers on the top and on the left represent the number of cells that are to\nbe shaded in that column and row, respectively. Which one of the options shown\nin Panel II below represents the grid shaded correctly?\n(A) (i)\n(B) (ii)\n(C) (iii)\n(D) (iv)",
+      "image": "images/2026-CS-2-S4/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5,\nand 6 is rolled twice in succession and the number on the top face is recorded\neach time. The probability that the sum of the two recorded numbers is a prime\nnumber is ________\n(A) 3\n36\n(B) 13\n36\n15 (C)\n36\n19 (D)\n36",
+      "image": "images/2026-CS-2-S4/q10.png"
+    }
+  ]
+}

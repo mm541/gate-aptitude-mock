@@ -1,0 +1,189 @@
+{
+  "id": "2015-CS-S1",
+  "year": 2015,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2015-set-1",
+  "fingerprint": "883e5103fc43574a",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Didn't you buy ____ when you went shopping?",
+      "options": [
+        "any paper",
+        "much paper",
+        "no paper",
+        "a few paper"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Any\" is used in questions and negatives. \"Paper\" here is uncountable, so \"a few\" is wrong, and \"no\" makes a double negative.\nAnswer: any paper\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Which of the following options is the closest in meaning of the sentence below?\nShe enjoyed herself immensely at the party.",
+      "options": [
+        "She had a terrible time at the party",
+        "She had a horrible time at the party",
+        "She had a terrific time at the party",
+        "She had a terrifying time at the party"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Enjoyed herself immensely\" = had a very good time. \"Terrific\" means excellent here; terrible, horrible and terrifying are negative.\nAnswer: She had a terrific time at the party\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Given Set A=2,3,4,5 and Set B=11,12,13,14,15, two numbers are randomly selected, one from each set. What is the probability that the sum of the two numbers equals 16?",
+      "options": [
+        "0.2",
+        "0.25",
+        "0.3",
+        "0.33"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Total pairs = 4 [latex]\\times[/latex] 5 = 20.\nSum 16: (2, 14), (3, 13), (4, 12), (5, 11) = 4 pairs\nProbability = 4 / 20 = 0.2\nAnswer: 0.2\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Based on the given statements, select the most appropriate option to solve the given question.\nIf two floors in a certain building are 9 feet apart, how many steps are there in a set of stairs that extends from the first floor to the second floor of the building?\nStatements:\nI. Each step is 3/4 foot high.\nII. Each step is 1 foot wide.",
+      "options": [
+        "Statements I alone is sufficient, but statement II alone is not sufficient.",
+        "Statements II alone is sufficient, but statement I alone is not sufficient.",
+        "Both statements together are sufficient, but neither statement alone is sufficient.",
+        "Statements I and II together are not sufficient.?"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Number of steps = height / step height = 9 / (3/4) = 12, so statement I alone answers it.\nThe width of a step does not tell how many steps there are.\nAnswer: Statement I alone is sufficient, but statement II alone is not\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Which one of the following combinations is incorrect?",
+      "options": [
+        "Acquiescence - Submission",
+        "Wheedle - Roundabout",
+        "Flippancy - Lightness",
+        "Profligate - Extravagant"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Wheedle means to coax or flatter someone into doing something. It does not mean roundabout.\nThe other pairs are correct.\nAnswer: Wheedle - Roundabout\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.\n[latex]\\begin{array}{|c|c|c|c|c|} \\hline \\textbf{Q No.} & \\textbf{Marks} &\\textbf{Answered}&\\textbf{Answered}&\\textbf{Not}\\\\&&\\textbf{ Correctly} &\\textbf{Wrongly} & \\textbf{Attempted} \\\\\\hline \\text{1} & \\text{2} &\\text{21} &\\text{17} &\\text{6}\\\\\\hline \\text{2} & \\text{3} &\\text{15} & \\text{27}& \\text{2}\\\\\\hline \\text{3} & \\text{1} &\\text{11} & \\text{29} & \\text{4}\\\\\\hline \\text{4} & \\text{2} &\\text{23} & \\text{18} & \\text{3}\\\\\\hline \\text{5} & \\text{5} &\\text{31} & \\text{12} & \\text{1} \\\\\\hline \\end{array}[/latex]\nWhat is the average of the marks obtained by the class in the examination?",
+      "options": [
+        "2.29",
+        "2.97",
+        "6.795",
+        "8.795"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Marks: 21 [latex]\\times[/latex] 2 + 15 [latex]\\times[/latex] 3 + 11 [latex]\\times[/latex] 1 + 23 [latex]\\times[/latex] 2 + 31 [latex]\\times[/latex] 5 = 42 + 45 + 11 + 46 + 155 = 299\nStudents = 21 + 17 + 6 = 44\nAverage = 299 / 44 = 6.795\nAnswer: 6.795\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Select the alternative meaning of the underlined part of the sentence.\nThe chain snatchers [latex]\\underline{\\text{took to their heels}}[/latex] when the police party arrived.",
+      "options": [
+        "Took shelter in a thick jungle",
+        "Open indiscriminate fire",
+        "Took to flight",
+        "Unconditionally surrendered"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Take to one's heels\" means to run away, i.e. to take flight.\nAnswer: Took to flight\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "The given statement is followed by some courses of action. Assuming the statement to be true, decide the correct option.\nStatement:\nThere has been a significant drop in the water level in the lakes supplying water to the city.\nCourse of action:\nI. The water supply authority should impose a partial cut in supply to tackle the situation.\nII. The government should appeal to all the residents through mass media for minimal use of water.\nIII. The government should ban the water supply in lower areas.",
+      "options": [
+        "Statements I and II follow.",
+        "Statements I and III follow.",
+        "Statements II and III follow.",
+        "All the statements follow."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A partial supply cut (I) and an appeal to save water (II) are sensible ways to manage a shortage.\nBanning supply only in lower areas (III) is unfair and extreme.\nAnswer: Statements I and II follow\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "32",
+      "topic": "Numerical Ability",
+      "text": "The pie chart below has the breakup of the number of students from different departments in an engineering college for the year 2012. The proportion of male to female students in each department is 5:4. There are 40 males in Electrical Engineering. What is the difference between the numbers of female students in the civil department and the female students in the Mechanical department?",
+      "options": [],
+      "option_images": [],
+      "images": [
+        "images/2015-CS-S1/q9_1.jpg"
+      ],
+      "solution": "Electrical = 20% with 40 males. Males : females = 5 : 4, so Electrical total = 40 [latex]\\times[/latex] 9/5 = 72 [latex]\\rightarrow[/latex] college total = 360.\n- Civil (30%) = 108 [latex]\\rightarrow[/latex] females = 108 [latex]\\times[/latex] 4/9 = 48\n- Mechanical (10%) = 36 [latex]\\rightarrow[/latex] females = 16\nDifference = 48 [latex]-[/latex] 16 = 32\nAnswer: 32\nClick here for detail solution by gateoverflow",
+      "image": "images/2015-CS-S1/q9_1.jpg"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "The probabilities that a student passes in mathematics, physics and chemistry are m,p and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m,p,c:\nI. p+m+c=27/20\nII. p+m+c=13/20\nIII. (p)x(m)x(c)=1/10",
+      "options": [
+        "Only relation I is true.",
+        "Only relation II is true.",
+        "Relations II and III are true.",
+        "Relations I and III are true."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "P(exactly 3) = P(at least 2) [latex]-[/latex] P(exactly 2) = 0.5 [latex]-[/latex] 0.4 = 0.1 [latex]\\rightarrow[/latex] pmc = 1/10 (III true).\nP(exactly 1) = 0.75 [latex]-[/latex] 0.5 = 0.25\np + m + c = expected number of subjects passed = 1(0.25) + 2(0.4) + 3(0.1) = 1.35 = 27/20 (I true).\nAnswer: Relations I and III are true\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

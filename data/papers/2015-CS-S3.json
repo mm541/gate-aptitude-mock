@@ -1,0 +1,191 @@
+{
+  "id": "2015-CS-S3",
+  "year": 2015,
+  "session": 3,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2015-set-3",
+  "fingerprint": "7116c610263fd6fe",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "If ROAD is written as URDG, then SWANshould be written as:",
+      "options": [
+        "VXDQ",
+        "VZDQ",
+        "VZDP",
+        "UXDQ"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Each letter moves 3 places forward: R[latex]\\rightarrow[/latex]U, O[latex]\\rightarrow[/latex]R, A[latex]\\rightarrow[/latex]D, D[latex]\\rightarrow[/latex]G.\nS[latex]\\rightarrow[/latex]V, W[latex]\\rightarrow[/latex]Z, A[latex]\\rightarrow[/latex]D, N[latex]\\rightarrow[/latex]Q = VZDQ\nAnswer: VZDQ\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The Tamil version of __________ John Abraham-starrer Madras Cafe __________ cleared by the Censor Board with no cuts last week, but the film's distributor _______ no takers among the exhibitors for a release in Tamilnadu _______ this Friday.",
+      "options": [
+        "Mr., was, found, on",
+        "a, was, found, at",
+        "the, was, found, on",
+        "a, being, find at"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\" the John Abraham-starrer\", \" was cleared\" (passive, singular), \"distributor found \" (past), release \" on this Friday\".\nAnswer: the, was, found, on\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Extreme focus on syllabus and studying for tests has become such a dominant concern of Indian student that they close their minds to anything ___________ to the requirements of the exam.",
+      "options": [
+        "related",
+        "extraneous",
+        "outside",
+        "useful"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Extraneous = irrelevant, unrelated. Students ignore anything not related to the exam.\nAnswer: extraneous\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Select the pair of best expresses a relationship similar to that expressed in the pair:\nChildren : Pediatrician",
+      "options": [
+        "Adult : Orthopaedist",
+        "Females : Gynaecologist",
+        "Kidney : Nephrologist",
+        "Skin : Dermatologist"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A paediatrician treats a group of people (children). Similarly, a gynaecologist treats a group of people (females). The others match an organ with its specialist.\nAnswer: Females : Gynaecologist\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A function f(x) is linear and has a value of 29 at x= -2 and 39 at x=3. Find its value at x=5.",
+      "options": [
+        "59",
+        "45",
+        "43",
+        "35"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Slope = [latex]\\frac{39-29}{3-(-2)}=2[/latex]\nf(5) = 39 + 2 [latex]\\times[/latex] (5 [latex]-[/latex] 3) = 43\nAnswer: 43\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Alexander turned his attention towards India, since he had conquered Persia.\nWhich one of the statements below is logically valid and can be inferred from the above sentence?",
+      "options": [
+        "Alexander would not have turned his attention towards India had he not conquered Persia.",
+        "Alexander was not ready to rest on his laurels, and wanted to march to India.",
+        "Alexander was not completely in control of his army and could command it to move towards India.",
+        "Since Alexander's kingdom extended to Indian borders after the conquest of Persia, he was keen to move further."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Since he had conquered Persia\" gives the cause. So without conquering Persia, he would not have turned to India.\nThe other options add information not in the sentence.\nAnswer: Alexander would not have turned his attention towards India had he not conquered Persia\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The head of newly formed government desires to appoint five of the six selected members P, Q, R, S, T and U to portfolios of Home, Power, Defense, Telecom, and Finance. U does not want any portfolio if S gets one of the five. R wants either Home or Finance or no portfolio. Q says that if S gets Power or Telecom, then she must get the other one. T insists on a portfolio if P gets one.\nWhich is the valid distribution of portfolios?",
+      "options": [
+        "P-Home, Q-Power, R-Defense, S-Telecom, T-Finance",
+        "R-Home, S-Power, P-Defense, Q-Telecom, T-Finance",
+        "P-Home, Q-Power, T-Defense, S-Telecom, U-Finance",
+        "Q-Home, U-Power, T-Defense, R-Telecom, P-Finance"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- Option 1: R gets Defense [latex]\\rightarrow[/latex] invalid.\n- Option 3: U gets a portfolio while S has one [latex]\\rightarrow[/latex] invalid.\n- Option 4: R gets Telecom [latex]\\rightarrow[/latex] invalid.\n- Option 2: R-Home is fine; S-Power with Q-Telecom is fine; U left out; P and T both included [latex]\\rightarrow[/latex] valid.\nAnswer: R-Home, S-Power, P-Defense, Q-Telecom, T-Finance\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Choose the most appropriate equation for the function drawn as thick line, in the plot below.",
+      "options": [
+        "x=y - |y|",
+        "x= -(y -|y|)",
+        "x=y + |y|",
+        "x= -(y + |y|)"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2015-CS-S3/q8_1.jpg"
+      ],
+      "solution": "From the plot: for y [latex]\\gt[/latex] 0, x = 0; for y [latex]\\lt[/latex] 0, the line passes through (2, [latex]-[/latex]1), so x = [latex]-[/latex]2y.\nx = [latex]-[/latex](y [latex]-[/latex] |y|): y [latex]\\gt[/latex] 0 gives 0, and y [latex]\\lt[/latex] 0 gives [latex]-[/latex](y + y) = [latex]-[/latex]2y [latex]\\checkmark[/latex]\nAnswer: x = [latex]-[/latex](y [latex]-[/latex] |y|)\nClick here for detail solution by gateoverflow",
+      "image": "images/2015-CS-S3/q8_1.jpg"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Most experts feel that in spite of possessing all the technical skills required to be a batsman of the highest order, he is unlikely to be so due to lack of requisite temperament. He was guilty of throwing away his wicket several time after working hard to lay a strong foundation. His critics pointed out that until he addressed his problem, success at the highest level will continue to elude him.\nWhich of the statement(s) below is/are logically valid and can be inferred from the above passage?\ni. He was already a successful batsman at the highest level.\nii. He was to improve his temperament in order to become a great batsman.\niii. He failed to make many of his good starts count.\niv. Improving his technical skills will guarantee success.",
+      "options": [
+        "iii and iv",
+        "ii and iii",
+        "i, ii and iii",
+        "ii only"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- i: he has not yet succeeded at the highest level [latex]\\rightarrow[/latex] false\n- ii: he needs to improve his temperament [latex]\\rightarrow[/latex] follows\n- iii: he threw away his wicket after good starts [latex]\\rightarrow[/latex] follows\n- iv: he already has the skills, and the problem is temperament [latex]\\rightarrow[/latex] false\nAnswer: ii and iii\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "NAT",
+      "answer": "2006",
+      "topic": "Numerical Ability",
+      "text": "The exports and imports (in crores of Rs.) of a country from the year 2000 to 2007 are given in the following bar chart. In which year is the combined percentage increase in imports and exports the highest?",
+      "options": [],
+      "option_images": [],
+      "images": [
+        "images/2015-CS-S3/q10_1.jpg"
+      ],
+      "solution": "Combined (exports + imports): 2000: 90, 2001: 110, 2002: 130, 2003: 130, 2004: 150, 2005: 160, 2006: 220, 2007: 230.\nIncreases: 22.2%, 18.2%, 0%, 15.4%, 6.7%, 37.5% (2006), 4.5%.\nAnswer: 2006\nClick here for detail solution by gateoverflow",
+      "image": "images/2015-CS-S3/q10_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "2026-CS-1-S3",
+  "year": 2026,
+  "session": 3,
+  "branch": "CS-1",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS-1"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/CS1_Keys.pdf",
+  "fingerprint": "7deb14941ea0ab2a",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.1 The antonym of the word protagonist is ________.\n(A) agnostic\n(B) antagonist\n(C) arsonist\n(D) anarchist",
+      "image": "images/2026-CS-1-S3/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 The figure shows two 4-tile patterns.\nEither one or both of the patterns can be used any number of times and in any\norientation to construct a new pattern. Which one of the options below cannot be\nconstructed by using only these two 4-tile patterns assuming there are no overlaps\namong them?\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2026-CS-1-S3/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "women\u2019s Q.3 Consider a knock-out badminton singles tournament where there are no\nties. The loser in each game is eliminated from the tournament. Every player\nplays until she is defeated or remains the last undefeated player. The last\nundefeated player is declared the winner of the tournament. If there are 64 players\nin the beginning of the tournament, how many games should be played in total to\ndeclare the winner of the tournament?\n(A) 127\n(B) 64\n(C) 63\n(D) 32",
+      "image": "images/2026-CS-1-S3/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.4 A student needs to enroll for a minimum of 60 credits. A student cannot enroll for\nmore than 70 credits. The credits are divided amongst project and three distinct\nsets of courses namely, core courses, specialization courses, and elective courses.\nIt is compulsory for a student to enroll for exactly 15 credits of core courses and\nexactly 20 credits of project. In addition, a student has to enroll for a minimum of\n10 credits of specialization courses. The maximum credits of elective courses that\na student can enroll for is ______\n(A) 10\n(B) 15\n(C) 20\n(D) 25",
+      "image": "images/2026-CS-1-S3/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.5 \u2018When the teacher is in the room, all students stand silently.\u2019\nIf the above statement is true, which one of the following statements is not\nnecessarily true?\n(A) If any student is not standing silently, then the teacher is not in the room.\n(B) When the teacher is in the room, all students are silent.\n(C) If all students are standing, then the teacher is in the room.\n(D) When the teacher is in the room, all students are standing.",
+      "image": "images/2026-CS-1-S3/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Combinatorics deals with problems involving counting. For example, \u201cHow many\ndistinct arrangements of N distinct objects in M spaces on a circle are possible?\u201d\nis a typical problem in combinatorics. This kind of counting is sometimes used in\nthe modeling of several physical phenomena. Often, in such models, the different\ncombinatorial possibilities are assigned probability values. Assigning probabilities\nenables the computation of the average values of physical quantities.\nConsider the following statements:\nP: Combinatorics is always invoked in the modeling of physical phenomena.\nQ: Modeling some physical phenomena involves assigning probabilities to\ncombinatorial possibilities in order to compute average values of physical\nquantities.\nBased on the passage above, what can be inferred about statements P and Q?\n(A) P is False and Q is False\n(B) P is False and Q is True\n(C) P is True and Q is False\n(D) P is True and Q is True",
+      "image": "images/2026-CS-1-S3/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 In Panel I of the figure below, the front view and top view of a structure are\nshown. Which one of the 3D structures shown in Panel II possesses the views\nshown in Panel I?\n(A) (i)\n(B) (ii)\n(C) (iii)\n(D) (iv)",
+      "image": "images/2026-CS-1-S3/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc46 \ud835\udc3e, \ud835\udc3b (\ud835\udc46) Q.8 For positive real numbers and the function is defined as:\n\ud835\udc3e\n\ud835\udc3b (\ud835\udc46) = max(\ud835\udc46 \u2212 \ud835\udc3e, 0). The max function is defined as:\n\ud835\udc3e\n\ud835\udc4e, when \ud835\udc4e > \ud835\udc4f\nmax(\ud835\udc4e, \ud835\udc4f) = {\n\ud835\udc4f, when \ud835\udc4e \u2264 \ud835\udc4f\nThe graph below shows the plot of a function \ud835\udc41(\ud835\udc46) versus \ud835\udc46.\n\ud835\udc41(\ud835\udc46) can be expressed as _____.\n(A) \ud835\udc3b (\ud835\udc46) \u2212 \ud835\udc3b (\ud835\udc46)\n10 20\n(B) \ud835\udc3b (\ud835\udc46) \u2212 2\ud835\udc3b (\ud835\udc46)\n10 20\n(\ud835\udc46) (\ud835\udc46) (C) \u2212\ud835\udc3b + \ud835\udc3b\n10 20\n(D) \ud835\udc3b (\ud835\udc46) \u2212 \ud835\udc3b (\ud835\udc46)\n15 20",
+      "image": "images/2026-CS-1-S3/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "In the 2020 summer Olympics\u2019 Javelin throw finals, Neeraj Chopra exhibited a Q.9\nspectacular performance to win the gold medal. The silver medal was won by\nJakub Vadlejch and the bronze medal was won by Vitezlav Vesely. There were\nsix rounds of throws with each athlete having one throw per round. The best of\nall the throws of each athlete is considered for the medal. Following were the\nobservations about the throws:\ni. The first and second rounds were dominated by Neeraj Chopra with a gold\nmedal performance in his second throw, while the other two athletes did\nnot have any medal winning throws in these rounds.\nii. The throws in the last round by both Jakub Vadlejch and Vitezlav Vesely\nwere fouls and were not considered for scoring.\niii. After four rounds, Vitezlav Vesely was in the second position and could\nnot improve upon his best throw in the succeeding rounds.\niv. In the fourth round, the throw by Jakub Vadlejch was the best in that\nround.\nIn which round did Vitezlav Vesely have his best throw?\n(A) Third\n(B) Fourth\n(C) Fifth\n(D) Sixth",
+      "image": "images/2026-CS-1-S3/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5,\nand 6 is rolled twice in succession and the number on the top face is recorded\neach time. The probability that the number appearing in the second roll is an\ninteger multiple of the number appearing in the first roll is __________\n1 (A)\n6\n5 (B)\n18\n7 (C)\n18\n5 (D)\n6",
+      "image": "images/2026-CS-1-S3/q10.png"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "2019-CS-S1",
+  "year": 2019,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2019",
+  "fingerprint": "5414b991b6e863a1",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "The expenditure on the project __________ as follows: equipment Rs.20 lakhs, salaries Rs.12 lakhs, and contingency Rs.3 lakhs.",
+      "options": [
+        "break down",
+        "break",
+        "breaks down",
+        "breaks"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The subject \"the expenditure\" is singular, so the verb must be singular: breaks down (meaning \"is divided into\" the listed parts).\nAnswer: breaks down\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "The search engine's business model ____ around the fulcrum of trust.",
+      "options": [
+        "revolves",
+        "plays",
+        "sinks",
+        "bursts"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A fulcrum is a pivot point; something revolves around a pivot. The business model revolves around trust.\nAnswer: revolves\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Two cars at the same time from the same location and go in the same direction. The speed of the first car is 50 km/h and the speed of the second car is 60 km/h. The number of hours it takes for the distance between the two cars to be 20 km is _____.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Both start together in the same direction, so the gap grows at the relative speed 60 [latex]-[/latex] 50 = 10 km/h.\nTime for a 20 km gap = 20 / 10 = 2 hours.\nAnswer: 2\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "Ten friends planned to share equally the cost of buying a gift for their teacher. When two of them decided not to contribute, each of the other friends had to pay Rs. 150 more. The cost of the gift was Rs. ___",
+      "options": [
+        "666",
+        "3000",
+        "6000",
+        "12000"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let the cost be x. Planned share = x/10; actual share = x/8.\n[latex]\\frac x8-\\frac x{10}=150\\Rightarrow\\frac{x}{40}=150\\Rightarrow x=6000[/latex]\nAnswer: 6000\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "A court is to a judge as _________ is to a teacher.",
+      "options": [
+        "a student",
+        "a punishment",
+        "a syllabus",
+        "a school"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A judge works in a court; a teacher works in a school (workplace relation).\nAnswer: a school\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The police arrested four criminals - P, Q, R and S. The criminals knew each other. They made the following statements:\nP says \"Q committed the crime.\"\nQ says \"S committed the crime.\"\nR says \" I did not do it.\"\nS says \"What Q said about me is false\".\nAssume only one of the arrested four committed the crime and only one of the statements made above is true. Who committed the crime?",
+      "options": [
+        "P",
+        "R",
+        "S",
+        "Q"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Check each suspect (exactly one statement must be true):\n- R did it : P's statement (Q did it) false, Q's (S did it) false, R's \"I did not do it\" false, S's \"Q's statement is false\" true [latex]\\rightarrow[/latex] exactly one true True\n- If P, Q or S did it, two statements become true (e.g. S did it makes Q's and R's statements true).\nAnswer: R\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In the given diagram, teachers are represented in the triangle, researchers in the circle and administrators in the rectangle. Out of the total number of the people, the percentage of administrators shall be in the range of _______",
+      "options": [
+        "0 to 15",
+        "16 to 30",
+        "31 to 45",
+        "46 to 60"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2019-CS-S1/q7_1.jpg"
+      ],
+      "solution": "Total people = 70 + 10 + 20 + 20 + 40 = 160.\nAdministrators (the rectangle) = 10 + 20 + 20 = 50.\nPercentage = 50/160 [latex]\\times[/latex] 100 = 31.25% [latex]\\rightarrow[/latex] in the range 31 to 45.\nAnswer: 31 to 45\nClick here for detail solution by gateoverflow",
+      "image": "images/2019-CS-S1/q7_1.jpg"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "\"A recent High Court judgement has sought to dispel the idea of begging as a disease - which leads to its stigmatization and criminalization - and to regard it as a symptom. The underlying disease is the failure of the state to protect citizens who fall through the social security net.\"\nWhich one of the following statements can be inferred from the given passage?",
+      "options": [
+        "Beggars are lazy people who beg because they are unwilling to work",
+        "Beggars are created because of the lack of social welfare schemes",
+        "Begging is an offence that has to be dealt with firmly",
+        "Begging has to be banned because it adversely affects the welfare of the state"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The passage says begging is a symptom of the state's failure to protect people who fall through the social security net. So beggars arise because of a lack of social welfare.\nThe other options blame the beggars or call for punishment, which contradicts the passage.\nAnswer: Beggars are created because of the lack of social welfare schemes\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In a college, there are three student clubs, 60 students are only in the Drama club, 80 students are only in the Dance club, 30 students are only in Maths club, 40 students are in both Drama and Dance clubs, 12 students are in both Dance and Maths clubs, 7 students are in both Drama and Maths clubs, and 2 students are in all clubs. If 75% of the students in the college are not in any of these clubs, then the total number of students in the college is _____.",
+      "options": [
+        "1000",
+        "975",
+        "900",
+        "225"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The \"both\" counts include the 2 students in all three clubs, so the exactly-two counts are 38, 10 and 5.\nStudents in clubs = 60 + 80 + 30 (only one) + 38 + 10 + 5 (exactly two) + 2 (all three) = 225.\nThese are 25% of the college, so total = 225 / 0.25 = 900.\nAnswer: 900\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Three of the five students are allocated to a hostel put in special requests to the warden, Given the floor plan of the vacant rooms, select the allocation plan that will accommodate all their requests.\nRequest by X: Due to pollen allergy, I want to avoid a wing next to the garden.\nRequest by Y: I want to live as far from the washrooms as possible, since I am very mich sensitive to smell.\nRequest by Z: I believe in Vaastu and so I want to stay in South-West wing.\nThe shaded rooms are already occupied. WR is washroom",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2019-CS-S1/q10_1.jpg"
+      ],
+      "solution": "In the plan, N is towards the top-left, so the bottom wing is the South-West wing; the garden is along the right wing; washrooms are at the left corners.\n- Z must be in the bottom (SW) wing: in A and B, Z is in the left wing; in C, Z is at the top right False.\n- In D: Z is in the bottom wing True, Y is on the right side far from both washrooms True, X is in the bottom wing, not next to the garden True.\nAnswer: D\nClick here for detail solution by gateoverflow",
+      "image": "images/2019-CS-S1/q10_1.jpg"
+    }
+  ]
+}

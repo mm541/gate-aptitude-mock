@@ -1,0 +1,95 @@
+{
+  "id": "2024-CS-2-S6",
+  "year": 2024,
+  "session": 6,
+  "branch": "CS-2",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS-2"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS224S6.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2024/CS2FinalAnswerKey.pdf",
+  "fingerprint": "f5b761c8fcd35a80",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "If \u2018\u2192\u2019 denotes increasing order of intensity, then the meaning of the words Q.1\n[walk \u2192 jog \u2192 sprint] is analogous to [bothered \u2192 ________ \u2192 daunted].\nWhich one of the given options is appropriate to fill the blank?\n(A) phased\n(B) phrased\n(C) fazed\n(D) fused",
+      "image": "images/2024-CS-2-S6/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.2 Two wizards try to create a spell using all the four elements, water, air, fire, and\nearth. For this, they decide to mix all these elements in all possible orders. They\nalso decide to work independently. After trying all possible combination of\nelements, they conclude that the spell does not work.\nHow many attempts does each wizard make before coming to this conclusion,\nindependently?\n(A) 24\n(B) 48\n(C) 16\n(D) 12",
+      "image": "images/2024-CS-2-S6/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.3 In an engineering college of 10,000 students, 1,500 like neither their core branches\nnor other branches. The number of students who like their core branches is 1/4 th of\nthe number of students who like other branches. The number of students who like\nboth their core and other branches is 500.\nThe number of students who like their core branches is\n(A) 1,800\n(B) 3,500\n(C) 1,600\n(D) 1,500",
+      "image": "images/2024-CS-2-S6/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "\ud835\udc65 \ud835\udc66, Q.4 For positive non-zero real variables and if\n\ud835\udc65+\ud835\udc66 1\nln ( ) = [ln\u2061(\ud835\udc65) + ln\u2061(\ud835\udc66)]\n2 2\n\ud835\udc65 \ud835\udc66\n+ then, the value of is\n\ud835\udc66 \ud835\udc65\n(A) 1\n(B) 1/2\n(C) 2\n(D) 4",
+      "image": "images/2024-CS-2-S6/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 In the sequence 6, 9, 14, x , 30, 41, a possible value of \ud835\udc65 is\n(A) 25\n(B) 21\n(C) 18\n(D) 20\n\u2013 Q.6 Q.10 Carry TWO marks Each",
+      "image": "images/2024-CS-2-S6/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.6 Sequence the following sentences in a coherent passage.\nP: This fortuitous geological event generated a colossal amount of energy and\nheat that resulted in the rocks rising to an average height of 4 km across the\ncontact zone.\nQ: Thus, the geophysicists tend to think of the Himalayas as an active geological\nevent rather than as a static geological feature.\nR: The natural process of the cooling of this massive edifice absorbed large\nquantities of atmospheric carbon dioxide, altering the earth\u2019s atmosphere and\nmaking it better suited for life.\nS: Many millennia ago, a breakaway chunk of bedrock from the Antarctic Plate\ncollided with the massive Eurasian Plate.\n(A) QPSR\n(B) QSPR\n(C) SPRQ\n(D) SRPQ",
+      "image": "images/2024-CS-2-S6/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.7 A person sold two different items at the same price. He made 10% profit in one\nitem, and 10% loss in the other item. In selling these two items, the person made a\ntotal of\n(A) 1% profit\n(B) 2% profit\n(C) 1% loss\n(D) 2% loss",
+      "image": "images/2024-CS-2-S6/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8 The pie charts depict the shares of various power generation technologies in the\ntotal electricity generation of a country for the years 2007 and 2023.\nYear Year\nSolar\n2007 5% 2023\nSolar Coal\nCoal 20% 20%\nHydro\n35%\n30%\nGas\n15%\nHydro\nGas 35%\n25%\nWind\nWind\n10%\n5%\nThe renewable sources of electricity generation consist of Hydro, Solar and Wind.\nAssuming that the total electricity generated remains the same from 2007 to 2023,\nwhat is the percentage increase in the share of the renewable sources of electricity\ngeneration over this period?\n(A) 25%\n(B) 50%\n(C) 77.5%\n(D) 62.5%",
+      "image": "images/2024-CS-2-S6/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.9 A cube is to be cut into 8 pieces of equal size and shape. Here, each cut should be\nstraight and it should not stop till it reaches the other end of the cube.\nThe minimum number of such cuts required is\n(A) 3\n(B) 4\n(C) 7\n(D) 8",
+      "image": "images/2024-CS-2-S6/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.10 In the 4 \u00d7 4 array shown below, each cell of the first three rows has either a\ncross (X) or a number.\nThe number in a cell represents the count of the immediate neighboring cells\n(left, right, top, bottom, diagonals) NOT having a cross (X). Given that the last row\nhas no crosses (X), the sum of the four numbers to be filled in the last row is\n(A) 11\n(B) 10\n(C) 12\n(D) 9\n\u2013 Q.11 Q.35 Carry ONE mark Each\nConsider a computer with a 4 MHz processor. Its DMA controller can transfer",
+      "image": "images/2024-CS-2-S6/q10.png"
+    }
+  ]
+}

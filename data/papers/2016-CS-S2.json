@@ -1,0 +1,194 @@
+{
+  "id": "2016-CS-S2",
+  "year": 2016,
+  "session": 2,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2016-set-2",
+  "fingerprint": "0821183a9e252c96",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "The man who is now Municipal Commissioner worked as _____________",
+      "options": [
+        "the security guard at a university",
+        "a security guard at the university",
+        "a security guard at university",
+        "the security guard at the university"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "He was a security guard (one of several, not a specific one) at the university (the particular university in the context).\nAnswer: a security guard at the university\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Nobody knows how the Indian cricket team is going to cope with the difficult and seamer-friendly wickets in Australia.\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+      "options": [
+        "Put up with.",
+        "Put in with.",
+        "Put down to.",
+        "Put up against."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "To cope with something means to manage or tolerate it, i.e. to put up with it.\nAnswer: Put up with\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Find the odd one in the following group of words.\nmock, deride, praise, jeer",
+      "options": [
+        "Mock",
+        "Deride",
+        "Praise",
+        "Jeer"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Mock, deride and jeer all mean to make fun of someone. Praise is the opposite.\nAnswer: Praise\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Pick the odd one from the following options.",
+      "options": [
+        "CADBE",
+        "JHKIL",
+        "XVYWZ",
+        "ONPMQ"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Letter positions:\n- CADBE = 3, 1, 4, 2, 5 (steps [latex]-[/latex]2, +3, [latex]-[/latex]2, +3)\n- JHKIL = 10, 8, 11, 9, 12 (same steps)\n- XVYWZ = 24, 22, 25, 23, 26 (same steps)\n- ONPMQ = 15, 14, 16, 13, 17 (different steps)\nAnswer: ONPMQ\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "In a quadratic function, the value of the product of the roots [latex](\\\\alpha ,\\\\beta )[/latex] is 4. Find the value of\n[latex]\\\\frac{\\\\alpha^{n}+\\\\beta^{n}}{\\\\alpha^{-n}+\\\\beta^{-n}}[/latex]",
+      "options": [
+        "[latex]n^4[/latex]",
+        "[latex]4^n[/latex]",
+        "[latex]2^{2n-1}[/latex]",
+        "[latex]4^{n-1}[/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "[latex]\\alpha^{-n}+\\beta^{-n}=\\frac{\\alpha^n+\\beta^n}{(\\alpha\\beta)^n}[/latex], so the ratio is [latex](\\alpha\\beta)^n=4^n[/latex].\nAnswer: [latex]4^n[/latex]\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Numerical Ability",
+      "text": "Among 150 faculty members in an institute, 55 are connected with each other through Facebook and 85 are connected through Whatsapp. 30 faculty members do not have Facebook or Whatsapp accounts. The numbers of faculty members connected only through Facebook accounts is _______.",
+      "options": [
+        "35",
+        "45",
+        "64",
+        "90"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Members with at least one account = 150 [latex]-[/latex] 30 = 120.\nBoth = 55 + 85 [latex]-[/latex] 120 = 20.\nOnly Facebook = 55 [latex]-[/latex] 20 = 35.\nAnswer: 35\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "Computers were invented for performing only high-end useful computations. However, it is no understatement that they have taken over our world today. The internet, for example, is ubiquitous. Many believe that the internet itself is an unintended consequence of the original invention. With the advent of mobile computing on our phones, a whole new dimension is now enabled. One is left wondering if all these developments are good or, more importantly, required.\nWhich of the statement(s) below is/are logically valid and can be inferred from the above paragraph?\n(i) The author believes that computers are not good for us.\n(ii) Mobile computers and the internet are both intended inventions.",
+      "options": [
+        "(i) only",
+        "(ii) only",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Checking each statement:\n- (i): the author only wonders whether these developments are good or needed; he does not say computers are bad False\n- (ii): the passage calls the internet an unintended consequence False\nAnswer: Neither (i) nor (ii)\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "All hill-stations have a lake. Ooty has two lakes.\nWhich of the statement(s) below is/are logically valid and can be inferred from the above sentences?\n(i). Ooty is not a hill-station.\n(ii). No hill-station can have more than one lake.",
+      "options": [
+        "(i) only.",
+        "(ii) only.",
+        "Both (i) and (ii)",
+        "Neither (i) nor (ii)"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"All hill-stations have a lake\" means at least one lake; having two lakes does not contradict it. So Ooty can still be a hill-station, and hill-stations can have more than one lake.\nAnswer: Neither (i) nor (ii)\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "In a 2x4 rectangle grid shown below, each cell is rectangle. How many rectangles can be observed in the grid?\n[latex]\\begin{array}{|c|c|c|c|c|}\\hline{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}\\\\\\hline{}&{}&{}&\\\\\\hline\\end{array}[/latex]",
+      "options": [
+        "21",
+        "27",
+        "30",
+        "36"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "A rectangle is fixed by choosing 2 of the 3 horizontal lines and 2 of the 5 vertical lines:\n[latex]\\binom32\\times\\binom52=3\\times10=30[/latex]\nAnswer: 30\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "",
+      "options": [
+        "[latex]f(x) = 1 - |x - 1|[/latex]",
+        "[latex]f(x) = 1 + |x - 1|[/latex]",
+        "[latex]f(x) = 2 - |x - 1|[/latex]",
+        "[latex]f(x) = 2+ |x - 1|[/latex]"
+      ],
+      "option_images": [],
+      "images": [
+        "images/2016-CS-S2/q10_1.jpg"
+      ],
+      "solution": "The graph is a \"tent\": maximum value 2 at x = 1, slope +1 on the left and [latex]-[/latex]1 on the right (f([latex]-[/latex]3) = [latex]-[/latex]2, f(3) = 0).\nThat is [latex]f(x)=2-|x-1|[/latex] (check: f([latex]-[/latex]3) = 2 [latex]-[/latex] 4 = [latex]-[/latex]2, f(3) = 2 [latex]-[/latex] 2 = 0).\nAnswer: [latex]f(x)=2-|x-1|[/latex]\nClick here for detail solution by gateoverflow",
+      "image": "images/2016-CS-S2/q10_1.jpg"
+    }
+  ]
+}

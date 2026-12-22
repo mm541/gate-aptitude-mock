@@ -1,0 +1,95 @@
+{
+  "id": "2025-CS-2-S2",
+  "year": 2025,
+  "session": 2,
+  "branch": "CS-2",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS-2"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2025/CS22025.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/2025_Key/CS2_Keys.pdf",
+  "fingerprint": "ec9a9d316887728e",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Despite his initial hesitation, Rehman\u2019s _________ to contribute to the success of Q.1\nthe project never wavered.\nSelect the most appropriate option to complete the above sentence.\n(A) ambivalence\n(B) satisfaction\n(C) resolve\n(D) revolve",
+      "image": "images/2025-CS-2-S2/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 Bird : Nest :: Bee : _______\nSelect the correct option to complete the analogy.\n(A) Kennel\n(B) Hammock\n(C) Hive\n(D) Lair",
+      "image": "images/2025-CS-2-S2/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "\ud835\udc43\ud835\udc52 \ud835\udc65 = \ud835\udc44\ud835\udc52 \u2212\ud835\udc65 \ud835\udc65, Q.3 If for all real values of which one of the following statements is\ntrue?\n(A) \ud835\udc43=\ud835\udc44=0\n(B) \ud835\udc43=\ud835\udc44=1\n\ud835\udc43 = 1; \ud835\udc44 = \u22121 (C)\n(D) \ud835\udc43\n=0\n\ud835\udc44",
+      "image": "images/2025-CS-2-S2/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 The paper as shown in the figure is folded to make a cube where each square\ncorresponds to a particular face of the cube. Which one of the following options\ncorrectly represents the cube?\nNote: The figures shown are representative.\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2025-CS-2-S2/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "\ud835\udc5d \ud835\udc5d Q.5 Let and denote two arbitrary prime numbers. Which one of the following\n1 2\nstatements is correct for all values of \ud835\udc5d and \ud835\udc5d ? 1 2\n(A) \ud835\udc5d + \ud835\udc5d is not a prime number. 1 2\n(B) \ud835\udc5d \ud835\udc5d is not a prime number. 1 2\n\ud835\udc5d + \ud835\udc5d + 1 (C) is a prime number.\n1 2\n(D) \ud835\udc5d \ud835\udc5d + 1 is a prime number. 1 2",
+      "image": "images/2025-CS-2-S2/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Based only on the conversation below, identify the logically correct inference:\n\u201cEven if I had known that you were in the hospital, I would not have gone there to\nsee you\u201d, Ramya told Josephine.\n(A) Ramya knew that Josephine was in the hospital.\n(B) Ramya did not know that Josephine was in the hospital.\n(C) Ramya and Josephine were once close friends; but now, they are not.\n(D) Josephine was in the hospital due to an injury to her leg.",
+      "image": "images/2025-CS-2-S2/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.7 If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively then, which\none among the given options is the most appropriate code for BEACH ?\n(A) CEADP\n(B) IDBFC\n(C) JGIBC\n(D) IBCEC",
+      "image": "images/2025-CS-2-S2/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.8 Which one of the following options is correct for the given data in the table?\nIteration (i) 0 1 2 3\nInput (I) 20 \u22124 10 15\nOutput (X) 20 16 26 41\nOutput (Y) 20 \u221280 \u2212800 \u221212000\n(A) \ud835\udc4b(\ud835\udc56) = \ud835\udc4b(\ud835\udc56 \u2212 1) + \ud835\udc3c(\ud835\udc56); \ud835\udc4c(\ud835\udc56) = \ud835\udc4c(\ud835\udc56 \u2212 1)\ud835\udc3c(\ud835\udc56); \ud835\udc56>0\n(B) \ud835\udc4b(\ud835\udc56) = \ud835\udc4b(\ud835\udc56 \u2212 1)\ud835\udc3c(\ud835\udc56); \ud835\udc4c(\ud835\udc56) = \ud835\udc4c(\ud835\udc56 \u2212 1) + \ud835\udc3c(\ud835\udc56); \ud835\udc56>0\n\ud835\udc4b(\ud835\udc56) = \ud835\udc4b(\ud835\udc56 \u2212 1)\ud835\udc3c(\ud835\udc56); \ud835\udc4c(\ud835\udc56) = \ud835\udc4c(\ud835\udc56 \u2212 1)\ud835\udc3c(\ud835\udc56); \ud835\udc56>0 (C)\n(D) \ud835\udc4b(\ud835\udc56) = \ud835\udc4b(\ud835\udc56 \u2212 1) + \ud835\udc3c(\ud835\udc56); \ud835\udc4c(\ud835\udc56) = \ud835\udc4c(\ud835\udc56 \u2212 1)\ud835\udc3c(\ud835\udc56 \u2212 1); \ud835\udc56>0",
+      "image": "images/2025-CS-2-S2/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.9 In the given figure, PQRS is a square of side 2 cm and PLMN is a rectangle. The\ncorner L of the rectangle is on the side QR. Side MN of the rectangle passes through\nthe corner S of the square.\n2 What is the area (in cm ) of the rectangle PLMN?\nNote: The figure shown is representative.\nN\nP S\nM\nQ R\nL\n(A) 2\u221a2\n(B) 2\n(C) 8\n(D) 4",
+      "image": "images/2025-CS-2-S2/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.10 The diagram below shows a river system consisting of 7 segments, marked P, Q, R,\nS, T, U, and V. It splits the land into 5 zones, marked Z1, Z2, Z3, Z4, and Z5. We\nneed to connect these zones using the least number of bridges. Out of the following\noptions, which one is correct?\nNote: The figure shown is representative.\nZ3 Z2\nR\nV\nT P\nQ Z4\nZ1 U\nZ5 S\n(A) Bridges on P, Q, and T\n(B) Bridges on P, Q, S, and T\n(C) Bridges on Q, R, T, and V\n(D) Bridges on P, Q, S, U, and V",
+      "image": "images/2025-CS-2-S2/q10.png"
+    }
+  ]
+}

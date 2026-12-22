@@ -1,0 +1,192 @@
+{
+  "id": "2013-CS-S1",
+  "year": 2013,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "source": "practicepaper",
+  "source_url": "https://practicepaper.in/gate-cse/gate-cse-2013",
+  "fingerprint": "58b8b528e74ce55d",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Verbal Ability",
+      "text": "Which one of the following options is the closest in meaning to the word given below?\nNadir",
+      "options": [
+        "Highest",
+        "Lowest",
+        "Medium",
+        "Integration"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Nadir = the lowest point (opposite of zenith).\nAnswer: Lowest\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Complete the sentence:\nUniversalism is to particularism as diffuseness is to ________.",
+      "options": [
+        "specificity",
+        "neutrality",
+        "generality",
+        "adaptation"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Universalism and particularism are opposite cultural dimensions. The opposite of diffuseness is specificity.\nAnswer: specificity\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "What will be the maximum sum of 44, 42, 40, ... ?",
+      "options": [
+        "502",
+        "504",
+        "506",
+        "500"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "The sum is largest when we stop before the terms become negative: 44 + 42 + ... + 2 (+ 0).\n= 2(22 + 21 + ... + 1) = 2 [latex]\\times[/latex] 253 = 506\nAnswer: 506\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "topic": "Verbal Ability",
+      "text": "Were you a bird, you ______ in the sky.",
+      "options": [
+        "would fly",
+        "shall fly",
+        "should fly",
+        "shall have flown"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"Were you a bird\" is an unreal condition (= If you were a bird), so the result uses \"would\": you would fly.\nAnswer: would fly\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Verbal Ability",
+      "text": "Choose the grammatically INCORRECT sentence:",
+      "options": [
+        "He is of Asian origin.",
+        "They belonged to Africa.",
+        "She is an European.",
+        "They migrated from India to Australia."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "\"European\" starts with a \"yoo\" sound (a consonant sound), so it takes \"a\": a European.\nAnswer: She is an European\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "Find the sum of the expression\n[latex] \\frac{1}{\\sqrt{1}+\\sqrt{2}}+\\frac{1}{\\sqrt{2}+\\sqrt{3}}+\\frac{1}{\\sqrt{3}+\\sqrt{4}}+............+\\frac{1}{\\sqrt{80}+\\sqrt{81}} [/latex]",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Rationalise: [latex]\\frac{1}{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k[/latex]\nThe sum telescopes: [latex]\\sqrt{81}-\\sqrt1=9-1=8[/latex]\nAnswer: 8\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Numerical Ability",
+      "text": "Out of all the 2-digit integers between 1 and 100, a 2-digit number has to be selected at random. What is the probability that the selected number is not divisible by 7 ?",
+      "options": [
+        "[latex] \\left(\\dfrac{13}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{12}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{78}{90}\\right) [/latex]",
+        "[latex] \\left(\\dfrac{77}{90}\\right) [/latex]"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Two-digit numbers: 10 to 99 = 90. Multiples of 7: 14, 21, ..., 98 = 13.\nNot divisible = 90 [latex]-[/latex] 13 = 77 [latex]\\rightarrow[/latex] probability 77/90\nAnswer: 77/90\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "topic": "Verbal Ability",
+      "text": "After several defeats in wars, Robert Bruce went in exile and wanted to commit suicide. Just before committing suicide, he came across a spider attempting tirelessly to have its net. Time and again, the spider failed but that did not deter it to refrain from making attempts. Such attempts by the spider made Bruce curious. Thus, Bruce started observing the near-impossible goal of the spider to have the net. Ultimately, the spider succeeded in having its net despite several failures. Such act of the spider encouraged Bruce not to commit suicide. And then, Bruce went back again and won many a battle, and the rest is history.\nWhich one of the following assertions is best supported by the above information?",
+      "options": [
+        "Failure is the pillar of success.",
+        "Honesty is the best policy.",
+        "Life begins and ends with adventures.",
+        "No adversity justifies giving up hope."
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Bruce was about to give up but the spider's persistence gave him hope, and he went on to win. The message: no difficulty justifies losing hope.\nAnswer: No adversity justifies giving up hope\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "C",
+      "topic": "Numerical Ability",
+      "text": "A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist in km/h during his entire journey is",
+      "options": [
+        "36",
+        "30",
+        "24",
+        "18"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Let total distance = D.\n- Train D/2 at 60: D/120\n- Bus D/4 at 30: D/120\n- Cycle D/4 at 10: D/40 = 3D/120\nTotal time = 5D/120 = D/24 [latex]\\rightarrow[/latex] average speed = 24 km/h\nAnswer: 24\nClick here for detail solution by gateoverflow",
+      "image": ""
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "topic": "Numerical Ability",
+      "text": "The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of the current wages and the working hours decrease by 1/24 of the current period, then the new cost of erection in Rs. Is",
+      "options": [
+        "16500",
+        "15180",
+        "11000",
+        "10120"
+      ],
+      "option_images": [],
+      "images": [],
+      "solution": "Cost [latex]\\propto[/latex] wage per day [latex]\\times[/latex] working time.\nNew cost = [latex]13200\\times\\frac65\\times\\frac{23}{24}=13200\\times1.15=15180[/latex]\nAnswer: 15180\nClick here for detail solution by gateoverflow",
+      "image": ""
+    }
+  ]
+}

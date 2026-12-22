@@ -38,6 +38,7 @@ const BRANCH_FULL_NAMES = {
   AE: "Aerospace Engineering",
   CE: "Civil Engineering",
   CH: "Chemical Engineering",
+  CS: "Computer Science & IT",
   DA: "Data Science & AI",
   EC: "Electronics & Communication",
   EE: "Electrical Engineering",

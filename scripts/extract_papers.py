@@ -50,6 +50,7 @@ def parse_pages_bbox(pdf_path, max_pages=12):
         stderr=subprocess.DEVNULL,
     )
     xml_str = re.sub(r'\sxmlns="[^"]+"', "", xml_str, count=1)
+    xml_str = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", xml_str)
     root = ET.fromstring(xml_str)
     pages = []
     for p_idx, page_el in enumerate(root.findall(".//page"), start=1):

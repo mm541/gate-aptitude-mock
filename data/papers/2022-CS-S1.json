@@ -1,0 +1,95 @@
+{
+  "id": "2022-CS-S1",
+  "year": 2022,
+  "session": 1,
+  "branch": "CS",
+  "branch_name": "Computer Science & Information Technology",
+  "same_session_branches": [
+    "CS"
+  ],
+  "qp_url": "https://gate2026.iitg.ac.in/doc/download/2022/cs_2022.pdf",
+  "key_url": "https://gate2026.iitg.ac.in/doc/download/Answer_keys2022/cs_2022.pdf",
+  "fingerprint": "10853671d066eb3c",
+  "questions": [
+    {
+      "qno": 1,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.1 The _________ is too high for it to be considered _________.\n(A) fair / fare\n(B) faer / fair\n(C) fare / fare\n(D) fare / fair",
+      "image": "images/2022-CS-S1/q1.png"
+    },
+    {
+      "qno": 2,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "C",
+      "text": "Q.2 A function y(x) is defined in the interval [0, 1] on the \ud835\udc65-axis as\n1\n\u23a7 2 if 0 \u2264 \ud835\udc65 <\n3 \u23aa\n1 3\n\ud835\udc66(\ud835\udc65 ) = 3 if \u2264\ud835\udc65<\n3 4 \u23a8\n3 \u23aa\n1 if \u2264\ud835\udc65\u22641\n\u23a9 4\nWhich one of the following is the area under the curve for the interval [0, 1] on\nthe \ud835\udc65-axis?\n(A) 5\n6\n(B) 6\n5\n(C) 13\n6\n(D) 6\n13",
+      "image": "images/2022-CS-S1/q2.png"
+    },
+    {
+      "qno": 3,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.3 Let r be a root of the equation \ud835\udc65 + 2\ud835\udc65 + 6 = 0.\nThen the value of the expression (\ud835\udc5f + 2)(\ud835\udc5f + 3)(\ud835\udc5f + 4)(\ud835\udc5f + 5) is\n(A) 51\n(B) \u221251\n(C) 126\n(D) \u2212126",
+      "image": "images/2022-CS-S1/q3.png"
+    },
+    {
+      "qno": 4,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "A",
+      "text": "Q.4 Given below are four statements.\nStatement 1: All students are inquisitive.\nStatement 2: Some students are inquisitive.\nStatement 3: No student is inquisitive.\nStatement 4: Some students are not inquisitive.\nFrom the given four statements, find the two statements that CANNOT BE\nTRUE simultaneously, assuming that there is at least one student in the class.\n(A) Statement 1 and Statement 3\n(B) Statement 1 and Statement 2\n(C) Statement 2 and Statement 4\n(D) Statement 3 and Statement 4",
+      "image": "images/2022-CS-S1/q4.png"
+    },
+    {
+      "qno": 5,
+      "marks": 1,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.5 A palindrome is a word that reads the same forwards and backwards. In a game\nof words, a player has the following two plates painted with letters.\nFrom the additional plates given in the options, which one of the combinations\nof additional plates would allow the player to construct a five-letter palindrome.\nThe player should use all the five plates exactly once. The plates can be rotated\nin their plane.\n(A)\n(B)\n(C)\n(D)",
+      "image": "images/2022-CS-S1/q5.png"
+    },
+    {
+      "qno": 6,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.6 Some people believe that \u201cwhat gets measured, improves\u201d. Some others believe\nthat \u201cwhat gets measured, gets gamed\u201d. One possible reason for the difference in\nthe beliefs is the work culture in organizations. In organizations with good work\nculture, metrics help improve outcomes. However, the same metrics are\ncounterproductive in organizations with poor work culture.\nWhich one of the following is the CORRECT logical inference based on the\ninformation in the above passage?\n(A) Metrics are useful in organizations with poor work culture\n(B) Metrics are useful in organizations with good work culture\n(C) Metrics are always counterproductive in organizations with good work culture\n(D) Metrics are never useful in organizations with good work culture",
+      "image": "images/2022-CS-S1/q6.png"
+    },
+    {
+      "qno": 7,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.7 In a recently conducted national entrance test, boys constituted 65% of those who\nappeared for the test. Girls constituted the remaining candidates and they\naccounted for 60% of the qualified candidates.\nWhich one of the following is the correct logical inference based on the\ninformation provided in the above passage?\n(A) Equal number of boys and girls qualified\n(B) Equal number of boys and girls appeared for the test\n(C) The number of boys who appeared for the test is less than the number of girls\nwho appeared\n(D) The number of boys who qualified the test is less than the number of girls who\nqualified",
+      "image": "images/2022-CS-S1/q7.png"
+    },
+    {
+      "qno": 8,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.8\ncoloured balls and two of them are orange coloured balls. Balls are drawn from\nthe box one at a time. If a green ball is drawn, it is not replaced. If an orange ball\nis drawn, it is replaced with another orange ball.\nFirst ball is drawn. What is the probability of getting an orange ball in the next\ndraw?\n(A) 1\n2\n(B) 8\n25\n(C) 19\n50\n(D) 23\n50",
+      "image": "images/2022-CS-S1/q8.png"
+    },
+    {
+      "qno": 9,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "B",
+      "text": "Q.9 The corners and mid-points of the sides of a triangle are named using the distinct\nletters P, Q, R, S, T and U, but not necessarily in the same order. Consider the\nfollowing statements:\n\uf0b7 The line joining P and R is parallel to the line joining Q and S.\n\uf0b7 P is placed on the side opposite to the corner T.\n\uf0b7 S and U cannot be placed on the same side.\nWhich one of the following statements is correct based on the above\ninformation?\n(A) P cannot be placed at a corner\n(B) S cannot be placed at a corner\n(C) U cannot be placed at a mid-point\n(D) R cannot be placed at a corner",
+      "image": "images/2022-CS-S1/q9.png"
+    },
+    {
+      "qno": 10,
+      "marks": 2,
+      "type": "MCQ",
+      "answer": "D",
+      "text": "Q.10 A plot of land must be divided between four families. They want their\nindividual plots to be similar in shape, not necessarily equal in area. The land\nhas equally spaced poles, marked as dots in the below figure. Two ropes, R1 and\nR2, are already present and cannot be moved.\nWhat is the least number of additional straight ropes needed to create the\ndesired plots? A single rope can pass through three poles that are aligned in a\nstraight line.\n(A) 2\n(B) 4\n(C) 5\n(D) 3\nQ.11 \u2013 Q.22 Multiple Choice Questions (MCQ), carry ONE mark each.",
+      "image": "images/2022-CS-S1/q10.png"
+    }
+  ]
+}
